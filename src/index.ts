@@ -294,6 +294,37 @@ app.get('/', (c) => {
       line-height: 1.4;
     }
 
+    .publication h4 a {
+      color: inherit;
+      text-decoration: none;
+      transition: all 0.3s;
+    }
+
+    .publication h4 a:hover {
+      text-decoration: underline;
+      text-shadow: 0 0 10px var(--neon-cyan);
+    }
+
+    .view-btn {
+      display: inline-block;
+      margin-top: 0.8rem;
+      padding: 0.4rem 1rem;
+      font-size: 0.8rem;
+      font-family: 'Orbitron', monospace;
+      background: linear-gradient(135deg, var(--neon-cyan), var(--neon-purple));
+      border-radius: 20px;
+      color: #fff;
+      text-decoration: none;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      transition: all 0.3s;
+    }
+
+    .view-btn:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 5px 20px rgba(0, 255, 255, 0.4);
+    }
+
     .publication .meta {
       display: flex;
       flex-wrap: wrap;
@@ -441,15 +472,15 @@ app.get('/', (c) => {
 
       container.innerHTML = publications.map((pub, i) => \`
         <div class="publication" style="animation-delay: \${i * 0.1}s">
-          <h4>\${pub.title}</h4>
+          <h4>\${pub.doi ? \`<a href="https://doi.org/\${pub.doi}" target="_blank">\${pub.title}</a>\` : pub.title}</h4>
           <div class="meta">
             <span class="author">\${pub.author}</span>
             <span class="year">\${pub.year}</span>
             <span class="journal">\${pub.journal}</span>
-            \${pub.doi ? \`<span class="doi"><a href="https://doi.org/\${pub.doi}" target="_blank">\${pub.doi}</a></span>\` : ''}
           </div>
           <div style="margin-top: 0.5rem;">
             <span class="topic-tag">\${pub.topic}</span>
+            \${pub.doi ? \`<a href="https://doi.org/\${pub.doi}" target="_blank" class="view-btn">View Article</a>\` : ''}
           </div>
         </div>
       \`).join('');
