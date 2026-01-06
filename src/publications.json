@@ -1,0 +1,5833 @@
+{
+  "generated": "2026-01-06T01:19:22.930Z",
+  "count": 371,
+  "totalCitations": 22560,
+  "publications": [
+    {
+      "pmid": "26841800",
+      "title": "Psychedelics.",
+      "authors": [
+        "Nichols DE"
+      ],
+      "primaryAuthor": "David E. Nichols",
+      "journal": "Pharmacological reviews",
+      "year": 2016,
+      "doi": "10.1124/pr.115.011478",
+      "citations": 1279
+    },
+    {
+      "pmid": "16803859",
+      "title": "Functional selectivity and classical concepts of quantitative pharmacology.",
+      "authors": [
+        "Urban JD",
+        "Clarke WP",
+        "von Zastrow M",
+        "Nichols DE",
+        "Kobilka B",
+        "Weinstein H",
+        "Javitch JA",
+        "Roth BL",
+        "Christopoulos A",
+        "Sexton PM",
+        "Miller KJ",
+        "Spedding M",
+        "Mailman RB"
+      ],
+      "primaryAuthor": "David E. Nichols",
+      "journal": "The Journal of pharmacology and experimental therapeutics",
+      "year": 2007,
+      "doi": "10.1124/jpet.106.104463",
+      "citations": 1134
+    },
+    {
+      "pmid": "21415126",
+      "title": "Human disease models in Drosophila melanogaster and the role of the fly in therapeutic drug discovery.",
+      "authors": [
+        "Pandey UB",
+        "Nichols CD"
+      ],
+      "primaryAuthor": "Charles D. Nichols",
+      "journal": "Pharmacological reviews",
+      "year": 2011,
+      "doi": "10.1124/pr.110.003293",
+      "citations": 1097
+    },
+    {
+      "pmid": "18476671",
+      "title": "Serotonin receptors.",
+      "authors": [
+        "Nichols DE",
+        "Nichols CD"
+      ],
+      "primaryAuthor": "David E. Nichols",
+      "journal": "Chemical reviews",
+      "year": 2008,
+      "doi": "10.1021/cr078224o",
+      "citations": 807
+    },
+    {
+      "pmid": "2880944",
+      "title": "Differences between the mechanism of action of MDMA, MBDB, and the classic hallucinogens. Identification of a new therapeutic class: entactogens.",
+      "authors": [
+        "Nichols DE"
+      ],
+      "primaryAuthor": "David E. Nichols",
+      "journal": "Journal of psychoactive drugs",
+      "year": 1986,
+      "doi": "10.1080/02791072.1986.10472362",
+      "citations": 537
+    },
+    {
+      "pmid": "28129538",
+      "title": "Crystal Structure of an LSD-Bound Human Serotonin Receptor.",
+      "authors": [
+        "Wacker D",
+        "Wang S",
+        "McCorvy JD",
+        "Betz RM",
+        "Venkatakrishnan AJ",
+        "Levit A",
+        "Lansu K",
+        "Schools ZL",
+        "Che T",
+        "Nichols DE",
+        "Shoichet BK",
+        "Dror RO",
+        "Roth BL"
+      ],
+      "primaryAuthor": "David E. Nichols",
+      "journal": "Cell",
+      "year": 2017,
+      "doi": "10.1016/j.cell.2016.12.033",
+      "citations": 383
+    },
+    {
+      "pmid": "32946782",
+      "title": "Structure of a Hallucinogen-Activated Gq-Coupled 5-HT(2A) Serotonin Receptor.",
+      "authors": [
+        "Kim K",
+        "Che T",
+        "Panova O",
+        "DiBerto JF",
+        "Lyu J",
+        "Krumm BE",
+        "Wacker D",
+        "Robertson MJ",
+        "Seven AB",
+        "Nichols DE",
+        "Shoichet BK",
+        "Skiniotis G",
+        "Roth BL"
+      ],
+      "primaryAuthor": "David E. Nichols",
+      "journal": "Cell",
+      "year": 2020,
+      "doi": "10.1016/j.cell.2020.08.024",
+      "citations": 367
+    },
+    {
+      "pmid": "23756634",
+      "title": "Effects of Schedule I drug laws on neuroscience research and treatment innovation.",
+      "authors": [
+        "Nutt DJ",
+        "King LA",
+        "Nichols DE"
+      ],
+      "primaryAuthor": "David E. Nichols",
+      "journal": "Nature reviews. Neuroscience",
+      "year": 2013,
+      "doi": "10.1038/nrn3530",
+      "citations": 298
+    },
+    {
+      "pmid": "2880735",
+      "title": "Effects of the enantiomers of MDA, MDMA and related analogues on [3H]serotonin and [3H]dopamine release from superfused rat brain slices.",
+      "authors": [
+        "Johnson MP",
+        "Hoffman AJ",
+        "Nichols DE"
+      ],
+      "primaryAuthor": "David E. Nichols",
+      "journal": "European journal of pharmacology",
+      "year": 1986,
+      "doi": "10.1016/0014-2999(86)90615-1",
+      "citations": 290
+    },
+    {
+      "pmid": "28019026",
+      "title": "Psychedelics as Medicines: An Emerging New Paradigm.",
+      "authors": [
+        "Nichols DE",
+        "Johnson MW",
+        "Nichols CD"
+      ],
+      "primaryAuthor": "David E. Nichols",
+      "journal": "Clinical pharmacology and therapeutics",
+      "year": 2017,
+      "doi": "10.1002/cpt.557",
+      "citations": 288
+    },
+    {
+      "pmid": "22433384",
+      "title": "Methods to assay Drosophila behavior.",
+      "authors": [
+        "Nichols CD",
+        "Becnel J",
+        "Pandey UB"
+      ],
+      "primaryAuthor": "Charles D. Nichols",
+      "journal": "Journal of visualized experiments : JoVE",
+      "year": 2012,
+      "doi": "10.3791/3795",
+      "citations": 267
+    },
+    {
+      "pmid": "18708586",
+      "title": "Serotonin 5-hydroxytryptamine(2A) receptor activation suppresses tumor necrosis factor-alpha-induced inflammation with extraordinary potency.",
+      "authors": [
+        "Yu B",
+        "Becnel J",
+        "Zerfaoui M",
+        "Rohatgi R",
+        "Boulares AH",
+        "Nichols CD"
+      ],
+      "primaryAuthor": "Charles D. Nichols",
+      "journal": "The Journal of pharmacology and experimental therapeutics",
+      "year": 2008,
+      "doi": "10.1124/jpet.108.143461",
+      "citations": 220
+    },
+    {
+      "pmid": "7100305",
+      "title": "Brine shrimp: a convenient general bioassay for active plant constituents.",
+      "authors": [
+        "Meyer BN",
+        "Ferrigni NR",
+        "Putnam JE",
+        "Jacobsen LB",
+        "Nichols DE",
+        "McLaughlin JL"
+      ],
+      "primaryAuthor": "David E. Nichols",
+      "journal": "Planta medica",
+      "year": 1982,
+      "citations": 213
+    },
+    {
+      "pmid": "9836014",
+      "title": "Serotonergic basis of antipsychotic drug effects in schizophrenia.",
+      "authors": [
+        "Lieberman JA",
+        "Mailman RB",
+        "Duncan G",
+        "Sikich L",
+        "Chakos M",
+        "Nichols DE",
+        "Kraus JE"
+      ],
+      "primaryAuthor": "David E. Nichols",
+      "journal": "Biological psychiatry",
+      "year": 1998,
+      "doi": "10.1016/s0006-3223(98)00187-5",
+      "citations": 212
+    },
+    {
+      "pmid": "17000863",
+      "title": "Molecular interaction of serotonin 5-HT2A receptor residues Phe339(6.51) and Phe340(6.52) with superpotent N-benzyl phenethylamine agonists.",
+      "authors": [
+        "Braden MR",
+        "Parrish JC",
+        "Naylor JC",
+        "Nichols DE"
+      ],
+      "primaryAuthor": "David E. Nichols",
+      "journal": "Molecular pharmacology",
+      "year": 2006,
+      "doi": "10.1124/mol.106.028720",
+      "citations": 210
+    },
+    {
+      "pmid": "23257289",
+      "title": "RNA-binding ability of FUS regulates neurodegeneration, cytoplasmic mislocalization and incorporation into stress granules associated with FUS carrying ALS-linked mutations.",
+      "authors": [
+        "Daigle JG",
+        "Lanson NA Jr",
+        "Smith RB",
+        "Casci I",
+        "Maltare A",
+        "Monaghan J",
+        "Nichols CD",
+        "Kryndushkin D",
+        "Shewmaker F",
+        "Pandey UB"
+      ],
+      "primaryAuthor": "Charles D. Nichols",
+      "journal": "Human molecular genetics",
+      "year": 2013,
+      "doi": "10.1093/hmg/dds526",
+      "citations": 205
+    },
+    {
+      "pmid": "30102081",
+      "title": "Psychedelics as anti-inflammatory agents.",
+      "authors": [
+        "Flanagan TW",
+        "Nichols CD"
+      ],
+      "primaryAuthor": "Charles D. Nichols",
+      "journal": "International review of psychiatry (Abingdon, England)",
+      "year": 2018,
+      "doi": "10.1080/09540261.2018.1481827",
+      "citations": 195
+    },
+    {
+      "pmid": "9621349",
+      "title": "An integrated hypothesis for the serotonergic axonal loss induced by 3,4-methylenedioxymethamphetamine.",
+      "authors": [
+        "Sprague JE",
+        "Everman SL",
+        "Nichols DE"
+      ],
+      "primaryAuthor": "David E. Nichols",
+      "journal": "Neurotoxicology",
+      "year": 1998,
+      "citations": 192
+    },
+    {
+      "pmid": "2886126",
+      "title": "Stereochemical effects of 3,4-methylenedioxymethamphetamine (MDMA) and related amphetamine derivatives on inhibition of uptake of [3H]monoamines into synaptosomes from different regions of rat brain.",
+      "authors": [
+        "Steele TD",
+        "Nichols DE",
+        "Yim GK"
+      ],
+      "primaryAuthor": "David E. Nichols",
+      "journal": "Biochemical pharmacology",
+      "year": 1987,
+      "doi": "10.1016/0006-2952(87)90594-6",
+      "citations": 192
+    },
+    {
+      "pmid": "7086839",
+      "title": "Effects of certain hallucinogenic amphetamine analogues on the release of [3H]serotonin from rat brain synaptosomes.",
+      "authors": [
+        "Nichols DE",
+        "Lloyd DH",
+        "Hoffman AJ",
+        "Nichols MB",
+        "Yim GK"
+      ],
+      "primaryAuthor": "David E. Nichols",
+      "journal": "Journal of medicinal chemistry",
+      "year": 1982,
+      "doi": "10.1021/jm00347a010",
+      "citations": 191
+    },
+    {
+      "pmid": "25320048",
+      "title": "The G protein-biased κ-opioid receptor agonist RB-64 is analgesic with a unique spectrum of activities in vivo.",
+      "authors": [
+        "White KL",
+        "Robinson JE",
+        "Zhu H",
+        "DiBerto JF",
+        "Polepally PR",
+        "Zjawiony JK",
+        "Nichols DE",
+        "Malanga CJ",
+        "Roth BL"
+      ],
+      "primaryAuthor": "David E. Nichols",
+      "journal": "The Journal of pharmacology and experimental therapeutics",
+      "year": 2015,
+      "doi": "10.1124/jpet.114.216820",
+      "citations": 185
+    },
+    {
+      "pmid": "24098382",
+      "title": "Serotonin 5-HT2A receptor activation blocks TNF-α mediated inflammation in vivo.",
+      "authors": [
+        "Nau F Jr",
+        "Yu B",
+        "Martin D",
+        "Nichols CD"
+      ],
+      "primaryAuthor": "Charles D. Nichols",
+      "journal": "PloS one",
+      "year": 2013,
+      "doi": "10.1371/journal.pone.0075426",
+      "citations": 178
+    },
+    {
+      "pmid": "1674533",
+      "title": "Behavioral effects of selective dopaminergic compounds in rats discriminating cocaine injections.",
+      "authors": [
+        "Witkin JM",
+        "Nichols DE",
+        "Terry P",
+        "Katz JL"
+      ],
+      "primaryAuthor": "David E. Nichols",
+      "journal": "The Journal of pharmacology and experimental therapeutics",
+      "year": 1991,
+      "citations": 176
+    },
+    {
+      "pmid": "32133835",
+      "title": "Psychedelics, but Not Ketamine, Produce Persistent Antidepressant-like Effects in a Rodent Experimental System for the Study of Depression.",
+      "authors": [
+        "Hibicke M",
+        "Landry AN",
+        "Kramer HM",
+        "Talman ZK",
+        "Nichols CD"
+      ],
+      "primaryAuthor": "Charles D. Nichols",
+      "journal": "ACS chemical neuroscience",
+      "year": 2020,
+      "doi": "10.1021/acschemneuro.9b00493",
+      "citations": 174
+    },
+    {
+      "pmid": "31303095",
+      "title": "Microdosing psychedelics: More questions than answers? An overview and suggestions for future research.",
+      "authors": [
+        "Kuypers KP",
+        "Ng L",
+        "Erritzoe D",
+        "Knudsen GM",
+        "Nichols CD",
+        "Nichols DE",
+        "Pani L",
+        "Soula A",
+        "Nutt D"
+      ],
+      "primaryAuthor": "David E. Nichols",
+      "journal": "Journal of psychopharmacology (Oxford, England)",
+      "year": 2019,
+      "doi": "10.1177/0269881119857204",
+      "citations": 169
+    },
+    {
+      "pmid": "12490596",
+      "title": "Serotonin 5-hydroxytryptamine 2A receptor-coupled phospholipase C and phospholipase A2 signaling pathways have different receptor reserves.",
+      "authors": [
+        "Kurrasch-Orbaugh DM",
+        "Watts VJ",
+        "Barker EL",
+        "Nichols DE"
+      ],
+      "primaryAuthor": "David E. Nichols",
+      "journal": "The Journal of pharmacology and experimental therapeutics",
+      "year": 2003,
+      "doi": "10.1124/jpet.102.042184",
+      "citations": 167
+    },
+    {
+      "pmid": "21359088",
+      "title": "Executive summary of respiratory indications for polysomnography in children: an evidence-based review.",
+      "authors": [
+        "Wise MS",
+        "Nichols CD",
+        "Grigg-Damberger MM",
+        "Marcus CL",
+        "Witmans MB",
+        "Kirk VG",
+        "D'Andrea LA",
+        "Hoban TF"
+      ],
+      "primaryAuthor": "Charles D. Nichols",
+      "journal": "Sleep",
+      "year": 2011,
+      "doi": "10.1093/sleep/34.3.389",
+      "citations": 165
+    },
+    {
+      "pmid": "3761319",
+      "title": "Derivatives of 1-(1,3-benzodioxol-5-yl)-2-butanamine: representatives of a novel therapeutic class.",
+      "authors": [
+        "Nichols DE",
+        "Hoffman AJ",
+        "Oberlender RA",
+        "Jacob P 3rd",
+        "Shulgin AT"
+      ],
+      "primaryAuthor": "David E. Nichols",
+      "journal": "Journal of medicinal chemistry",
+      "year": 1986,
+      "doi": "10.1021/jm00160a035",
+      "citations": 164
+    },
+    {
+      "pmid": "37138078",
+      "title": "Ligand and G-protein selectivity in the κ-opioid receptor.",
+      "authors": [
+        "Han J",
+        "Zhang J",
+        "Nazarova AL",
+        "Bernhard SM",
+        "Krumm BE",
+        "Zhao L",
+        "Lam JH",
+        "Rangari VA",
+        "Majumdar S",
+        "Nichols DE",
+        "Katritch V",
+        "Yuan P",
+        "Fay JF",
+        "Che T"
+      ],
+      "primaryAuthor": "David E. Nichols",
+      "journal": "Nature",
+      "year": 2023,
+      "doi": "10.1038/s41586-023-06030-7",
+      "citations": 160
+    },
+    {
+      "pmid": "1971308",
+      "title": "trans-10,11-dihydroxy-5,6,6a,7,8,12b-hexahydrobenzo[a]phenanthridine: a highly potent selective dopamine D1 full agonist.",
+      "authors": [
+        "Brewster WK",
+        "Nichols DE",
+        "Riggs RM",
+        "Mottola DM",
+        "Lovenberg TW",
+        "Lewis MH",
+        "Mailman RB"
+      ],
+      "primaryAuthor": "David E. Nichols",
+      "journal": "Journal of medicinal chemistry",
+      "year": 1990,
+      "doi": "10.1021/jm00168a034",
+      "citations": 160
+    },
+    {
+      "pmid": "16915381",
+      "title": "WAY-100635 is a potent dopamine D4 receptor agonist.",
+      "authors": [
+        "Chemel BR",
+        "Roth BL",
+        "Armbruster B",
+        "Watts VJ",
+        "Nichols DE"
+      ],
+      "primaryAuthor": "David E. Nichols",
+      "journal": "Psychopharmacology",
+      "year": 2006,
+      "doi": "10.1007/s00213-006-0490-4",
+      "citations": 157
+    },
+    {
+      "pmid": "11927188",
+      "title": "A single dose of lysergic acid diethylamide influences gene expression patterns within the mammalian brain.",
+      "authors": [
+        "Nichols CD",
+        "Sanders-Bush E"
+      ],
+      "primaryAuthor": "Charles D. Nichols",
+      "journal": "Neuropsychopharmacology : official publication of the American College of Neuropsychopharmacology",
+      "year": 2002,
+      "doi": "10.1016/S0893-133X(01)00405-5",
+      "citations": 152
+    },
+    {
+      "pmid": "16935347",
+      "title": "Drosophila melanogaster neurobiology, neuropharmacology, and how the fly can inform central nervous system drug discovery.",
+      "authors": [
+        "Nichols CD"
+      ],
+      "primaryAuthor": "Charles D. Nichols",
+      "journal": "Pharmacology & therapeutics",
+      "year": 2006,
+      "doi": "10.1016/j.pharmthera.2006.05.012",
+      "citations": 151
+    },
+    {
+      "pmid": "7161602",
+      "title": "Modification and evaluation of the potato disc assay and antitumor screening of euphorbiaceae seeds.",
+      "authors": [
+        "Ferrigni NR",
+        "Putnam JE",
+        "Anderson B",
+        "Jacobsen LB",
+        "Nichols DE",
+        "Moore DS",
+        "McLaughlin JL",
+        "Powell RG",
+        "Smith CR Jr"
+      ],
+      "primaryAuthor": "David E. Nichols",
+      "journal": "Journal of natural products",
+      "year": 1982,
+      "doi": "10.1021/np50024a005",
+      "citations": 151
+    },
+    {
+      "pmid": "1680717",
+      "title": "Dihydrexidine, a full dopamine D1 agonist, reduces MPTP-induced parkinsonism in monkeys.",
+      "authors": [
+        "Taylor JR",
+        "Lawrence MS",
+        "Redmond DE Jr",
+        "Elsworth JD",
+        "Roth RH",
+        "Nichols DE",
+        "Mailman RB"
+      ],
+      "primaryAuthor": "David E. Nichols",
+      "journal": "European journal of pharmacology",
+      "year": 1991,
+      "doi": "10.1016/0014-2999(91)90508-n",
+      "citations": 138
+    },
+    {
+      "pmid": "19041376",
+      "title": "Serotonin 5-HT(2) and 5-HT(1A)-like receptors differentially modulate aggressive behaviors in Drosophila melanogaster.",
+      "authors": [
+        "Johnson O",
+        "Becnel J",
+        "Nichols CD"
+      ],
+      "primaryAuthor": "Charles D. Nichols",
+      "journal": "Neuroscience",
+      "year": 2009,
+      "doi": "10.1016/j.neuroscience.2008.10.055",
+      "citations": 136
+    },
+    {
+      "pmid": "12887695",
+      "title": "A complex signaling cascade links the serotonin2A receptor to phospholipase A2 activation: the involvement of MAP kinases.",
+      "authors": [
+        "Kurrasch-Orbaugh DM",
+        "Parrish JC",
+        "Watts VJ",
+        "Nichols DE"
+      ],
+      "primaryAuthor": "David E. Nichols",
+      "journal": "Journal of neurochemistry",
+      "year": 2003,
+      "doi": "10.1046/j.1471-4159.2003.01921.x",
+      "citations": 134
+    },
+    {
+      "pmid": "12023552",
+      "title": "Functional selectivity of dopamine receptor agonists. I. Selective activation of postsynaptic dopamine D2 receptors linked to adenylate cyclase.",
+      "authors": [
+        "Mottola DM",
+        "Kilts JD",
+        "Lewis MM",
+        "Connery HS",
+        "Walker QD",
+        "Jones SR",
+        "Booth RG",
+        "Hyslop DK",
+        "Piercey M",
+        "Wightman RM",
+        "Lawler CP",
+        "Nichols DE",
+        "Mailman RB"
+      ],
+      "primaryAuthor": "David E. Nichols",
+      "journal": "The Journal of pharmacology and experimental therapeutics",
+      "year": 2002,
+      "doi": "10.1124/jpet.301.3.1166",
+      "citations": 130
+    },
+    {
+      "pmid": "28947075",
+      "title": "Psychedelic Drugs in Biomedicine.",
+      "authors": [
+        "Kyzar EJ",
+        "Nichols CD",
+        "Gainetdinov RR",
+        "Nichols DE",
+        "Kalueff AV"
+      ],
+      "primaryAuthor": "David E. Nichols",
+      "journal": "Trends in pharmacological sciences",
+      "year": 2017,
+      "doi": "10.1016/j.tips.2017.08.003",
+      "citations": 128
+    },
+    {
+      "pmid": "7538579",
+      "title": "The monoamine oxidase-B inhibitor L-deprenyl protects against 3,4-methylenedioxymethamphetamine-induced lipid peroxidation and long-term serotonergic deficits.",
+      "authors": [
+        "Sprague JE",
+        "Nichols DE"
+      ],
+      "primaryAuthor": "David E. Nichols",
+      "journal": "The Journal of pharmacology and experimental therapeutics",
+      "year": 1995,
+      "citations": 127
+    },
+    {
+      "pmid": "1682479",
+      "title": "D1 and D2 dopamine receptors independently regulate spontaneous blink rate in the vervet monkey.",
+      "authors": [
+        "Elsworth JD",
+        "Lawrence MS",
+        "Roth RH",
+        "Taylor JR",
+        "Mailman RB",
+        "Nichols DE",
+        "Lewis MH",
+        "Redmond DE Jr"
+      ],
+      "primaryAuthor": "David E. Nichols",
+      "journal": "The Journal of pharmacology and experimental therapeutics",
+      "year": 1991,
+      "citations": 127
+    },
+    {
+      "pmid": "15723230",
+      "title": "Distinct temporal phases in the behavioral pharmacology of LSD: dopamine D2 receptor-mediated effects in the rat and implications for psychosis.",
+      "authors": [
+        "Marona-Lewicka D",
+        "Thisted RA",
+        "Nichols DE"
+      ],
+      "primaryAuthor": "David E. Nichols",
+      "journal": "Psychopharmacology",
+      "year": 2005,
+      "doi": "10.1007/s00213-005-2183-9",
+      "citations": 123
+    },
+    {
+      "pmid": "32398764",
+      "title": "Psilocybin: from ancient magic to modern medicine.",
+      "authors": [
+        "Nichols DE"
+      ],
+      "primaryAuthor": "David E. Nichols",
+      "journal": "The Journal of antibiotics",
+      "year": 2020,
+      "doi": "10.1038/s41429-020-0311-8",
+      "citations": 122
+    },
+    {
+      "pmid": "21674056",
+      "title": "The serotonin 5-HT7Dro receptor is expressed in the brain of Drosophila, and is essential for normal courtship and mating.",
+      "authors": [
+        "Becnel J",
+        "Johnson O",
+        "Luo J",
+        "Nässel DR",
+        "Nichols CD"
+      ],
+      "primaryAuthor": "Charles D. Nichols",
+      "journal": "PloS one",
+      "year": 2011,
+      "doi": "10.1371/journal.pone.0020800",
+      "citations": 120
+    },
+    {
+      "pmid": "11101361",
+      "title": "Effect of ring fluorination on the pharmacology of hallucinogenic tryptamines.",
+      "authors": [
+        "Blair JB",
+        "Kurrasch-Orbaugh D",
+        "Marona-Lewicka D",
+        "Cumbay MG",
+        "Watts VJ",
+        "Barker EL",
+        "Nichols DE"
+      ],
+      "primaryAuthor": "David E. Nichols",
+      "journal": "Journal of medicinal chemistry",
+      "year": 2000,
+      "doi": "10.1021/jm000339w",
+      "citations": 117
+    },
+    {
+      "pmid": "36087581",
+      "title": "Signaling snapshots of a serotonin receptor activated by the prototypical psychedelic LSD.",
+      "authors": [
+        "Cao C",
+        "Barros-Álvarez X",
+        "Zhang S",
+        "Kim K",
+        "Dämgen MA",
+        "Panova O",
+        "Suomivuori CM",
+        "Fay JF",
+        "Zhong X",
+        "Krumm BE",
+        "Gumpper RH",
+        "Seven AB",
+        "Robertson MJ",
+        "Krogan NJ",
+        "Hüttenhain R",
+        "Nichols DE",
+        "Dror RO",
+        "Skiniotis G",
+        "Roth BL"
+      ],
+      "primaryAuthor": "David E. Nichols",
+      "journal": "Neuron",
+      "year": 2022,
+      "doi": "10.1016/j.neuron.2022.08.006",
+      "citations": 114
+    },
+    {
+      "pmid": "16970404",
+      "title": "1-Aminomethylbenzocycloalkanes: conformationally restricted hallucinogenic phenethylamine analogues as functionally selective 5-HT2A receptor agonists.",
+      "authors": [
+        "McLean TH",
+        "Parrish JC",
+        "Braden MR",
+        "Marona-Lewicka D",
+        "Gallardo-Godoy A",
+        "Nichols DE"
+      ],
+      "primaryAuthor": "David E. Nichols",
+      "journal": "Journal of medicinal chemistry",
+      "year": 2006,
+      "doi": "10.1021/jm060656o",
+      "citations": 111
+    },
+    {
+      "pmid": "1685125",
+      "title": "[3H]monoamine releasing and uptake inhibition properties of 3,4-methylenedioxymethamphetamine and p-chloroamphetamine analogues.",
+      "authors": [
+        "Johnson MP",
+        "Conarty PF",
+        "Nichols DE"
+      ],
+      "primaryAuthor": "David E. Nichols",
+      "journal": "European journal of pharmacology",
+      "year": 1991,
+      "doi": "10.1016/0014-2999(91)90659-e",
+      "citations": 111
+    },
+    {
+      "pmid": "21818550",
+      "title": "Insulin-producing cells in the brain of adult Drosophila are regulated by the serotonin 5-HT1A receptor.",
+      "authors": [
+        "Luo J",
+        "Becnel J",
+        "Nichols CD",
+        "Nässel DR"
+      ],
+      "primaryAuthor": "Charles D. Nichols",
+      "journal": "Cellular and molecular life sciences : CMLS",
+      "year": 2012,
+      "doi": "10.1007/s00018-011-0789-0",
+      "citations": 110
+    },
+    {
+      "pmid": "1352553",
+      "title": "Dihydrexidine, a novel full efficacy D1 dopamine receptor agonist.",
+      "authors": [
+        "Mottola DM",
+        "Brewster WK",
+        "Cook LL",
+        "Nichols DE",
+        "Mailman RB"
+      ],
+      "primaryAuthor": "David E. Nichols",
+      "journal": "The Journal of pharmacology and experimental therapeutics",
+      "year": 1992,
+      "citations": 109
+    },
+    {
+      "pmid": "2572425",
+      "title": "Dihydrexidine, a novel selective high potency full dopamine D-1 receptor agonist.",
+      "authors": [
+        "Lovenberg TW",
+        "Brewster WK",
+        "Mottola DM",
+        "Lee RC",
+        "Riggs RM",
+        "Nichols DE",
+        "Lewis MH",
+        "Mailman RB"
+      ],
+      "primaryAuthor": "David E. Nichols",
+      "journal": "European journal of pharmacology",
+      "year": 1989,
+      "doi": "10.1016/0014-2999(89)90690-0",
+      "citations": 109
+    },
+    {
+      "pmid": "8709129",
+      "title": "Dihydrobenzofuran analogues of hallucinogens. 3. Models of 4-substituted (2,5-dimethoxyphenyl)alkylamine derivatives with rigidified methoxy groups.",
+      "authors": [
+        "Monte AP",
+        "Marona-Lewicka D",
+        "Parker MA",
+        "Wainscott DB",
+        "Nelson DL",
+        "Nichols DE"
+      ],
+      "primaryAuthor": "David E. Nichols",
+      "journal": "Journal of medicinal chemistry",
+      "year": 1996,
+      "doi": "10.1021/jm960199j",
+      "citations": 108
+    },
+    {
+      "pmid": "4718460",
+      "title": "Asymmetric synthesis of psychotomimetic phenylisopropylamines.",
+      "authors": [
+        "Nichols DE",
+        "Barfknecht CF",
+        "Rusterholz DB",
+        "Benington F",
+        "Morin RD"
+      ],
+      "primaryAuthor": "David E. Nichols",
+      "journal": "Journal of medicinal chemistry",
+      "year": 1973,
+      "doi": "10.1021/jm00263a013",
+      "citations": 108
+    },
+    {
+      "pmid": "31853557",
+      "title": "Safety, tolerability, pharmacokinetics, and pharmacodynamics of low dose lysergic acid diethylamide (LSD) in healthy older volunteers.",
+      "authors": [
+        "Family N",
+        "Maillet EL",
+        "Williams LTJ",
+        "Krediet E",
+        "Carhart-Harris RL",
+        "Williams TM",
+        "Nichols CD",
+        "Goble DJ",
+        "Raz S"
+      ],
+      "primaryAuthor": "Charles D. Nichols",
+      "journal": "Psychopharmacology",
+      "year": 2020,
+      "doi": "10.1007/s00213-019-05417-7",
+      "citations": 107
+    },
+    {
+      "pmid": "33285579",
+      "title": "The History of Psychedelics in Psychiatry.",
+      "authors": [
+        "Nichols DE",
+        "Walter H"
+      ],
+      "primaryAuthor": "David E. Nichols",
+      "journal": "Pharmacopsychiatry",
+      "year": 2021,
+      "doi": "10.1055/a-1310-3990",
+      "citations": 106
+    },
+    {
+      "pmid": "11300881",
+      "title": "Enantiospecific synthesis and pharmacological evaluation of a series of super-potent, conformationally restricted 5-HT(2A/2C) receptor agonists.",
+      "authors": [
+        "Chambers JJ",
+        "Kurrasch-Orbaugh DM",
+        "Parker MA",
+        "Nichols DE"
+      ],
+      "primaryAuthor": "David E. Nichols",
+      "journal": "Journal of medicinal chemistry",
+      "year": 2001,
+      "doi": "10.1021/jm000491y",
+      "citations": 102
+    },
+    {
+      "pmid": "15213300",
+      "title": "Functional selectivity of D2 receptor ligands in a Chinese hamster ovary hD2L cell line: evidence for induction of ligand-specific receptor states.",
+      "authors": [
+        "Gay EA",
+        "Urban JD",
+        "Nichols DE",
+        "Oxford GS",
+        "Mailman RB"
+      ],
+      "primaryAuthor": "David E. Nichols",
+      "journal": "Molecular pharmacology",
+      "year": 2004,
+      "doi": "10.1124/mol.66.1.97",
+      "citations": 92
+    },
+    {
+      "pmid": "9655879",
+      "title": "Homologous desensitization of the D1A dopamine receptor: efficacy in causing desensitization dissociates from both receptor occupancy and functional potency.",
+      "authors": [
+        "Lewis MM",
+        "Watts VJ",
+        "Lawler CP",
+        "Nichols DE",
+        "Mailman RB"
+      ],
+      "primaryAuthor": "David E. Nichols",
+      "journal": "The Journal of pharmacology and experimental therapeutics",
+      "year": 1998,
+      "citations": 91
+    },
+    {
+      "pmid": "12023553",
+      "title": "Functional selectivity of dopamine receptor agonists. II. Actions of dihydrexidine in D2L receptor-transfected MN9D cells and pituitary lactotrophs.",
+      "authors": [
+        "Kilts JD",
+        "Connery HS",
+        "Arrington EG",
+        "Lewis MM",
+        "Lawler CP",
+        "Oxford GS",
+        "O'Malley KL",
+        "Todd RD",
+        "Blake BL",
+        "Nichols DE",
+        "Mailman RB"
+      ],
+      "primaryAuthor": "David E. Nichols",
+      "journal": "The Journal of pharmacology and experimental therapeutics",
+      "year": 2002,
+      "doi": "10.1124/jpet.301.3.1179",
+      "citations": 87
+    },
+    {
+      "pmid": "17596915",
+      "title": "A single 20 mg dose of the full D1 dopamine agonist dihydrexidine (DAR-0100) increases prefrontal perfusion in schizophrenia.",
+      "authors": [
+        "Mu Q",
+        "Johnson K",
+        "Morgan PS",
+        "Grenesko EL",
+        "Molnar CE",
+        "Anderson B",
+        "Nahas Z",
+        "Kozel FA",
+        "Kose S",
+        "Knable M",
+        "Fernandes P",
+        "Nichols DE",
+        "Mailman RB",
+        "George MS"
+      ],
+      "primaryAuthor": "David E. Nichols",
+      "journal": "Schizophrenia research",
+      "year": 2007,
+      "doi": "10.1016/j.schres.2007.03.033",
+      "citations": 86
+    },
+    {
+      "pmid": "20579884",
+      "title": "Salmonella-directed recruitment of new membrane to invasion foci via the host exocyst complex.",
+      "authors": [
+        "Nichols CD",
+        "Casanova JE"
+      ],
+      "primaryAuthor": "Charles D. Nichols",
+      "journal": "Current biology : CB",
+      "year": 2010,
+      "doi": "10.1016/j.cub.2010.05.065",
+      "citations": 85
+    },
+    {
+      "pmid": "17467956",
+      "title": "A single 20 mg dose of dihydrexidine (DAR-0100), a full dopamine D1 agonist, is safe and tolerated in patients with schizophrenia.",
+      "authors": [
+        "George MS",
+        "Molnar CE",
+        "Grenesko EL",
+        "Anderson B",
+        "Mu Q",
+        "Johnson K",
+        "Nahas Z",
+        "Knable M",
+        "Fernandes P",
+        "Juncos J",
+        "Huang X",
+        "Nichols DE",
+        "Mailman RB"
+      ],
+      "primaryAuthor": "David E. Nichols",
+      "journal": "Schizophrenia research",
+      "year": 2007,
+      "doi": "10.1016/j.schres.2007.03.011",
+      "citations": 85
+    },
+    {
+      "pmid": "9301661",
+      "title": "Dihydrobenzofuran analogues of hallucinogens. 4. Mescaline derivatives.",
+      "authors": [
+        "Monte AP",
+        "Waldman SR",
+        "Marona-Lewicka D",
+        "Wainscott DB",
+        "Nelson DL",
+        "Sanders-Bush E",
+        "Nichols DE"
+      ],
+      "primaryAuthor": "David E. Nichols",
+      "journal": "Journal of medicinal chemistry",
+      "year": 1997,
+      "doi": "10.1021/jm970219x",
+      "citations": 85
+    },
+    {
+      "pmid": "7824160",
+      "title": "Effect of the R(-) and S(+) isomers of MDA and MDMA on phosphatidyl inositol turnover in cultured cells expressing 5-HT2A or 5-HT2C receptors.",
+      "authors": [
+        "Nash JF",
+        "Roth BL",
+        "Brodkin JD",
+        "Nichols DE",
+        "Gudelsky GA"
+      ],
+      "primaryAuthor": "David E. Nichols",
+      "journal": "Neuroscience letters",
+      "year": 1994,
+      "doi": "10.1016/0304-3940(94)90057-4",
+      "citations": 84
+    },
+    {
+      "pmid": "101890",
+      "title": "Absolute configuration and psychotomimetic activity.",
+      "authors": [
+        "Anderson GM 3rd",
+        "Braun G",
+        "Braun U",
+        "Nichols DE",
+        "Shulgin AT"
+      ],
+      "primaryAuthor": "David E. Nichols",
+      "journal": "NIDA research monograph",
+      "year": 1978,
+      "citations": 84
+    },
+    {
+      "pmid": "21749913",
+      "title": "Serotonin receptor activity is necessary for olfactory learning and memory in Drosophila melanogaster.",
+      "authors": [
+        "Johnson O",
+        "Becnel J",
+        "Nichols CD"
+      ],
+      "primaryAuthor": "Charles D. Nichols",
+      "journal": "Neuroscience",
+      "year": 2011,
+      "doi": "10.1016/j.neuroscience.2011.06.058",
+      "citations": 83
+    },
+    {
+      "pmid": "15801832",
+      "title": "Sulfur-substituted alpha-alkyl phenethylamines as selective and reversible MAO-A inhibitors: biological activities, CoMFA analysis, and active site modeling.",
+      "authors": [
+        "Gallardo-Godoy A",
+        "Fierro A",
+        "McLean TH",
+        "Castillo M",
+        "Cassels BK",
+        "Reyes-Parada M",
+        "Nichols DE"
+      ],
+      "primaryAuthor": "David E. Nichols",
+      "journal": "Journal of medicinal chemistry",
+      "year": 2005,
+      "doi": "10.1021/jm0493109",
+      "citations": 83
+    },
+    {
+      "pmid": "1967651",
+      "title": "Nonneurotoxic tetralin and indan analogues of 3,4-(methylenedioxy)amphetamine (MDA).",
+      "authors": [
+        "Nichols DE",
+        "Brewster WK",
+        "Johnson MP",
+        "Oberlender R",
+        "Riggs RM"
+      ],
+      "primaryAuthor": "David E. Nichols",
+      "journal": "Journal of medicinal chemistry",
+      "year": 1990,
+      "doi": "10.1021/jm00164a037",
+      "citations": 83
+    },
+    {
+      "pmid": "8848466",
+      "title": "Reinforcing effects of certain serotonin-releasing amphetamine derivatives.",
+      "authors": [
+        "Marona-Lewicka D",
+        "Rhee GS",
+        "Sprague JE",
+        "Nichols DE"
+      ],
+      "primaryAuthor": "David E. Nichols",
+      "journal": "Pharmacology, biochemistry, and behavior",
+      "year": 1996,
+      "doi": "10.1016/0091-3057(95)00205-7",
+      "citations": 82
+    },
+    {
+      "pmid": "17443822",
+      "title": "5-HT2 receptors in Drosophila are expressed in the brain and modulate aspects of circadian behaviors.",
+      "authors": [
+        "Nichols CD"
+      ],
+      "primaryAuthor": "Charles D. Nichols",
+      "journal": "Developmental neurobiology",
+      "year": 2007,
+      "doi": "10.1002/dneu.20370",
+      "citations": 81
+    },
+    {
+      "pmid": "12213075",
+      "title": "Lysergamides of isomeric 2,4-dimethylazetidines map the binding orientation of the diethylamide moiety in the potent hallucinogenic agent N,N-diethyllysergamide (LSD).",
+      "authors": [
+        "Nichols DE",
+        "Frescas S",
+        "Marona-Lewicka D",
+        "Kurrasch-Orbaugh DM"
+      ],
+      "primaryAuthor": "David E. Nichols",
+      "journal": "Journal of medicinal chemistry",
+      "year": 2002,
+      "doi": "10.1021/jm020153s",
+      "citations": 81
+    },
+    {
+      "pmid": "25416380",
+      "title": "Serotonin 5-HT₂ receptor activation prevents allergic asthma in a mouse model.",
+      "authors": [
+        "Nau F Jr",
+        "Miller J",
+        "Saravia J",
+        "Ahlert T",
+        "Yu B",
+        "Happel KI",
+        "Cormier SA",
+        "Nichols CD"
+      ],
+      "primaryAuthor": "Charles D. Nichols",
+      "journal": "American journal of physiology. Lung cellular and molecular physiology",
+      "year": 2015,
+      "doi": "10.1152/ajplung.00138.2013",
+      "citations": 80
+    },
+    {
+      "pmid": "2898791",
+      "title": "Drug discrimination studies with MDMA and amphetamine.",
+      "authors": [
+        "Oberlender R",
+        "Nichols DE"
+      ],
+      "primaryAuthor": "David E. Nichols",
+      "journal": "Psychopharmacology",
+      "year": 1988,
+      "doi": "10.1007/BF00212770",
+      "citations": 80
+    },
+    {
+      "pmid": "19118123",
+      "title": "Anterograde trafficking of G protein-coupled receptors: function of the C-terminal F(X)6LL motif in export from the endoplasmic reticulum.",
+      "authors": [
+        "Duvernay MT",
+        "Dong C",
+        "Zhang X",
+        "Zhou F",
+        "Nichols CD",
+        "Wu G"
+      ],
+      "primaryAuthor": "Charles D. Nichols",
+      "journal": "Molecular pharmacology",
+      "year": 2009,
+      "doi": "10.1124/mol.108.051623",
+      "citations": 78
+    },
+    {
+      "pmid": "28401524",
+      "title": "Chemistry and Structure-Activity Relationships of Psychedelics.",
+      "authors": [
+        "Nichols DE"
+      ],
+      "primaryAuthor": "David E. Nichols",
+      "journal": "Current topics in behavioral neurosciences",
+      "year": 2018,
+      "doi": "10.1007/7854_2017_475",
+      "citations": 77
+    },
+    {
+      "pmid": "12654518",
+      "title": "Dynamic changes in prefrontal cortex gene expression following lysergic acid diethylamide administration.",
+      "authors": [
+        "Nichols CD",
+        "Garcia EE",
+        "Sanders-Bush E"
+      ],
+      "primaryAuthor": "Charles D. Nichols",
+      "journal": "Brain research. Molecular brain research",
+      "year": 2003,
+      "doi": "10.1016/s0169-328x(03)00029-9",
+      "citations": 77
+    },
+    {
+      "pmid": "10464009",
+      "title": "Quantitative structure-activity relationship modeling of dopamine D(1) antagonists using comparative molecular field analysis, genetic algorithms-partial least-squares, and K nearest neighbor methods.",
+      "authors": [
+        "Hoffman B",
+        "Cho SJ",
+        "Zheng W",
+        "Wyrick S",
+        "Nichols DE",
+        "Mailman RB",
+        "Tropsha A"
+      ],
+      "primaryAuthor": "David E. Nichols",
+      "journal": "Journal of medicinal chemistry",
+      "year": 1999,
+      "doi": "10.1021/jm980415j",
+      "citations": 76
+    },
+    {
+      "pmid": "9857084",
+      "title": "A novel (benzodifuranyl)aminoalkane with extremely potent activity at the 5-HT2A receptor.",
+      "authors": [
+        "Parker MA",
+        "Marona-Lewicka D",
+        "Lucaites VL",
+        "Nelson DL",
+        "Nichols DE"
+      ],
+      "primaryAuthor": "David E. Nichols",
+      "journal": "Journal of medicinal chemistry",
+      "year": 1998,
+      "doi": "10.1021/jm9803525",
+      "citations": 72
+    },
+    {
+      "pmid": "25547199",
+      "title": "N-Benzyl-5-methoxytryptamines as Potent Serotonin 5-HT2 Receptor Family Agonists and Comparison with a Series of Phenethylamine Analogues.",
+      "authors": [
+        "Nichols DE",
+        "Sassano MF",
+        "Halberstadt AL",
+        "Klein LM",
+        "Brandt SD",
+        "Elliott SP",
+        "Fiedler WJ"
+      ],
+      "primaryAuthor": "David E. Nichols",
+      "journal": "ACS chemical neuroscience",
+      "year": 2015,
+      "doi": "10.1021/cn500292d",
+      "citations": 71
+    },
+    {
+      "pmid": "15985612",
+      "title": "Differential activation of adenylate cyclase and receptor internalization by novel dopamine D1 receptor agonists.",
+      "authors": [
+        "Ryman-Rasmussen JP",
+        "Nichols DE",
+        "Mailman RB"
+      ],
+      "primaryAuthor": "David E. Nichols",
+      "journal": "Molecular pharmacology",
+      "year": 2005,
+      "doi": "10.1124/mol.105.012153",
+      "citations": 71
+    },
+    {
+      "pmid": "29408722",
+      "title": "Is LSD toxic?",
+      "authors": [
+        "Nichols DE",
+        "Grob CS"
+      ],
+      "primaryAuthor": "David E. Nichols",
+      "journal": "Forensic science international",
+      "year": 2018,
+      "doi": "10.1016/j.forsciint.2018.01.006",
+      "citations": 70
+    },
+    {
+      "pmid": "7568626",
+      "title": "LSD and structural analogs: pharmacological evaluation at D1 dopamine receptors.",
+      "authors": [
+        "Watts VJ",
+        "Lawler CP",
+        "Fox DR",
+        "Neve KA",
+        "Nichols DE",
+        "Mailman RB"
+      ],
+      "primaryAuthor": "David E. Nichols",
+      "journal": "Psychopharmacology",
+      "year": 1995,
+      "doi": "10.1007/BF02245940",
+      "citations": 70
+    },
+    {
+      "pmid": "7902811",
+      "title": "Dopamine D1 receptors: efficacy of full (dihydrexidine) vs. partial (SKF38393) agonists in primates vs. rodents.",
+      "authors": [
+        "Watts VJ",
+        "Lawler CP",
+        "Gilmore JH",
+        "Southerland SB",
+        "Nichols DE",
+        "Mailman RB"
+      ],
+      "primaryAuthor": "David E. Nichols",
+      "journal": "European journal of pharmacology",
+      "year": 1993,
+      "doi": "10.1016/0014-2999(93)90076-t",
+      "citations": 70
+    },
+    {
+      "pmid": "19893765",
+      "title": "Engineered G-protein Coupled Receptors are Powerful Tools to Investigate Biological Processes and Behaviors.",
+      "authors": [
+        "Nichols CD",
+        "Roth BL"
+      ],
+      "primaryAuthor": "Charles D. Nichols",
+      "journal": "Frontiers in molecular neuroscience",
+      "year": 2009,
+      "doi": "10.3389/neuro.02.016.2009",
+      "citations": 69
+    },
+    {
+      "pmid": "1473561",
+      "title": "p-methylthioamphetamine is a potent new non-neurotoxic serotonin-releasing agent.",
+      "authors": [
+        "Huang X",
+        "Marona-Lewicka D",
+        "Nichols DE"
+      ],
+      "primaryAuthor": "David E. Nichols",
+      "journal": "European journal of pharmacology",
+      "year": 1992,
+      "doi": "10.1016/0014-2999(92)90282-9",
+      "citations": 69
+    },
+    {
+      "pmid": "2536576",
+      "title": "Common receptors for hallucinogens in rat brain: a comparative autoradiographic study using [125I]LSD and [125I]DOI, a new psychotomimetic radioligand.",
+      "authors": [
+        "McKenna DJ",
+        "Nazarali AJ",
+        "Hoffman AJ",
+        "Nichols DE",
+        "Mathis CA",
+        "Saavedra JM"
+      ],
+      "primaryAuthor": "David E. Nichols",
+      "journal": "Brain research",
+      "year": 1989,
+      "doi": "10.1016/0006-8993(89)91535-7",
+      "citations": 68
+    },
+    {
+      "pmid": "27649637",
+      "title": "Psychedelics Recruit Multiple Cellular Types and Produce Complex Transcriptional Responses Within the Brain.",
+      "authors": [
+        "Martin DA",
+        "Nichols CD"
+      ],
+      "primaryAuthor": "Charles D. Nichols",
+      "journal": "EBioMedicine",
+      "year": 2016,
+      "doi": "10.1016/j.ebiom.2016.08.049",
+      "citations": 67
+    },
+    {
+      "pmid": "8584979",
+      "title": "Spare receptors and intrinsic activity: studies with D1 dopamine receptor agonists.",
+      "authors": [
+        "Watts VJ",
+        "Lawler CP",
+        "Gonzales AJ",
+        "Zhou QY",
+        "Civelli O",
+        "Nichols DE",
+        "Mailman RB"
+      ],
+      "primaryAuthor": "David E. Nichols",
+      "journal": "Synapse (New York, N.Y.)",
+      "year": 1995,
+      "doi": "10.1002/syn.890210211",
+      "citations": 67
+    },
+    {
+      "pmid": "11526741",
+      "title": "D1 dopamine receptors.",
+      "authors": [
+        "Huang X",
+        "Lawler CP",
+        "Lewis MM",
+        "Nichols DE",
+        "Mailman RB"
+      ],
+      "primaryAuthor": "David E. Nichols",
+      "journal": "International review of neurobiology",
+      "year": 2001,
+      "doi": "10.1016/s0074-7742(01)48014-7",
+      "citations": 66
+    },
+    {
+      "pmid": "7751943",
+      "title": "TRP, a protein essential for inositide-mediated Ca2+ influx is localized adjacent to the calcium stores in Drosophila photoreceptors.",
+      "authors": [
+        "Pollock JA",
+        "Assaf A",
+        "Peretz A",
+        "Nichols CD",
+        "Mojet MH",
+        "Hardie RC",
+        "Minke B"
+      ],
+      "primaryAuthor": "Charles D. Nichols",
+      "journal": "The Journal of neuroscience : the official journal of the Society for Neuroscience",
+      "year": 1995,
+      "doi": "10.1523/JNEUROSCI.15-05-03747.1995",
+      "citations": 66
+    },
+    {
+      "pmid": "8246240",
+      "title": "Synthesis and pharmacological examination of benzofuran, indan, and tetralin analogues of 3,4-(methylenedioxy)amphetamine.",
+      "authors": [
+        "Monte AP",
+        "Marona-Lewicka D",
+        "Cozzi NV",
+        "Nichols DE"
+      ],
+      "primaryAuthor": "David E. Nichols",
+      "journal": "Journal of medicinal chemistry",
+      "year": 1993,
+      "doi": "10.1021/jm00075a027",
+      "citations": 66
+    },
+    {
+      "pmid": "1722755",
+      "title": "Microdialysis studies on 3,4-methylenedioxyamphetamine and structurally related analogues.",
+      "authors": [
+        "Nash JF",
+        "Nichols DE"
+      ],
+      "primaryAuthor": "David E. Nichols",
+      "journal": "European journal of pharmacology",
+      "year": 1991,
+      "doi": "10.1016/0014-2999(91)90664-c",
+      "citations": 66
+    },
+    {
+      "pmid": "22404651",
+      "title": "A triple arg motif mediates α(2B)-adrenergic receptor interaction with Sec24C/D and export.",
+      "authors": [
+        "Dong C",
+        "Nichols CD",
+        "Guo J",
+        "Huang W",
+        "Lambert NA",
+        "Wu G"
+      ],
+      "primaryAuthor": "Charles D. Nichols",
+      "journal": "Traffic (Copenhagen, Denmark)",
+      "year": 2012,
+      "doi": "10.1111/j.1600-0854.2012.01351.x",
+      "citations": 64
+    },
+    {
+      "pmid": "17010161",
+      "title": "Serotonin 5-HT(2A) receptor activation induces 2-arachidonoylglycerol release through a phospholipase c-dependent mechanism.",
+      "authors": [
+        "Parrish JC",
+        "Nichols DE"
+      ],
+      "primaryAuthor": "David E. Nichols",
+      "journal": "Journal of neurochemistry",
+      "year": 2006,
+      "doi": "10.1111/j.1471-4159.2006.04173.x",
+      "citations": 64
+    },
+    {
+      "pmid": "11763161",
+      "title": "Parkinson's disease and D1 dopamine receptors.",
+      "authors": [
+        "Mailman R",
+        "Huang X",
+        "Nichols DE"
+      ],
+      "primaryAuthor": "David E. Nichols",
+      "journal": "Current opinion in investigational drugs (London, England : 2000)",
+      "year": 2001,
+      "citations": 64
+    },
+    {
+      "pmid": "29461039",
+      "title": "Dark Classics in Chemical Neuroscience: Lysergic Acid Diethylamide (LSD).",
+      "authors": [
+        "Nichols DE"
+      ],
+      "primaryAuthor": "David E. Nichols",
+      "journal": "ACS chemical neuroscience",
+      "year": 2018,
+      "doi": "10.1021/acschemneuro.8b00043",
+      "citations": 63
+    },
+    {
+      "pmid": "8568818",
+      "title": "Conformational analysis of D1 dopamine receptor agonists: pharmacophore assessment and receptor mapping.",
+      "authors": [
+        "Mottola DM",
+        "Laiter S",
+        "Watts VJ",
+        "Tropsha A",
+        "Wyrick SD",
+        "Nichols DE",
+        "Mailman RB"
+      ],
+      "primaryAuthor": "David E. Nichols",
+      "journal": "Journal of medicinal chemistry",
+      "year": 1996,
+      "doi": "10.1021/jm9502100",
+      "citations": 63
+    },
+    {
+      "pmid": "18468904",
+      "title": "High specific activity tritium-labeled N-(2-methoxybenzyl)-2,5-dimethoxy-4-iodophenethylamine (INBMeO): a high-affinity 5-HT2A receptor-selective agonist radioligand.",
+      "authors": [
+        "Nichols DE",
+        "Frescas SP",
+        "Chemel BR",
+        "Rehder KS",
+        "Zhong D",
+        "Lewin AH"
+      ],
+      "primaryAuthor": "David E. Nichols",
+      "journal": "Bioorganic & medicinal chemistry",
+      "year": 2008,
+      "doi": "10.1016/j.bmc.2008.04.050",
+      "citations": 62
+    },
+    {
+      "pmid": "17618679",
+      "title": "Further evidence that the delayed temporal dopaminergic effects of LSD are mediated by a mechanism different than the first temporal phase of action.",
+      "authors": [
+        "Marona-Lewicka D",
+        "Nichols DE"
+      ],
+      "primaryAuthor": "David E. Nichols",
+      "journal": "Pharmacology, biochemistry, and behavior",
+      "year": 2007,
+      "doi": "10.1016/j.pbb.2007.06.001",
+      "citations": 61
+    },
+    {
+      "pmid": "12373423",
+      "title": "Re-evaluation of lisuride pharmacology: 5-hydroxytryptamine1A receptor-mediated behavioral effects overlap its other properties in rats.",
+      "authors": [
+        "Marona-Lewicka D",
+        "Kurrasch-Orbaugh DM",
+        "Selken JR",
+        "Cumbay MG",
+        "Lisnicchia JG",
+        "Nichols DE"
+      ],
+      "primaryAuthor": "David E. Nichols",
+      "journal": "Psychopharmacology",
+      "year": 2002,
+      "doi": "10.1007/s00213-002-1141-z",
+      "citations": 60
+    },
+    {
+      "pmid": "7996545",
+      "title": "1-(2,5-Dimethoxy-4-(trifluoromethyl)phenyl)-2-aminopropane: a potent serotonin 5-HT2A/2C agonist.",
+      "authors": [
+        "Nichols DE",
+        "Frescas S",
+        "Marona-Lewicka D",
+        "Huang X",
+        "Roth BL",
+        "Gudelsky GA",
+        "Nash JF"
+      ],
+      "primaryAuthor": "David E. Nichols",
+      "journal": "Journal of medicinal chemistry",
+      "year": 1994,
+      "doi": "10.1021/jm00051a011",
+      "citations": 60
+    },
+    {
+      "pmid": "21352832",
+      "title": "An animal model of schizophrenia based on chronic LSD administration: old idea, new results.",
+      "authors": [
+        "Marona-Lewicka D",
+        "Nichols CD",
+        "Nichols DE"
+      ],
+      "primaryAuthor": "David E. Nichols",
+      "journal": "Neuropharmacology",
+      "year": 2011,
+      "doi": "10.1016/j.neuropharm.2011.02.006",
+      "citations": 59
+    },
+    {
+      "pmid": "17715398",
+      "title": "Assessment of the roles of serines 5.43(239) and 5.46(242) for binding and potency of agonist ligands at the human serotonin 5-HT2A receptor.",
+      "authors": [
+        "Braden MR",
+        "Nichols DE"
+      ],
+      "primaryAuthor": "David E. Nichols",
+      "journal": "Molecular pharmacology",
+      "year": 2007,
+      "doi": "10.1124/mol.107.039255",
+      "citations": 58
+    },
+    {
+      "pmid": "8749023",
+      "title": "Psychostimulant-like effects of p-fluoroamphetamine in the rat.",
+      "authors": [
+        "Marona-Lewicka D",
+        "Rhee GS",
+        "Sprague JE",
+        "Nichols DE"
+      ],
+      "primaryAuthor": "David E. Nichols",
+      "journal": "European journal of pharmacology",
+      "year": 1995,
+      "doi": "10.1016/0014-2999(95)00478-5",
+      "citations": 58
+    },
+    {
+      "pmid": "6256053",
+      "title": "Comparison of biochemical and histochemical techniques for estrogen receptor analyses in mammary carcinoma.",
+      "authors": [
+        "McCarty KS Jr",
+        "Woodard BH",
+        "Nichols DE",
+        "Wilkinson W",
+        "McCarty KS Sr"
+      ],
+      "primaryAuthor": "David E. Nichols",
+      "journal": "Cancer",
+      "year": 1980,
+      "doi": "10.1002/1097-0142(19801215)46:12+<2842::aid-cncr2820461422>3.0.co;2-o",
+      "citations": 58
+    },
+    {
+      "pmid": "29095071",
+      "title": "N,N-dimethyltryptamine and the pineal gland: Separating fact from myth.",
+      "authors": [
+        "Nichols DE"
+      ],
+      "primaryAuthor": "David E. Nichols",
+      "journal": "Journal of psychopharmacology (Oxford, England)",
+      "year": 2018,
+      "doi": "10.1177/0269881117736919",
+      "citations": 57
+    },
+    {
+      "pmid": "24704148",
+      "title": "Chronic LSD alters gene expression profiles in the mPFC relevant to schizophrenia.",
+      "authors": [
+        "Martin DA",
+        "Marona-Lewicka D",
+        "Nichols DE",
+        "Nichols CD"
+      ],
+      "primaryAuthor": "David E. Nichols",
+      "journal": "Neuropharmacology",
+      "year": 2014,
+      "doi": "10.1016/j.neuropharm.2014.03.013",
+      "citations": 56
+    },
+    {
+      "pmid": "15255935",
+      "title": "Molecular genetic responses to lysergic acid diethylamide include transcriptional activation of MAP kinase phosphatase-1, C/EBP-beta and ILAD-1, a novel gene with homology to arrestins.",
+      "authors": [
+        "Nichols CD",
+        "Sanders-Bush E"
+      ],
+      "primaryAuthor": "Charles D. Nichols",
+      "journal": "Journal of neurochemistry",
+      "year": 2004,
+      "doi": "10.1111/j.1471-4159.2004.02515.x",
+      "citations": 56
+    },
+    {
+      "pmid": "1684499",
+      "title": "Behavioral effects in the rat of dihydrexidine, a high-potency, full-efficacy D1 dopamine receptor agonist.",
+      "authors": [
+        "Darney KJ Jr",
+        "Lewis MH",
+        "Brewster WK",
+        "Nichols DE",
+        "Mailman RB"
+      ],
+      "primaryAuthor": "David E. Nichols",
+      "journal": "Neuropsychopharmacology : official publication of the American College of Neuropsychopharmacology",
+      "year": 1991,
+      "citations": 55
+    },
+    {
+      "pmid": "1979813",
+      "title": "(+)-N-methyl-1-(1,3-benzodioxol-5-yl)-2-butanamine as a discriminative stimulus in studies of 3,4-methylenedioxy-methamphetamine-like behavioral activity.",
+      "authors": [
+        "Oberlender R",
+        "Nichols DE"
+      ],
+      "primaryAuthor": "David E. Nichols",
+      "journal": "The Journal of pharmacology and experimental therapeutics",
+      "year": 1990,
+      "citations": 55
+    },
+    {
+      "pmid": "7996543",
+      "title": "Synthesis and molecular modeling of 1-phenyl-1,2,3,4-tetrahydroisoquinolines and related 5,6,8,9-tetrahydro-13bH-dibenzo[a,h]quinolizines as D1 dopamine antagonists.",
+      "authors": [
+        "Minor DL",
+        "Wyrick SD",
+        "Charifson PS",
+        "Watts VJ",
+        "Nichols DE",
+        "Mailman RB"
+      ],
+      "primaryAuthor": "David E. Nichols",
+      "journal": "Journal of medicinal chemistry",
+      "year": 1994,
+      "doi": "10.1021/jm00051a008",
+      "citations": 54
+    },
+    {
+      "pmid": "2886355",
+      "title": "3,4-Methylenedioxyethylamphetamine (MDE), a novel analogue of MDMA, produces long-lasting depletion of serotonin in the rat brain.",
+      "authors": [
+        "Ricaurte GA",
+        "Finnegan KF",
+        "Nichols DE",
+        "DeLanney LE",
+        "Irwin I",
+        "Langston JW"
+      ],
+      "primaryAuthor": "David E. Nichols",
+      "journal": "European journal of pharmacology",
+      "year": 1987,
+      "doi": "10.1016/0014-2999(87)90233-0",
+      "citations": 54
+    },
+    {
+      "pmid": "8558526",
+      "title": "9-Dihydroxy-2,3,7,11b-tetrahydro-1H-naph[1,2,3-de]isoquinoline: a potent full dopamine D1 agonist containing a rigid-beta-phenyldopamine pharmacophore.",
+      "authors": [
+        "Ghosh D",
+        "Snyder SE",
+        "Watts VJ",
+        "Mailman RB",
+        "Nichols DE"
+      ],
+      "primaryAuthor": "David E. Nichols",
+      "journal": "Journal of medicinal chemistry",
+      "year": 1996,
+      "doi": "10.1021/jm950707+",
+      "citations": 53
+    },
+    {
+      "pmid": "2315361",
+      "title": "[125I]-2-(2,5-dimethoxy-4-iodophenyl)aminoethane ([125I]-2C-I) as a label for the 5-HT2 receptor in rat frontal cortex.",
+      "authors": [
+        "Johnson MP",
+        "Mathis CA",
+        "Shulgin AT",
+        "Hoffman AJ",
+        "Nichols DE"
+      ],
+      "primaryAuthor": "David E. Nichols",
+      "journal": "Pharmacology, biochemistry, and behavior",
+      "year": 1990,
+      "doi": "10.1016/0091-3057(90)90228-a",
+      "citations": 53
+    },
+    {
+      "pmid": "23336049",
+      "title": "Extensive rigid analogue design maps the binding conformation of potent N-benzylphenethylamine 5-HT2A serotonin receptor agonist ligands.",
+      "authors": [
+        "Juncosa JI Jr",
+        "Hansen M",
+        "Bonner LA",
+        "Cueva JP",
+        "Maglathlin R",
+        "McCorvy JD",
+        "Marona-Lewicka D",
+        "Lill MA",
+        "Nichols DE"
+      ],
+      "primaryAuthor": "David E. Nichols",
+      "journal": "ACS chemical neuroscience",
+      "year": 2013,
+      "doi": "10.1021/cn3000668",
+      "citations": 52
+    },
+    {
+      "pmid": "17478886",
+      "title": "Identification of neuroprotective compounds of caenorhabditis elegans dopaminergic neurons against 6-OHDA.",
+      "authors": [
+        "Marvanova M",
+        "Nichols CD"
+      ],
+      "primaryAuthor": "Charles D. Nichols",
+      "journal": "Journal of molecular neuroscience : MN",
+      "year": 2007,
+      "doi": "10.1385/jmn/31:02:127",
+      "citations": 52
+    },
+    {
+      "pmid": "10090793",
+      "title": "Thieno[3,2-b]- and thieno[2,3-b]pyrrole bioisosteric analogues of the hallucinogen and serotonin agonist N,N-dimethyltryptamine.",
+      "authors": [
+        "Blair JB",
+        "Marona-Lewicka D",
+        "Kanthasamy A",
+        "Lucaites VL",
+        "Nelson DL",
+        "Nichols DE"
+      ],
+      "primaryAuthor": "David E. Nichols",
+      "journal": "Journal of medicinal chemistry",
+      "year": 1999,
+      "doi": "10.1021/jm980692q",
+      "citations": 52
+    },
+    {
+      "pmid": "2140899",
+      "title": "Comparative serotonin neurotoxicity of the stereoisomers of fenfluramine and norfenfluramine.",
+      "authors": [
+        "Johnson MP",
+        "Nichols DE"
+      ],
+      "primaryAuthor": "David E. Nichols",
+      "journal": "Pharmacology, biochemistry, and behavior",
+      "year": 1990,
+      "doi": "10.1016/0091-3057(90)90133-3",
+      "citations": 51
+    },
+    {
+      "pmid": "2575223",
+      "title": "Structure-activity relationships of MDMA-like substances.",
+      "authors": [
+        "Nichols DE",
+        "Oberlender R"
+      ],
+      "primaryAuthor": "David E. Nichols",
+      "journal": "NIDA research monograph",
+      "year": 1989,
+      "citations": 51
+    },
+    {
+      "pmid": "27265891",
+      "title": "Return of the lysergamides. Part II: Analytical and behavioural characterization of N(6) -allyl-6-norlysergic acid diethylamide (AL-LAD) and (2'S,4'S)-lysergic acid 2,4-dimethylazetidide (LSZ).",
+      "authors": [
+        "Brandt SD",
+        "Kavanagh PV",
+        "Westphal F",
+        "Elliott SP",
+        "Wallach J",
+        "Colestock T",
+        "Burrow TE",
+        "Chapman SJ",
+        "Stratford A",
+        "Nichols DE",
+        "Halberstadt AL"
+      ],
+      "primaryAuthor": "David E. Nichols",
+      "journal": "Drug testing and analysis",
+      "year": 2017,
+      "doi": "10.1002/dta.1985",
+      "citations": 50
+    },
+    {
+      "pmid": "7608904",
+      "title": "Synthesis and evaluation of 6,7-dihydroxy-2,3,4,8,9,13b-hexahydro-1H- benzo[6,7]cyclohepta[1,2,3-ef][3]benzazepine, 6,7-dihydroxy- 1,2,3,4,8,12b-hexahydroanthr[10,4a,4-cd]azepine, and 10-(aminomethyl)-9,10- dihydro-1,2-dihydroxyanthracene as conformationally restricted analogs of beta-phenyldopamine.",
+      "authors": [
+        "Snyder SE",
+        "Aviles-Garay FA",
+        "Chakraborti R",
+        "Nichols DE",
+        "Watts VJ",
+        "Mailman RB"
+      ],
+      "primaryAuthor": "David E. Nichols",
+      "journal": "Journal of medicinal chemistry",
+      "year": 1995,
+      "doi": "10.1021/jm00013a015",
+      "citations": 50
+    },
+    {
+      "pmid": "11754490",
+      "title": "In vivo microdialysis and conditioned place preference studies in rats are consistent with abuse potential of tramadol.",
+      "authors": [
+        "Sprague JE",
+        "Leifheit M",
+        "Selken J",
+        "Milks MM",
+        "Kinder DH",
+        "Nichols DE"
+      ],
+      "primaryAuthor": "David E. Nichols",
+      "journal": "Synapse (New York, N.Y.)",
+      "year": 2002,
+      "doi": "10.1002/syn.10025",
+      "citations": 48
+    },
+    {
+      "pmid": "35401275",
+      "title": "Entactogens: How the Name for a Novel Class of Psychoactive Agents Originated.",
+      "authors": [
+        "Nichols DE"
+      ],
+      "primaryAuthor": "David E. Nichols",
+      "journal": "Frontiers in psychiatry",
+      "year": 2022,
+      "doi": "10.3389/fpsyt.2022.863088",
+      "citations": 47
+    },
+    {
+      "pmid": "24012754",
+      "title": "DREADDs in Drosophila: a pharmacogenetic approach for controlling behavior, neuronal signaling, and physiology in the fly.",
+      "authors": [
+        "Becnel J",
+        "Johnson O",
+        "Majeed ZR",
+        "Tran V",
+        "Yu B",
+        "Roth BL",
+        "Cooper RL",
+        "Kerut EK",
+        "Nichols CD"
+      ],
+      "primaryAuthor": "Charles D. Nichols",
+      "journal": "Cell reports",
+      "year": 2013,
+      "doi": "10.1016/j.celrep.2013.08.003",
+      "citations": 47
+    },
+    {
+      "pmid": "1674539",
+      "title": "Synthesis and pharmacological examination of 1-(3-methoxy-4-methylphenyl)-2-aminopropane and 5-methoxy-6-methyl-2-aminoindan: similarities to 3,4-(methylenedioxy)methamphetamine (MDMA).",
+      "authors": [
+        "Johnson MP",
+        "Frescas SP",
+        "Oberlender R",
+        "Nichols DE"
+      ],
+      "primaryAuthor": "David E. Nichols",
+      "journal": "Journal of medicinal chemistry",
+      "year": 1991,
+      "doi": "10.1021/jm00109a020",
+      "citations": 47
+    },
+    {
+      "pmid": "3437942",
+      "title": "Binding to the serotonin 5-HT2 receptor by the enantiomers of 125I-DOI.",
+      "authors": [
+        "Johnson MP",
+        "Hoffman AJ",
+        "Nichols DE",
+        "Mathis CA"
+      ],
+      "primaryAuthor": "David E. Nichols",
+      "journal": "Neuropharmacology",
+      "year": 1987,
+      "doi": "10.1016/0028-3908(87)90138-9",
+      "citations": 47
+    },
+    {
+      "pmid": "31626791",
+      "title": "5-HT(2) receptor activation alleviates airway inflammation and structural remodeling in a chronic mouse asthma model.",
+      "authors": [
+        "Flanagan TW",
+        "Sebastian MN",
+        "Battaglia DM",
+        "Foster TP",
+        "Cormier SA",
+        "Nichols CD"
+      ],
+      "primaryAuthor": "Charles D. Nichols",
+      "journal": "Life sciences",
+      "year": 2019,
+      "doi": "10.1016/j.lfs.2019.116790",
+      "citations": 46
+    },
+    {
+      "pmid": "28585392",
+      "title": "Return of the lysergamides. Part IV: Analytical and pharmacological characterization of lysergic acid morpholide (LSM-775).",
+      "authors": [
+        "Brandt SD",
+        "Kavanagh PV",
+        "Twamley B",
+        "Westphal F",
+        "Elliott SP",
+        "Wallach J",
+        "Stratford A",
+        "Klein LM",
+        "McCorvy JD",
+        "Nichols DE",
+        "Halberstadt AL"
+      ],
+      "primaryAuthor": "David E. Nichols",
+      "journal": "Drug testing and analysis",
+      "year": 2018,
+      "doi": "10.1002/dta.2222",
+      "citations": 46
+    },
+    {
+      "pmid": "17154515",
+      "title": "trans-2,3-dihydroxy-6a,7,8,12b-tetrahydro-6H-chromeno[3,4-c]isoquinoline: synthesis, resolution, and preliminary pharmacological characterization of a new dopamine D1 receptor full agonist.",
+      "authors": [
+        "Cueva JP",
+        "Giorgioni G",
+        "Grubbs RA",
+        "Chemel BR",
+        "Watts VJ",
+        "Nichols DE"
+      ],
+      "primaryAuthor": "David E. Nichols",
+      "journal": "Journal of medicinal chemistry",
+      "year": 2006,
+      "doi": "10.1021/jm0604979",
+      "citations": 46
+    },
+    {
+      "pmid": "12510883",
+      "title": "A homology-based model of the human 5-HT2A receptor derived from an in silico activated G-protein coupled receptor.",
+      "authors": [
+        "Chambers JJ",
+        "Nichols DE"
+      ],
+      "primaryAuthor": "David E. Nichols",
+      "journal": "Journal of computer-aided molecular design",
+      "year": 2002,
+      "doi": "10.1023/a:1021275430021",
+      "citations": 46
+    },
+    {
+      "pmid": "11160615",
+      "title": "Dinapsoline: characterization of a D1 dopamine receptor agonist in a rat model of Parkinson's disease.",
+      "authors": [
+        "Gulwadi AG",
+        "Korpinen CD",
+        "Mailman RB",
+        "Nichols DE",
+        "Sit SY",
+        "Taber MT"
+      ],
+      "primaryAuthor": "David E. Nichols",
+      "journal": "The Journal of pharmacology and experimental therapeutics",
+      "year": 2001,
+      "citations": 46
+    },
+    {
+      "pmid": "17640955",
+      "title": "Ambient temperature effects on 3,4-methylenedioxymethamphetamine-induced thermodysregulation and pharmacokinetics in male monkeys.",
+      "authors": [
+        "Banks ML",
+        "Sprague JE",
+        "Kisor DF",
+        "Czoty PW",
+        "Nichols DE",
+        "Nader MA"
+      ],
+      "primaryAuthor": "David E. Nichols",
+      "journal": "Drug metabolism and disposition: the biological fate of chemicals",
+      "year": 2007,
+      "doi": "10.1124/dmd.107.016261",
+      "citations": 45
+    },
+    {
+      "pmid": "12435434",
+      "title": "Hallucinogens and Drosophila: linking serotonin receptor activation to behavior.",
+      "authors": [
+        "Nichols CD",
+        "Ronesi J",
+        "Pratt W",
+        "Sanders-Bush E"
+      ],
+      "primaryAuthor": "Charles D. Nichols",
+      "journal": "Neuroscience",
+      "year": 2002,
+      "doi": "10.1016/s0306-4522(02)00354-8",
+      "citations": 44
+    },
+    {
+      "pmid": "7912934",
+      "title": "Social reactivity and D1 dopamine receptors: studies in mice selectively bred for high and low levels of aggression.",
+      "authors": [
+        "Lewis MH",
+        "Gariépy JL",
+        "Gendreau P",
+        "Nichols DE",
+        "Mailman RB"
+      ],
+      "primaryAuthor": "David E. Nichols",
+      "journal": "Neuropsychopharmacology : official publication of the American College of Neuropsychopharmacology",
+      "year": 1994,
+      "doi": "10.1038/npp.1994.13",
+      "citations": 44
+    },
+    {
+      "pmid": "7328594",
+      "title": "Dopamine agonist properties of N-alkyl-4-(3,4-dihydroxyphenyl)-1,2,3,4-tetrahydroisoquinolines.",
+      "authors": [
+        "Jacob JN",
+        "Nichols DE",
+        "Kohli JD",
+        "Glock D"
+      ],
+      "primaryAuthor": "David E. Nichols",
+      "journal": "Journal of medicinal chemistry",
+      "year": 1981,
+      "doi": "10.1021/jm00140a021",
+      "citations": 44
+    },
+    {
+      "pmid": "23115394",
+      "title": "Non-respiratory indications for polysomnography and related procedures in children: an evidence-based review.",
+      "authors": [
+        "Kotagal S",
+        "Nichols CD",
+        "Grigg-Damberger MM",
+        "Marcus CL",
+        "Witmans MB",
+        "Kirk VG",
+        "D'Andrea LA",
+        "Hoban TF"
+      ],
+      "primaryAuthor": "Charles D. Nichols",
+      "journal": "Sleep",
+      "year": 2012,
+      "doi": "10.5665/sleep.2188",
+      "citations": 43
+    },
+    {
+      "pmid": "18296055",
+      "title": "The role of lipophilicity in determining binding affinity and functional activity for 5-HT2A receptor ligands.",
+      "authors": [
+        "Parker MA",
+        "Kurrasch DM",
+        "Nichols DE"
+      ],
+      "primaryAuthor": "David E. Nichols",
+      "journal": "Bioorganic & medicinal chemistry",
+      "year": 2008,
+      "doi": "10.1016/j.bmc.2008.02.033",
+      "citations": 43
+    },
+    {
+      "pmid": "17363047",
+      "title": "Alpha1-adrenergic receptors mediate the locomotor response to systemic administration of (+/-)-3,4-methylenedioxymethamphetamine (MDMA) in rats.",
+      "authors": [
+        "Selken J",
+        "Nichols DE"
+      ],
+      "primaryAuthor": "David E. Nichols",
+      "journal": "Pharmacology, biochemistry, and behavior",
+      "year": 2007,
+      "doi": "10.1016/j.pbb.2007.02.006",
+      "citations": 43
+    },
+    {
+      "pmid": "40046566",
+      "title": "Psychedelic Commercialization: A Wide-Spanning Overview of the Emerging Psychedelic Industry.",
+      "authors": [
+        "Aday JS",
+        "Barnett BS",
+        "Grossman D",
+        "Murnane KS",
+        "Nichols CD",
+        "Hendricks PS"
+      ],
+      "primaryAuthor": "Charles D. Nichols",
+      "journal": "Psychedelic medicine (New Rochelle, N.Y.)",
+      "year": 2023,
+      "doi": "10.1089/psymed.2023.0013",
+      "citations": 42
+    },
+    {
+      "pmid": "1120990",
+      "title": "Correlation of psychotomimetic activity of phenethylamines and amphetamines with 1-octanol-water partition coefficients.",
+      "authors": [
+        "Barfknecht CF",
+        "Nichols DE"
+      ],
+      "primaryAuthor": "David E. Nichols",
+      "journal": "Journal of medicinal chemistry",
+      "year": 1975,
+      "doi": "10.1021/jm00236a023",
+      "citations": 42
+    },
+    {
+      "pmid": "32116806",
+      "title": "Population Survey Data Informing the Therapeutic Potential of Classic and Novel Phenethylamine, Tryptamine, and Lysergamide Psychedelics.",
+      "authors": [
+        "Sexton JD",
+        "Nichols CD",
+        "Hendricks PS"
+      ],
+      "primaryAuthor": "Charles D. Nichols",
+      "journal": "Frontiers in psychiatry",
+      "year": 2019,
+      "doi": "10.3389/fpsyt.2019.00896",
+      "citations": 41
+    },
+    {
+      "pmid": "28677095",
+      "title": "The Effects of Hallucinogens on Gene Expression.",
+      "authors": [
+        "Martin DA",
+        "Nichols CD"
+      ],
+      "primaryAuthor": "Charles D. Nichols",
+      "journal": "Current topics in behavioral neurosciences",
+      "year": 2018,
+      "doi": "10.1007/7854_2017_479",
+      "citations": 41
+    },
+    {
+      "pmid": "8864689",
+      "title": "5-HT2A receptor antagonists inhibit potassium-stimulated gamma-aminobutyric acid release in rat frontal cortex.",
+      "authors": [
+        "Cozzi NV",
+        "Nichols DE"
+      ],
+      "primaryAuthor": "David E. Nichols",
+      "journal": "European journal of pharmacology",
+      "year": 1996,
+      "doi": "10.1016/0014-2999(96)00325-1",
+      "citations": 41
+    },
+    {
+      "pmid": "7031221",
+      "title": "Structure-activity relationships of phenethylamine hallucinogens.",
+      "authors": [
+        "Nichols DE"
+      ],
+      "primaryAuthor": "David E. Nichols",
+      "journal": "Journal of pharmaceutical sciences",
+      "year": 1981,
+      "doi": "10.1002/jps.2600700802",
+      "citations": 41
+    },
+    {
+      "pmid": "7711",
+      "title": "Structural correlation between apomorphine and LSD: involvement of dopamine as well as serotonin in the actions of hallucinogens.",
+      "authors": [
+        "Nichols DE"
+      ],
+      "primaryAuthor": "David E. Nichols",
+      "journal": "Journal of theoretical biology",
+      "year": 1976,
+      "doi": "10.1016/s0022-5193(76)80030-6",
+      "citations": 41
+    },
+    {
+      "pmid": "16277614",
+      "title": "Differential phospholipase C activation by phenylalkylamine serotonin 5-HT 2A receptor agonists.",
+      "authors": [
+        "Parrish JC",
+        "Braden MR",
+        "Gundy E",
+        "Nichols DE"
+      ],
+      "primaryAuthor": "David E. Nichols",
+      "journal": "Journal of neurochemistry",
+      "year": 2005,
+      "doi": "10.1111/j.1471-4159.2005.03477.x",
+      "citations": 40
+    },
+    {
+      "pmid": "7566481",
+      "title": "\"Full\" dopamine D1 agonists in human caudate: biochemical properties and therapeutic implications.",
+      "authors": [
+        "Gilmore JH",
+        "Watts VJ",
+        "Lawler CP",
+        "Noll EP",
+        "Nichols DE",
+        "Mailman RB"
+      ],
+      "primaryAuthor": "David E. Nichols",
+      "journal": "Neuropharmacology",
+      "year": 1995,
+      "doi": "10.1016/0028-3908(95)00014-w",
+      "citations": 40
+    },
+    {
+      "pmid": "1992127",
+      "title": "2,3-Dihydrobenzofuran analogues of hallucinogenic phenethylamines.",
+      "authors": [
+        "Nichols DE",
+        "Snyder SE",
+        "Oberlender R",
+        "Johnson MP",
+        "Huang XM"
+      ],
+      "primaryAuthor": "David E. Nichols",
+      "journal": "Journal of medicinal chemistry",
+      "year": 1991,
+      "doi": "10.1021/jm00105a043",
+      "citations": 40
+    },
+    {
+      "pmid": "12175458",
+      "title": "An antisense oligonucleotide targeted at MAO-B attenuates rat striatal serotonergic neurotoxicity induced by MDMA.",
+      "authors": [
+        "Falk EM",
+        "Cook VJ",
+        "Nichols DE",
+        "Sprague JE"
+      ],
+      "primaryAuthor": "David E. Nichols",
+      "journal": "Pharmacology, biochemistry, and behavior",
+      "year": 2002,
+      "doi": "10.1016/s0091-3057(02)00728-1",
+      "citations": 39
+    },
+    {
+      "pmid": "1982656",
+      "title": "Behavioral, biochemical and neurotoxicological actions of the alpha-ethyl homologue of p-chloroamphetamine.",
+      "authors": [
+        "Johnson MP",
+        "Huang XM",
+        "Oberlender R",
+        "Nash JF",
+        "Nichols DE"
+      ],
+      "primaryAuthor": "David E. Nichols",
+      "journal": "European journal of pharmacology",
+      "year": 1990,
+      "doi": "10.1016/0014-2999(90)94090-k",
+      "citations": 39
+    },
+    {
+      "pmid": "904435",
+      "title": "Directional lipophilic character in a series of psychotomimetic phenethylamine derivatives.",
+      "authors": [
+        "Nichols DE",
+        "Shulgin AT",
+        "Dyer DC"
+      ],
+      "primaryAuthor": "David E. Nichols",
+      "journal": "Life sciences",
+      "year": 1977,
+      "doi": "10.1016/0024-3205(77)90099-6",
+      "citations": 39
+    },
+    {
+      "pmid": "24218119",
+      "title": "Echo-guided mitral repair.",
+      "authors": [
+        "Drake DH",
+        "Zimmerman KG",
+        "Hepner AM",
+        "Nichols CD"
+      ],
+      "primaryAuthor": "Charles D. Nichols",
+      "journal": "Circulation. Cardiovascular imaging",
+      "year": 2014,
+      "doi": "10.1161/CIRCIMAGING.112.000458",
+      "citations": 38
+    },
+    {
+      "pmid": "18604600",
+      "title": "Dopamine D4 receptor involvement in the discriminative stimulus effects in rats of LSD, but not the phenethylamine hallucinogen DOI.",
+      "authors": [
+        "Marona-Lewicka D",
+        "Chemel BR",
+        "Nichols DE"
+      ],
+      "primaryAuthor": "David E. Nichols",
+      "journal": "Psychopharmacology",
+      "year": 2009,
+      "doi": "10.1007/s00213-008-1238-0",
+      "citations": 38
+    },
+    {
+      "pmid": "7925587",
+      "title": "Behavioral effects of the highly selective serotonin releasing agent 5-methoxy-6-methyl-2-aminoindan.",
+      "authors": [
+        "Marona-Lewicka D",
+        "Nichols DE"
+      ],
+      "primaryAuthor": "David E. Nichols",
+      "journal": "European journal of pharmacology",
+      "year": 1994,
+      "doi": "10.1016/0014-2999(94)90051-5",
+      "citations": 38
+    },
+    {
+      "pmid": "8104811",
+      "title": "5-HT2 receptor-mediated potentiation of dopamine synthesis and central serotonergic deficits.",
+      "authors": [
+        "Huang X",
+        "Nichols DE"
+      ],
+      "primaryAuthor": "David E. Nichols",
+      "journal": "European journal of pharmacology",
+      "year": 1993,
+      "doi": "10.1016/0014-2999(93)90859-g",
+      "citations": 38
+    },
+    {
+      "pmid": "40418878",
+      "title": "5-HT(2A) receptors: Pharmacology and functional selectivity.",
+      "authors": [
+        "Cummins BR",
+        "Billac GB",
+        "Nichols DE",
+        "Nichols CD"
+      ],
+      "primaryAuthor": "David E. Nichols",
+      "journal": "Pharmacological reviews",
+      "year": 2025,
+      "doi": "10.1016/j.pharmr.2025.100059",
+      "citations": 37
+    },
+    {
+      "pmid": "31571840",
+      "title": "Interrelationship between depression, anxiety, pain, and treatment adherence in hemophilia: results from a US cross-sectional survey.",
+      "authors": [
+        "Witkop ML",
+        "Lambing A",
+        "Nichols CD",
+        "Munn JE",
+        "Anderson TL",
+        "Tortella BJ"
+      ],
+      "primaryAuthor": "Charles D. Nichols",
+      "journal": "Patient preference and adherence",
+      "year": 2019,
+      "doi": "10.2147/PPA.S212723",
+      "citations": 37
+    },
+    {
+      "pmid": "7914538",
+      "title": "Dopaminergic benzo[a]phenanthridines: resolution and pharmacological evaluation of the enantiomers of dihydrexidine, the full efficacy D1 dopamine receptor agonist.",
+      "authors": [
+        "Knoerzer TA",
+        "Nichols DE",
+        "Brewster WK",
+        "Watts VJ",
+        "Mottola D",
+        "Mailman RB"
+      ],
+      "primaryAuthor": "David E. Nichols",
+      "journal": "Journal of medicinal chemistry",
+      "year": 1994,
+      "doi": "10.1021/jm00041a025",
+      "citations": 37
+    },
+    {
+      "pmid": "28342178",
+      "title": "Return of the lysergamides. Part III: Analytical characterization of N(6) -ethyl-6-norlysergic acid diethylamide (ETH-LAD) and 1-propionyl ETH-LAD (1P-ETH-LAD).",
+      "authors": [
+        "Brandt SD",
+        "Kavanagh PV",
+        "Westphal F",
+        "Elliott SP",
+        "Wallach J",
+        "Stratford A",
+        "Nichols DE",
+        "Halberstadt AL"
+      ],
+      "primaryAuthor": "David E. Nichols",
+      "journal": "Drug testing and analysis",
+      "year": 2017,
+      "doi": "10.1002/dta.2196",
+      "citations": 36
+    },
+    {
+      "pmid": "31530895",
+      "title": "Activation of 5-HT(2) Receptors Reduces Inflammation in Vascular Tissue and Cholesterol Levels in High-Fat Diet-Fed Apolipoprotein E Knockout Mice.",
+      "authors": [
+        "Flanagan TW",
+        "Sebastian MN",
+        "Battaglia DM",
+        "Foster TP",
+        "Maillet EL",
+        "Nichols CD"
+      ],
+      "primaryAuthor": "Charles D. Nichols",
+      "journal": "Scientific reports",
+      "year": 2019,
+      "doi": "10.1038/s41598-019-49987-0",
+      "citations": 35
+    },
+    {
+      "pmid": "28135061",
+      "title": "Neurocytometry: Flow Cytometric Sorting of Specific Neuronal Populations from Human and Rodent Brain.",
+      "authors": [
+        "Martin D",
+        "Xu J",
+        "Porretta C",
+        "Nichols CD"
+      ],
+      "primaryAuthor": "Charles D. Nichols",
+      "journal": "ACS chemical neuroscience",
+      "year": 2017,
+      "doi": "10.1021/acschemneuro.6b00374",
+      "citations": 35
+    },
+    {
+      "pmid": "3385733",
+      "title": "Synthesis and serotonin receptor affinities of a series of enantiomers of alpha-methyltryptamines: evidence for the binding conformation of tryptamines at serotonin 5-HT1B receptors.",
+      "authors": [
+        "Nichols DE",
+        "Lloyd DH",
+        "Johnson MP",
+        "Hoffman AJ"
+      ],
+      "primaryAuthor": "David E. Nichols",
+      "journal": "Journal of medicinal chemistry",
+      "year": 1988,
+      "doi": "10.1021/jm00402a026",
+      "citations": 35
+    },
+    {
+      "pmid": "4032428",
+      "title": "Synthesis and LSD-like discriminative stimulus properties in a series of N(6)-alkyl norlysergic acid N,N-diethylamide derivatives.",
+      "authors": [
+        "Hoffman AJ",
+        "Nichols DE"
+      ],
+      "primaryAuthor": "David E. Nichols",
+      "journal": "Journal of medicinal chemistry",
+      "year": 1985,
+      "doi": "10.1021/jm00147a022",
+      "citations": 35
+    },
+    {
+      "pmid": "33860179",
+      "title": "Structure-Activity Relationship Analysis of Psychedelics in a Rat Model of Asthma Reveals the Anti-Inflammatory Pharmacophore.",
+      "authors": [
+        "Flanagan TW",
+        "Billac GB",
+        "Landry AN",
+        "Sebastian MN",
+        "Cormier SA",
+        "Nichols CD"
+      ],
+      "primaryAuthor": "Charles D. Nichols",
+      "journal": "ACS pharmacology & translational science",
+      "year": 2021,
+      "doi": "10.1021/acsptsci.0c00063",
+      "citations": 34
+    },
+    {
+      "pmid": "15308297",
+      "title": "3,4-methylenedioxymethamphetamine (MDMA, ecstasy)-mediated production of hydrogen peroxide in an in vitro model: the role of dopamine, the serotonin-reuptake transporter, and monoamine oxidase-B.",
+      "authors": [
+        "Hrometz SL",
+        "Brown AW",
+        "Nichols DE",
+        "Sprague JE"
+      ],
+      "primaryAuthor": "David E. Nichols",
+      "journal": "Neuroscience letters",
+      "year": 2004,
+      "doi": "10.1016/j.neulet.2004.05.075",
+      "citations": 34
+    },
+    {
+      "pmid": "7714807",
+      "title": "Partial and full dopamine D1 agonists produce comparable increases in ventral pallidal neuronal activity: contribution of endogenous dopamine.",
+      "authors": [
+        "Heidenreich BA",
+        "Mailman RB",
+        "Nichols DE",
+        "Napier TC"
+      ],
+      "primaryAuthor": "David E. Nichols",
+      "journal": "The Journal of pharmacology and experimental therapeutics",
+      "year": 1995,
+      "citations": 34
+    },
+    {
+      "pmid": "16872575",
+      "title": "A demand for clarity regarding a case report on the ingestion of 5-methoxy-N, N-dimethyltryptamine (5-MeO-DMT) in an Ayahuasca preparation.",
+      "authors": [
+        "Callaway JC",
+        "Grob CS",
+        "McKenna DJ",
+        "Nichols DE",
+        "Shulgin A",
+        "Tupper KW"
+      ],
+      "primaryAuthor": "David E. Nichols",
+      "journal": "Journal of analytical toxicology",
+      "year": 2006,
+      "doi": "10.1093/jat/30.6.406",
+      "citations": 33
+    },
+    {
+      "pmid": "1726189",
+      "title": "Serotonin neurotoxicity in rats after combined treatment with a dopaminergic agent followed by a nonneurotoxic 3,4-methylenedioxymethamphetamine (MDMA) analogue.",
+      "authors": [
+        "Johnson MP",
+        "Huang XM",
+        "Nichols DE"
+      ],
+      "primaryAuthor": "David E. Nichols",
+      "journal": "Pharmacology, biochemistry, and behavior",
+      "year": 1991,
+      "doi": "10.1016/0091-3057(91)90106-c",
+      "citations": 33
+    },
+    {
+      "pmid": "1826785",
+      "title": "5-Iodo-2-aminoindan, a nonneurotoxic analogue of p-iodoamphetamine.",
+      "authors": [
+        "Nichols DE",
+        "Johnson MP",
+        "Oberlender R"
+      ],
+      "primaryAuthor": "David E. Nichols",
+      "journal": "Pharmacology, biochemistry, and behavior",
+      "year": 1991,
+      "doi": "10.1016/0091-3057(91)90601-w",
+      "citations": 32
+    },
+    {
+      "pmid": "3950910",
+      "title": "Synthesis and evaluation of 2,3-dihydrobenzofuran analogues of the hallucinogen 1-(2,5-dimethoxy-4-methylphenyl)-2-aminopropane: drug discrimination studies in rats.",
+      "authors": [
+        "Nichols DE",
+        "Hoffman AJ",
+        "Oberlender RA",
+        "Riggs RM"
+      ],
+      "primaryAuthor": "David E. Nichols",
+      "journal": "Journal of medicinal chemistry",
+      "year": 1986,
+      "doi": "10.1021/jm00152a022",
+      "citations": 32
+    },
+    {
+      "pmid": "7097723",
+      "title": "Synthesis of 2-(alkylamino)-5,6- and -6,7-dihydroxy-3,4-dihydroquinazolines and evaluation as potential dopamine agonists.",
+      "authors": [
+        "Grosso JA",
+        "Nichols DE",
+        "Kohli JD",
+        "Glock D"
+      ],
+      "primaryAuthor": "David E. Nichols",
+      "journal": "Journal of medicinal chemistry",
+      "year": 1982,
+      "doi": "10.1021/jm00348a018",
+      "citations": 32
+    },
+    {
+      "pmid": "40047004",
+      "title": "Proposed Consensus Statement on Defining Psychedelic Drugs.",
+      "authors": [
+        "Nichols DE",
+        "Nichols CD",
+        "Hendricks PS"
+      ],
+      "primaryAuthor": "David E. Nichols",
+      "journal": "Psychedelic medicine (New Rochelle, N.Y.)",
+      "year": 2023,
+      "doi": "10.1089/psymed.2022.0008",
+      "citations": 31
+    },
+    {
+      "pmid": "20029624",
+      "title": "Serotonin 5-HT(2A) Receptor Function as a Contributing Factor to Both Neuropsychiatric and Cardiovascular Diseases.",
+      "authors": [
+        "Nichols CD"
+      ],
+      "primaryAuthor": "Charles D. Nichols",
+      "journal": "Cardiovascular psychiatry and neurology",
+      "year": 2009,
+      "doi": "10.1155/2009/475108",
+      "citations": 31
+    },
+    {
+      "pmid": "16787233",
+      "title": "D1 and functionally selective dopamine agonists as neuroprotective agents in Parkinson's disease.",
+      "authors": [
+        "Lewis MM",
+        "Huang X",
+        "Nichols DE",
+        "Mailman RB"
+      ],
+      "primaryAuthor": "David E. Nichols",
+      "journal": "CNS & neurological disorders drug targets",
+      "year": 2006,
+      "doi": "10.2174/187152706777452245",
+      "citations": 31
+    },
+    {
+      "pmid": "9787258",
+      "title": "The Effect of Selective Serotonin Releasing Agents in the Chronic Mild Stress Model of Depression in Rats.",
+      "authors": [
+        "Marona-Lewicka D",
+        "Nichols DE"
+      ],
+      "primaryAuthor": "David E. Nichols",
+      "journal": "Stress (Amsterdam, Netherlands)",
+      "year": 1997,
+      "doi": "10.3109/10253899709014740",
+      "citations": 31
+    },
+    {
+      "pmid": "1924637",
+      "title": "Amphetamine derivatives induce locomotor hyperactivity by acting as indirect serotonin agonists.",
+      "authors": [
+        "Callaway CW",
+        "Johnson MP",
+        "Gold LH",
+        "Nichols DE",
+        "Geyer MA"
+      ],
+      "primaryAuthor": "David E. Nichols",
+      "journal": "Psychopharmacology",
+      "year": 1991,
+      "doi": "10.1007/BF02246026",
+      "citations": 31
+    },
+    {
+      "pmid": "2568652",
+      "title": "Hallucinogenic and stimulatory amphetamine derivatives: fingerprinting DOM, DOI, DOB, MDMA, and MBDB by spectral analysis of brain field potentials in the freely moving rat (Tele-Stereo-EEG).",
+      "authors": [
+        "Dimpfel W",
+        "Spüler M",
+        "Nichols DE"
+      ],
+      "primaryAuthor": "David E. Nichols",
+      "journal": "Psychopharmacology",
+      "year": 1989,
+      "doi": "10.1007/BF00451678",
+      "citations": 31
+    },
+    {
+      "pmid": "1665020",
+      "title": "Silica subsurface amine effect on the chemical stability and chromatographic properties of end-capped immobilized artificial membrane surfaces.",
+      "authors": [
+        "Markovich RJ",
+        "Qiu XX",
+        "Nichols DE",
+        "Pidgeon C",
+        "Invergo B",
+        "Alvarez FM"
+      ],
+      "primaryAuthor": "David E. Nichols",
+      "journal": "Analytical chemistry",
+      "year": 1991,
+      "doi": "10.1021/ac00017a034",
+      "citations": 30
+    },
+    {
+      "pmid": "2476831",
+      "title": "Neurotoxic effects of the alpha-ethyl homologue of MDMA following subacute administration.",
+      "authors": [
+        "Johnson MP",
+        "Nichols DE"
+      ],
+      "primaryAuthor": "David E. Nichols",
+      "journal": "Pharmacology, biochemistry, and behavior",
+      "year": 1989,
+      "doi": "10.1016/0091-3057(89)90437-1",
+      "citations": 30
+    },
+    {
+      "pmid": "6259355",
+      "title": "Comparison of solution conformational preferences for the hallucinogens bufotenin and psilocin using 360-MHz proton NMR spectroscopy.",
+      "authors": [
+        "Migliaccio GP",
+        "Shieh TL",
+        "Byrn SR",
+        "Hathaway BA",
+        "Nichols DE"
+      ],
+      "primaryAuthor": "David E. Nichols",
+      "journal": "Journal of medicinal chemistry",
+      "year": 1981,
+      "doi": "10.1021/jm00134a016",
+      "citations": 30
+    },
+    {
+      "pmid": "4809251",
+      "title": "Potential psychotomimetics. 2. Rigid analogs of 2,5-dimethoxy-4-methylphenylisopropylamine (DOM, STP).",
+      "authors": [
+        "Nichols DE",
+        "Barfknecht CF",
+        "Long JP",
+        "Standridge RT",
+        "Howell HG",
+        "Partyka RA",
+        "Dyer DC"
+      ],
+      "primaryAuthor": "David E. Nichols",
+      "journal": "Journal of medicinal chemistry",
+      "year": 1974,
+      "doi": "10.1021/jm00248a004",
+      "citations": 30
+    },
+    {
+      "pmid": "30252437",
+      "title": "Understanding Central Nervous System Effects of Deliriant Hallucinogenic Drugs through Experimental Animal Models.",
+      "authors": [
+        "Volgin AD",
+        "Yakovlev OA",
+        "Demin KA",
+        "Alekseeva PA",
+        "Kyzar EJ",
+        "Collins C",
+        "Nichols DE",
+        "Kalueff AV"
+      ],
+      "primaryAuthor": "David E. Nichols",
+      "journal": "ACS chemical neuroscience",
+      "year": 2019,
+      "doi": "10.1021/acschemneuro.8b00433",
+      "citations": 29
+    },
+    {
+      "pmid": "8223910",
+      "title": "Hexahydrobenzo[a]phenanthridines: novel dopamine D3 receptor ligands.",
+      "authors": [
+        "Watts VJ",
+        "Lawler CP",
+        "Knoerzer T",
+        "Mayleben MA",
+        "Neve KA",
+        "Nichols DE",
+        "Mailman RB"
+      ],
+      "primaryAuthor": "David E. Nichols",
+      "journal": "European journal of pharmacology",
+      "year": 1993,
+      "doi": "10.1016/0014-2999(93)91012-c",
+      "citations": 29
+    },
+    {
+      "pmid": "12877591",
+      "title": "Synthesis and pharmacological characterization of a series of geometrically constrained 5-HT(2A/2C) receptor ligands.",
+      "authors": [
+        "Chambers JJ",
+        "Parrish JC",
+        "Jensen NH",
+        "Kurrasch-Orbaugh DM",
+        "Marona-Lewicka D",
+        "Nichols DE"
+      ],
+      "primaryAuthor": "David E. Nichols",
+      "journal": "Journal of medicinal chemistry",
+      "year": 2003,
+      "doi": "10.1021/jm030064v",
+      "citations": 28
+    },
+    {
+      "pmid": "8400010",
+      "title": "Novel serotonergic agents.",
+      "authors": [
+        "Nichols DE",
+        "Marona-Lewicka D",
+        "Huang X",
+        "Johnson MP"
+      ],
+      "primaryAuthor": "David E. Nichols",
+      "journal": "Drug design and discovery",
+      "year": 1993,
+      "citations": 28
+    },
+    {
+      "pmid": "672453",
+      "title": "LSD and phenethylamine hallucinogens: new structural analogy and implications for receptor geometry.",
+      "authors": [
+        "Nichols DE",
+        "Pfister WR",
+        "Yim GK"
+      ],
+      "primaryAuthor": "David E. Nichols",
+      "journal": "Life sciences",
+      "year": 1978,
+      "doi": "10.1016/0024-3205(78)90567-2",
+      "citations": 28
+    },
+    {
+      "pmid": "19179855",
+      "title": "WAY 100635 produces discriminative stimulus effects in rats mediated by dopamine D(4) receptor activation.",
+      "authors": [
+        "Marona-Lewicka D",
+        "Nichols DE"
+      ],
+      "primaryAuthor": "David E. Nichols",
+      "journal": "Behavioural pharmacology",
+      "year": 2009,
+      "doi": "10.1097/FBP.0b013e3283242f1a",
+      "citations": 27
+    },
+    {
+      "pmid": "18467103",
+      "title": "'Hybrid' benzofuran-benzopyran congeners as rigid analogs of hallucinogenic phenethylamines.",
+      "authors": [
+        "Schultz DM",
+        "Prescher JA",
+        "Kidd S",
+        "Marona-Lewicka D",
+        "Nichols DE",
+        "Monte A"
+      ],
+      "primaryAuthor": "David E. Nichols",
+      "journal": "Bioorganic & medicinal chemistry",
+      "year": 2008,
+      "doi": "10.1016/j.bmc.2008.04.030",
+      "citations": 27
+    },
+    {
+      "pmid": "8937435",
+      "title": "Studies on the mechanism of p-chloroamphetamine neurotoxicity.",
+      "authors": [
+        "Sprague JE",
+        "Johnson MP",
+        "Schmidt CJ",
+        "Nichols DE"
+      ],
+      "primaryAuthor": "David E. Nichols",
+      "journal": "Biochemical pharmacology",
+      "year": 1996,
+      "doi": "10.1016/0006-2952(96)00482-0",
+      "citations": 27
+    },
+    {
+      "pmid": "7934616",
+      "title": "Attenuation of 3,4-methylenedioxymethamphetamine (MDMA) induced neurotoxicity with the serotonin precursors tryptophan and 5-hydroxytryptophan.",
+      "authors": [
+        "Sprague JE",
+        "Huang X",
+        "Kanthasamy A",
+        "Nichols DE"
+      ],
+      "primaryAuthor": "David E. Nichols",
+      "journal": "Life sciences",
+      "year": 1994,
+      "doi": "10.1016/0024-3205(94)00658-x",
+      "citations": 27
+    },
+    {
+      "pmid": "1717873",
+      "title": "Combined administration of a non-neurotoxic 3,4-methylenedioxymethamphetamine analogue with amphetamine produces serotonin neurotoxicity in rats.",
+      "authors": [
+        "Johnson MP",
+        "Nichols DE"
+      ],
+      "primaryAuthor": "David E. Nichols",
+      "journal": "Neuropharmacology",
+      "year": 1991,
+      "doi": "10.1016/0028-3908(91)90192-e",
+      "citations": 27
+    },
+    {
+      "pmid": "14647959",
+      "title": "Aripiprazole (OPC-14597) fully substitutes for the 5-HT1A receptor agonist LY293284 in the drug discrimination assay in rats.",
+      "authors": [
+        "Marona-Lewicka D",
+        "Nichols DE"
+      ],
+      "primaryAuthor": "David E. Nichols",
+      "journal": "Psychopharmacology",
+      "year": 2004,
+      "doi": "10.1007/s00213-003-1677-6",
+      "citations": 26
+    },
+    {
+      "pmid": "10428424",
+      "title": "Effects of 5-HT-releasing agents on the extracellullar hippocampal 5-HT of rats. Implications for the development of novel antidepressants with a short onset of action.",
+      "authors": [
+        "Scorza C",
+        "Silveira R",
+        "Nichols DE",
+        "Reyes-Parada M"
+      ],
+      "primaryAuthor": "David E. Nichols",
+      "journal": "Neuropharmacology",
+      "year": 1999,
+      "doi": "10.1016/s0028-3908(99)00023-4",
+      "citations": 26
+    },
+    {
+      "pmid": "9694528",
+      "title": "Drug discrimination studies of the interoceptive cues produced by selective serotonin uptake inhibitors and selective serotonin releasing agents.",
+      "authors": [
+        "Marona-Lewicka D",
+        "Nichols DE"
+      ],
+      "primaryAuthor": "David E. Nichols",
+      "journal": "Psychopharmacology",
+      "year": 1998,
+      "doi": "10.1007/s002130050646",
+      "citations": 26
+    },
+    {
+      "pmid": "9526575",
+      "title": "Synthesis and pharmacological evaluation of ring-methylated derivatives of 3,4-(methylenedioxy)amphetamine (MDA).",
+      "authors": [
+        "Parker MA",
+        "Marona-Lewicka D",
+        "Kurrasch D",
+        "Shulgin AT",
+        "Nichols DE"
+      ],
+      "primaryAuthor": "David E. Nichols",
+      "journal": "Journal of medicinal chemistry",
+      "year": 1998,
+      "doi": "10.1021/jm9705925",
+      "citations": 26
+    },
+    {
+      "pmid": "9105873",
+      "title": "Locomotor inhibition, yawning and vacuous chewing induced by a novel dopamine D2 post-synaptic receptor agonist.",
+      "authors": [
+        "Smith HP",
+        "Nichols DE",
+        "Mailman RB",
+        "Lawler CP"
+      ],
+      "primaryAuthor": "David E. Nichols",
+      "journal": "European journal of pharmacology",
+      "year": 1997,
+      "doi": "10.1016/s0014-2999(97)00026-5",
+      "citations": 26
+    },
+    {
+      "pmid": "8968349",
+      "title": "Neuroendocrine pharmacology of three serotonin releasers: 1-(1,3-benzodioxol-5-yl)-2-(methylamino)butane (MBDB), 5-methoxy-6-methyl-2-aminoindan (MMAi) and p-methylthioamphetamine (MTA).",
+      "authors": [
+        "Li Q",
+        "Murakami I",
+        "Stall S",
+        "Levy AD",
+        "Brownfield MS",
+        "Nichols DE",
+        "Van de Kar LD"
+      ],
+      "primaryAuthor": "David E. Nichols",
+      "journal": "The Journal of pharmacology and experimental therapeutics",
+      "year": 1996,
+      "citations": 26
+    },
+    {
+      "pmid": "7452680",
+      "title": "Synthesis and adrenergic blocking effects of 2-(alkylamino)-3,4-dihydroquinazolines.",
+      "authors": [
+        "Grosso JA",
+        "Nichols DE",
+        "Nichols MB",
+        "Yim GK"
+      ],
+      "primaryAuthor": "David E. Nichols",
+      "journal": "Journal of medicinal chemistry",
+      "year": 1980,
+      "doi": "10.1021/jm00185a026",
+      "citations": 26
+    },
+    {
+      "pmid": "36921889",
+      "title": "Preclinical perspectives on the mechanisms underlying the therapeutic actions of psilocybin in psychiatric disorders.",
+      "authors": [
+        "Wulff AB",
+        "Nichols CD",
+        "Thompson SM"
+      ],
+      "primaryAuthor": "Charles D. Nichols",
+      "journal": "Neuropharmacology",
+      "year": 2023,
+      "doi": "10.1016/j.neuropharm.2023.109504",
+      "citations": 25
+    },
+    {
+      "pmid": "35987353",
+      "title": "Psychedelic drug abuse potential assessment research for new drug applications and Controlled Substances Act scheduling.",
+      "authors": [
+        "Henningfield JE",
+        "Coe MA",
+        "Griffiths RR",
+        "Belouin SJ",
+        "Berger A",
+        "Coker AR",
+        "Comer SD",
+        "Heal DJ",
+        "Hendricks PS",
+        "Nichols CD",
+        "Sapienza F",
+        "Vocci FJ",
+        "Zia FZ"
+      ],
+      "primaryAuthor": "Charles D. Nichols",
+      "journal": "Neuropharmacology",
+      "year": 2022,
+      "doi": "10.1016/j.neuropharm.2022.109220",
+      "citations": 25
+    },
+    {
+      "pmid": "24092690",
+      "title": "5-HT stimulation of heart rate in Drosophila does not act through cAMP as revealed by pharmacogenetics.",
+      "authors": [
+        "Majeed ZR",
+        "Nichols CD",
+        "Cooper RL"
+      ],
+      "primaryAuthor": "Charles D. Nichols",
+      "journal": "Journal of applied physiology (Bethesda, Md. : 1985)",
+      "year": 2013,
+      "doi": "10.1152/japplphysiol.00849.2013",
+      "citations": 25
+    },
+    {
+      "pmid": "16821786",
+      "title": "C-(4,5,6-trimethoxyindan-1-yl)methanamine: a mescaline analogue designed using a homology model of the 5-HT2A receptor.",
+      "authors": [
+        "McLean TH",
+        "Chambers JJ",
+        "Parrish JC",
+        "Braden MR",
+        "Marona-Lewicka D",
+        "Kurrasch-Orbaugh D",
+        "Nichols DE"
+      ],
+      "primaryAuthor": "David E. Nichols",
+      "journal": "Journal of medicinal chemistry",
+      "year": 2006,
+      "doi": "10.1021/jm060272y",
+      "citations": 25
+    },
+    {
+      "pmid": "4809263",
+      "title": "Effects of psychotomimetics on vascular strips: studies of methoxylated amphetamines and optical isomers of 2,5-dimethoxy-4-methylamphetamine and 2,5-dimethoxy-4-bromoamphetamine.",
+      "authors": [
+        "Cheng HC",
+        "Long JP",
+        "Nichols DE",
+        "Barfknecht CF"
+      ],
+      "primaryAuthor": "David E. Nichols",
+      "journal": "The Journal of pharmacology and experimental therapeutics",
+      "year": 1974,
+      "citations": 25
+    },
+    {
+      "pmid": "4766265",
+      "title": "Comparative effects of stereoisomers of psychotomimetic phenylisopropylamines.",
+      "authors": [
+        "Dyer DC",
+        "Nichols DE",
+        "Rusterholz DB",
+        "Barfknecht CF"
+      ],
+      "primaryAuthor": "David E. Nichols",
+      "journal": "Life sciences",
+      "year": 1973,
+      "doi": "10.1016/0024-3205(73)90079-9",
+      "citations": 25
+    },
+    {
+      "pmid": "5553756",
+      "title": "Potential psychotomimetics. Bromomethoxyamphetamines.",
+      "authors": [
+        "Barfknecht CF",
+        "Nichols DE"
+      ],
+      "primaryAuthor": "David E. Nichols",
+      "journal": "Journal of medicinal chemistry",
+      "year": 1971,
+      "doi": "10.1021/jm00286a026",
+      "citations": 25
+    },
+    {
+      "pmid": "34724434",
+      "title": "Variation In Use And Content Of Prescription Drug Step Therapy Protocols, Within And Across Health Plans.",
+      "authors": [
+        "Lenahan KL",
+        "Nichols DE",
+        "Gertler RM",
+        "Chambers JD"
+      ],
+      "primaryAuthor": "David E. Nichols",
+      "journal": "Health affairs (Project Hope)",
+      "year": 2021,
+      "doi": "10.1377/hlthaff.2021.00822",
+      "citations": 24
+    },
+    {
+      "pmid": "3598597",
+      "title": "3,3',5'-Tri-O-methylpiceatannol and 4,3',5'-tri-O-methylpiceatannol: improvements over piceatannol in bioactivity.",
+      "authors": [
+        "Gill MT",
+        "Bajaj R",
+        "Chang CJ",
+        "Nichols DE",
+        "McLaughlin JL"
+      ],
+      "primaryAuthor": "David E. Nichols",
+      "journal": "Journal of natural products",
+      "year": 1987,
+      "doi": "10.1021/np50049a006",
+      "citations": 24
+    },
+    {
+      "pmid": "17008722",
+      "title": "Engineered zinc-binding sites confirm proximity and orientation of transmembrane helices I and III in the human serotonin transporter.",
+      "authors": [
+        "White KJ",
+        "Kiser PD",
+        "Nichols DE",
+        "Barker EL"
+      ],
+      "primaryAuthor": "David E. Nichols",
+      "journal": "Protein science : a publication of the Protein Society",
+      "year": 2006,
+      "doi": "10.1110/ps.062386106",
+      "citations": 23
+    },
+    {
+      "pmid": "14759732",
+      "title": "Synthesis and SAR exploration of dinapsoline analogues.",
+      "authors": [
+        "Sit SY",
+        "Xie K",
+        "Jacutin-Porte S",
+        "Boy KM",
+        "Seanz J",
+        "Taber MT",
+        "Gulwadi AG",
+        "Korpinen CD",
+        "Burris KD",
+        "Molski TF",
+        "Ryan E",
+        "Xu C",
+        "Verdoorn T",
+        "Johnson G",
+        "Nichols DE",
+        "Mailman RB"
+      ],
+      "primaryAuthor": "David E. Nichols",
+      "journal": "Bioorganic & medicinal chemistry",
+      "year": 2004,
+      "doi": "10.1016/j.bmc.2003.11.015",
+      "citations": 23
+    },
+    {
+      "pmid": "12682215",
+      "title": "Distinct recognition of substrates by the human and Drosophila serotonin transporters.",
+      "authors": [
+        "Rodríguez GJ",
+        "Roman DL",
+        "White KJ",
+        "Nichols DE",
+        "Barker EL"
+      ],
+      "primaryAuthor": "David E. Nichols",
+      "journal": "The Journal of pharmacology and experimental therapeutics",
+      "year": 2003,
+      "doi": "10.1124/jpet.103.048751",
+      "citations": 23
+    },
+    {
+      "pmid": "7699712",
+      "title": "Stereoselective LSD-like activity in a series of d-lysergic acid amides of (R)- and (S)-2-aminoalkanes.",
+      "authors": [
+        "Monte AP",
+        "Marona-Lewicka D",
+        "Kanthasamy A",
+        "Sanders-Bush E",
+        "Nichols DE"
+      ],
+      "primaryAuthor": "David E. Nichols",
+      "journal": "Journal of medicinal chemistry",
+      "year": 1995,
+      "doi": "10.1021/jm00006a015",
+      "citations": 23
+    },
+    {
+      "pmid": "3952123",
+      "title": "Studies of the relationship between molecular structure and hallucinogenic activity.",
+      "authors": [
+        "Nichols DE"
+      ],
+      "primaryAuthor": "David E. Nichols",
+      "journal": "Pharmacology, biochemistry, and behavior",
+      "year": 1986,
+      "doi": "10.1016/0091-3057(86)90362-x",
+      "citations": 23
+    },
+    {
+      "pmid": "1174022",
+      "title": "Comparison of cardiovascular, hyperthermic, and toxic effects of para-methoxyamphetamine (PMA) and 3, 4-methylenedioxyamphetamine (MDA).",
+      "authors": [
+        "Nichols DE",
+        "Ilhan M",
+        "Long JP"
+      ],
+      "primaryAuthor": "David E. Nichols",
+      "journal": "Archives internationales de pharmacodynamie et de therapie",
+      "year": 1975,
+      "citations": 23
+    },
+    {
+      "pmid": "40047006",
+      "title": "A Single Administration of Psilocybin Persistently Rescues Cognitive Deficits Caused by Adolescent Chronic Restraint Stress Without Long-Term Changes in Synaptic Protein Gene Expression in a Rat Experimental System with Translational Relevance to Depression.",
+      "authors": [
+        "Hibicke M",
+        "Kramer HM",
+        "Nichols CD"
+      ],
+      "primaryAuthor": "Charles D. Nichols",
+      "journal": "Psychedelic medicine (New Rochelle, N.Y.)",
+      "year": 2023,
+      "doi": "10.1089/psymed.2022.0012",
+      "citations": 22
+    },
+    {
+      "pmid": "36007854",
+      "title": "Psychedelics as potent anti-inflammatory therapeutics.",
+      "authors": [
+        "Nichols CD"
+      ],
+      "primaryAuthor": "Charles D. Nichols",
+      "journal": "Neuropharmacology",
+      "year": 2022,
+      "doi": "10.1016/j.neuropharm.2022.109232",
+      "citations": 22
+    },
+    {
+      "pmid": "15681020",
+      "title": "Neurotoxicity of MDMA (ecstasy): beyond metabolism.",
+      "authors": [
+        "Sprague JE",
+        "Nichols DE"
+      ],
+      "primaryAuthor": "David E. Nichols",
+      "journal": "Trends in pharmacological sciences",
+      "year": 2005,
+      "doi": "10.1016/j.tips.2004.12.001",
+      "citations": 22
+    },
+    {
+      "pmid": "15868204",
+      "title": "Alternative splicing removes an Ets interaction domain from Lozenge during Drosophila eye development.",
+      "authors": [
+        "Jackson Behan K",
+        "Fair J",
+        "Singh S",
+        "Bogwitz M",
+        "Perry T",
+        "Grubor V",
+        "Cunningham F",
+        "Nichols CD",
+        "Cheung TL",
+        "Batterham P",
+        "Pollock JA"
+      ],
+      "primaryAuthor": "Charles D. Nichols",
+      "journal": "Development genes and evolution",
+      "year": 2005,
+      "doi": "10.1007/s00427-005-0490-0",
+      "citations": 22
+    },
+    {
+      "pmid": "12379247",
+      "title": "Unilateral infusion of a dopamine transporter antisense into the substantia nigra protects against MDMA-induced serotonergic deficits in the ipsilateral striatum.",
+      "authors": [
+        "Kanthasamy A",
+        "Sprague JE",
+        "Shotwell JR",
+        "Nichols DE"
+      ],
+      "primaryAuthor": "David E. Nichols",
+      "journal": "Neuroscience",
+      "year": 2002,
+      "doi": "10.1016/s0306-4522(02)00368-8",
+      "citations": 22
+    },
+    {
+      "pmid": "836502",
+      "title": "Lipophilicity and serotonin agonist activity in a series of 4-substituted mescaline analogues.",
+      "authors": [
+        "Nichols DE",
+        "Dyer DC"
+      ],
+      "primaryAuthor": "David E. Nichols",
+      "journal": "Journal of medicinal chemistry",
+      "year": 1977,
+      "doi": "10.1021/jm00212a022",
+      "citations": 22
+    },
+    {
+      "pmid": "28143767",
+      "title": "Striatal dopamine D1 receptor suppression impairs reward-associative learning.",
+      "authors": [
+        "Higa KK",
+        "Young JW",
+        "Ji B",
+        "Nichols DE",
+        "Geyer MA",
+        "Zhou X"
+      ],
+      "primaryAuthor": "David E. Nichols",
+      "journal": "Behavioural brain research",
+      "year": 2017,
+      "doi": "10.1016/j.bbr.2017.01.041",
+      "citations": 21
+    },
+    {
+      "pmid": "18354055",
+      "title": "Comparative molecular field analysis using selectivity fields reveals residues in the third transmembrane helix of the serotonin transporter associated with substrate and antagonist recognition.",
+      "authors": [
+        "Walline CC",
+        "Nichols DE",
+        "Carroll FI",
+        "Barker EL"
+      ],
+      "primaryAuthor": "David E. Nichols",
+      "journal": "The Journal of pharmacology and experimental therapeutics",
+      "year": 2008,
+      "doi": "10.1124/jpet.108.136200",
+      "citations": 21
+    },
+    {
+      "pmid": "15018913",
+      "title": "8,9-dihydroxy-1,2,3,11b-tetrahydrochromeno[4,3,2,-de]isoquinoline (dinoxyline), a high affinity and potent agonist at all dopamine receptor isoforms.",
+      "authors": [
+        "Grubbs RA",
+        "Lewis MM",
+        "Owens-Vance C",
+        "Gay EA",
+        "Jassen AK",
+        "Mailman RB",
+        "Nichols DE"
+      ],
+      "primaryAuthor": "David E. Nichols",
+      "journal": "Bioorganic & medicinal chemistry",
+      "year": 2004,
+      "doi": "10.1016/j.bmc.2004.01.008",
+      "citations": 21
+    },
+    {
+      "pmid": "7636869",
+      "title": "Synthesis and biological evaluation of a series of substituted benzo[a]phenanthridines as agonists at D1 and D2 dopamine receptors.",
+      "authors": [
+        "Knoerzer TA",
+        "Watts VJ",
+        "Nichols DE",
+        "Mailman RB"
+      ],
+      "primaryAuthor": "David E. Nichols",
+      "journal": "Journal of medicinal chemistry",
+      "year": 1995,
+      "doi": "10.1021/jm00016a009",
+      "citations": 21
+    },
+    {
+      "pmid": "2576134",
+      "title": "MDMA transiently alters biogenic amines and metabolites in mouse brain and heart.",
+      "authors": [
+        "Steele TD",
+        "Nichols DE",
+        "Yim GK"
+      ],
+      "primaryAuthor": "David E. Nichols",
+      "journal": "Pharmacology, biochemistry, and behavior",
+      "year": 1989,
+      "doi": "10.1016/0091-3057(89)90303-1",
+      "citations": 21
+    },
+    {
+      "pmid": "35546383",
+      "title": "Psychedelics and Anti-inflammatory Activity in Animal Models.",
+      "authors": [
+        "Flanagan TW",
+        "Nichols CD"
+      ],
+      "primaryAuthor": "Charles D. Nichols",
+      "journal": "Current topics in behavioral neurosciences",
+      "year": 2022,
+      "doi": "10.1007/7854_2022_367",
+      "citations": 20
+    },
+    {
+      "pmid": "12111211",
+      "title": "Yan regulates Lozenge during Drosophila eye development.",
+      "authors": [
+        "Behan KJ",
+        "Nichols CD",
+        "Cheung TL",
+        "Farlow A",
+        "Hogan BM",
+        "Batterham P",
+        "Pollock JA"
+      ],
+      "primaryAuthor": "Charles D. Nichols",
+      "journal": "Development genes and evolution",
+      "year": 2002,
+      "doi": "10.1007/s00427-002-0241-4",
+      "citations": 20
+    },
+    {
+      "pmid": "9836617",
+      "title": "Synthesis and serotonin receptor affinities of a series of trans-2-(indol-3-yl)cyclopropylamine derivatives.",
+      "authors": [
+        "Vangveravong S",
+        "Kanthasamy A",
+        "Lucaites VL",
+        "Nelson DL",
+        "Nichols DE"
+      ],
+      "primaryAuthor": "David E. Nichols",
+      "journal": "Journal of medicinal chemistry",
+      "year": 1998,
+      "doi": "10.1021/jm980318q",
+      "citations": 20
+    },
+    {
+      "pmid": "8539318",
+      "title": "Complex stimulus properties of LSD: a drug discrimination study with alpha 2-adrenoceptor agonists and antagonists.",
+      "authors": [
+        "Marona-Lewicka D",
+        "Nichols DE"
+      ],
+      "primaryAuthor": "David E. Nichols",
+      "journal": "Psychopharmacology",
+      "year": 1995,
+      "doi": "10.1007/BF02245809",
+      "citations": 20
+    },
+    {
+      "pmid": "5007083",
+      "title": "Effects of S-(+)- and R-(-)-3,4,dimethoxyphenylisopropylamines in the rat.",
+      "authors": [
+        "Barfknecht CF",
+        "Nichols DE"
+      ],
+      "primaryAuthor": "David E. Nichols",
+      "journal": "Journal of medicinal chemistry",
+      "year": 1972,
+      "doi": "10.1021/jm00271a037",
+      "citations": 20
+    },
+    {
+      "pmid": "40683247",
+      "title": "The polypharmacology of psychedelics reveals multiple targets for potential therapeutics.",
+      "authors": [
+        "Jain MK",
+        "Gumpper RH",
+        "Slocum ST",
+        "Schmitz GP",
+        "Madsen JS",
+        "Tummino TA",
+        "Suomivuori CM",
+        "Huang XP",
+        "Shub L",
+        "DiBerto JF",
+        "Kim K",
+        "DeLeon C",
+        "Krumm BE",
+        "Fay JF",
+        "Keiser M",
+        "Hauser AS",
+        "Dror RO",
+        "Shoichet B",
+        "Gloriam DE",
+        "Nichols DE",
+        "Roth BL"
+      ],
+      "primaryAuthor": "David E. Nichols",
+      "journal": "Neuron",
+      "year": 2025,
+      "doi": "10.1016/j.neuron.2025.06.012",
+      "citations": 19
+    },
+    {
+      "pmid": "28806860",
+      "title": "Patient, caregiver, and provider perceptions of pain and pain management in adolescents and young adults with bleeding disorders.",
+      "authors": [
+        "Lambing A",
+        "Nichols CD",
+        "Munn JE",
+        "Anderson TL",
+        "Tortella BJ",
+        "Witkop ML"
+      ],
+      "primaryAuthor": "Charles D. Nichols",
+      "journal": "Haemophilia : the official journal of the World Federation of Hemophilia",
+      "year": 2017,
+      "doi": "10.1111/hae.13293",
+      "citations": 19
+    },
+    {
+      "pmid": "17064910",
+      "title": "1-Methylpyridinium-4-(4-phenylmethanethiosulfonate) iodide, MTS-MPP+, a novel scanning cysteine accessibility method (SCAM) reagent for monoamine transporter studies.",
+      "authors": [
+        "Gallardo-Godoy A",
+        "Torres-Altoro MI",
+        "White KJ",
+        "Barker EL",
+        "Nichols DE"
+      ],
+      "primaryAuthor": "David E. Nichols",
+      "journal": "Bioorganic & medicinal chemistry",
+      "year": 2007,
+      "doi": "10.1016/j.bmc.2006.09.058",
+      "citations": 19
+    },
+    {
+      "pmid": "9622555",
+      "title": "Substituted naphthofurans as hallucinogenic phenethylamine-ergoline hybrid molecules with unexpected muscarinic antagonist activity.",
+      "authors": [
+        "Monte AP",
+        "Marona-Lewicka D",
+        "Lewis MM",
+        "Mailman RB",
+        "Wainscott DB",
+        "Nelson DL",
+        "Nichols DE"
+      ],
+      "primaryAuthor": "David E. Nichols",
+      "journal": "Journal of medicinal chemistry",
+      "year": 1998,
+      "doi": "10.1021/jm980076u",
+      "citations": 19
+    },
+    {
+      "pmid": "9423936",
+      "title": "5-HT2A/2C receptor agonists potentiate the discriminative cue of (+)-amphetamine in the rat.",
+      "authors": [
+        "Marona-Lewicka D",
+        "Nichols DE"
+      ],
+      "primaryAuthor": "David E. Nichols",
+      "journal": "Neuropharmacology",
+      "year": 1997,
+      "doi": "10.1016/s0028-3908(97)00106-8",
+      "citations": 19
+    },
+    {
+      "pmid": "2068194",
+      "title": "Structural variation and (+)-amphetamine-like discriminative stimulus properties.",
+      "authors": [
+        "Oberlender R",
+        "Nichols DE"
+      ],
+      "primaryAuthor": "David E. Nichols",
+      "journal": "Pharmacology, biochemistry, and behavior",
+      "year": 1991,
+      "doi": "10.1016/0091-3057(91)90017-v",
+      "citations": 19
+    },
+    {
+      "pmid": "2956423",
+      "title": "Specific dopamine D-1 and DA1 properties of 4-(mono- and -dihydroxyphenyl)-1,2,3,4-tetrahydroisoquinoline and its tetrahydrothieno[2,3-c]pyridine analogue.",
+      "authors": [
+        "Riggs RM",
+        "Nichols DE",
+        "Foreman MM",
+        "Truex LL",
+        "Glock D",
+        "Kohli JD"
+      ],
+      "primaryAuthor": "David E. Nichols",
+      "journal": "Journal of medicinal chemistry",
+      "year": 1987,
+      "doi": "10.1021/jm00391a029",
+      "citations": 19
+    },
+    {
+      "pmid": "4725926",
+      "title": "Potential psychotomimetics. 2-Amino-1,2,3,4-tetrahydronaphthalene analogs.",
+      "authors": [
+        "Barfknecht CF",
+        "Nichols DE",
+        "Rusterholz DB",
+        "Long JP",
+        "Engelbrecht JA",
+        "Beaton JM",
+        "Bradley RJ",
+        "Dyer DC"
+      ],
+      "primaryAuthor": "David E. Nichols",
+      "journal": "Journal of medicinal chemistry",
+      "year": 1973,
+      "doi": "10.1021/jm00265a013",
+      "citations": 19
+    },
+    {
+      "pmid": "12113827",
+      "title": "Translocation of the 5-alkoxy substituent of 2,5-dialkoxyarylalkylamines to the 6-position: effects on 5-HT(2A/2C) receptor affinity.",
+      "authors": [
+        "Chambers JJ",
+        "Kurrasch-Orbaugh DM",
+        "Nichols DE"
+      ],
+      "primaryAuthor": "David E. Nichols",
+      "journal": "Bioorganic & medicinal chemistry letters",
+      "year": 2002,
+      "doi": "10.1016/s0960-894x(02)00306-2",
+      "citations": 18
+    },
+    {
+      "pmid": "11551759",
+      "title": "Robinlin: a novel bioactive homo-monoterpene from Robinia pseudoacacia L. (Fabaceae).",
+      "authors": [
+        "Tian F",
+        "Chang CJ",
+        "Grutzner JB",
+        "Nichols DE",
+        "McLaughlin JL"
+      ],
+      "primaryAuthor": "David E. Nichols",
+      "journal": "Bioorganic & medicinal chemistry letters",
+      "year": 2001,
+      "doi": "10.1016/s0960-894x(01)00514-5",
+      "citations": 18
+    },
+    {
+      "pmid": "7542394",
+      "title": "Inhibition of MAO-B protects against MDMA-induced neurotoxicity in the striatum.",
+      "authors": [
+        "Sprague JE",
+        "Nichols DE"
+      ],
+      "primaryAuthor": "David E. Nichols",
+      "journal": "Psychopharmacology",
+      "year": 1995,
+      "doi": "10.1007/BF02245967",
+      "citations": 18
+    },
+    {
+      "pmid": "1717649",
+      "title": "D1 dopamine receptors of NS20Y neuroblastoma cells are functionally similar to rat striatal D1 receptors.",
+      "authors": [
+        "Lovenberg TW",
+        "Roth RH",
+        "Nichols DE",
+        "Mailman RB"
+      ],
+      "primaryAuthor": "David E. Nichols",
+      "journal": "Journal of neurochemistry",
+      "year": 1991,
+      "doi": "10.1111/j.1471-4159.1991.tb06352.x",
+      "citations": 18
+    },
+    {
+      "pmid": "978423",
+      "title": "Sulfur analogs of psychotomimetic amines.",
+      "authors": [
+        "Nichols DE",
+        "Shulgin AT"
+      ],
+      "primaryAuthor": "David E. Nichols",
+      "journal": "Journal of pharmaceutical sciences",
+      "year": 1976,
+      "doi": "10.1002/jps.2600651040",
+      "citations": 18
+    },
+    {
+      "pmid": "26340558",
+      "title": "Comparison of electrospray ionization and atmospheric pressure photoionization liquid chromatography mass spectrometry methods for analysis of ergot alkaloids from endophyte-infected sleepygrass (Achnatherum robustum).",
+      "authors": [
+        "Jarmusch AK",
+        "Musso AM",
+        "Shymanovich T",
+        "Jarmusch SA",
+        "Weavil MJ",
+        "Lovin ME",
+        "Ehrmann BM",
+        "Saari S",
+        "Nichols DE",
+        "Faeth SH",
+        "Cech NB"
+      ],
+      "primaryAuthor": "David E. Nichols",
+      "journal": "Journal of pharmaceutical and biomedical analysis",
+      "year": 2016,
+      "doi": "10.1016/j.jpba.2015.08.031",
+      "citations": 17
+    },
+    {
+      "pmid": "22334593",
+      "title": "Ligand-specific roles for transmembrane 5 serine residues in the binding and efficacy of dopamine D(1) receptor catechol agonists.",
+      "authors": [
+        "Chemel BR",
+        "Bonner LA",
+        "Watts VJ",
+        "Nichols DE"
+      ],
+      "primaryAuthor": "David E. Nichols",
+      "journal": "Molecular pharmacology",
+      "year": 2012,
+      "doi": "10.1124/mol.111.077339",
+      "citations": 17
+    },
+    {
+      "pmid": "22176338",
+      "title": "A reported \"new synthesis of lysergic acid\" yields only the derailment product: methyl 5-methoxy-4,5-dihydroindolo[4,3-f,g]quinoline-9-carboxylate.",
+      "authors": [
+        "Bekkam M",
+        "Mo H",
+        "Nichols DE"
+      ],
+      "primaryAuthor": "David E. Nichols",
+      "journal": "Organic letters",
+      "year": 2012,
+      "doi": "10.1021/ol203048q",
+      "citations": 17
+    },
+    {
+      "pmid": "1732537",
+      "title": "Stereoselective LSD-like activity in d-lysergic acid amides of (R)- and (S)-2-aminobutane.",
+      "authors": [
+        "Oberlender R",
+        "Pfaff RC",
+        "Johnson MP",
+        "Huang XM",
+        "Nichols DE"
+      ],
+      "primaryAuthor": "David E. Nichols",
+      "journal": "Journal of medicinal chemistry",
+      "year": 1992,
+      "doi": "10.1021/jm00080a001",
+      "citations": 17
+    },
+    {
+      "pmid": "3656362",
+      "title": "Evaluation of isomeric 4-(chlorohydroxyphenyl)-1,2,3,4-tetrahydroisoquinolines as dopamine D-1 antagonists.",
+      "authors": [
+        "Riggs RM",
+        "Nichols DE",
+        "Foreman MM",
+        "Truex LL"
+      ],
+      "primaryAuthor": "David E. Nichols",
+      "journal": "Journal of medicinal chemistry",
+      "year": 1987,
+      "doi": "10.1021/jm00393a033",
+      "citations": 17
+    },
+    {
+      "pmid": "6737421",
+      "title": "Substituent branching in phenethylamine-type hallucinogens: a comparison of 1-[2,5-dimethoxy-4-(2-butyl)phenyl]-2-aminopropane and 1-[2,5-dimethoxy-4-(2-methylpropyl)phenyl]-2-aminopropane.",
+      "authors": [
+        "Oberlender RA",
+        "Kothari PJ",
+        "Nichols DE",
+        "Zabik JE"
+      ],
+      "primaryAuthor": "David E. Nichols",
+      "journal": "Journal of medicinal chemistry",
+      "year": 1984,
+      "doi": "10.1021/jm00372a015",
+      "citations": 17
+    },
+    {
+      "pmid": "35705666",
+      "title": "Validation of the forced swim test in Drosophila, and its use to demonstrate psilocybin has long-lasting antidepressant-like effects in flies.",
+      "authors": [
+        "Hibicke M",
+        "Nichols CD"
+      ],
+      "primaryAuthor": "Charles D. Nichols",
+      "journal": "Scientific reports",
+      "year": 2022,
+      "doi": "10.1038/s41598-022-14165-2",
+      "citations": 16
+    },
+    {
+      "pmid": "28500275",
+      "title": "Experimental evaluation of the generalized vibrational theory of G protein-coupled receptor activation.",
+      "authors": [
+        "Hoehn RD",
+        "Nichols DE",
+        "McCorvy JD",
+        "Neven H",
+        "Kais S"
+      ],
+      "primaryAuthor": "David E. Nichols",
+      "journal": "Proceedings of the National Academy of Sciences of the United States of America",
+      "year": 2017,
+      "doi": "10.1073/pnas.1618422114",
+      "citations": 16
+    },
+    {
+      "pmid": "24830182",
+      "title": "The Heffter Research Institute: past and hopeful future.",
+      "authors": [
+        "Nichols DE"
+      ],
+      "primaryAuthor": "David E. Nichols",
+      "journal": "Journal of psychoactive drugs",
+      "year": 2014,
+      "doi": "10.1080/02791072.2014.873688",
+      "citations": 16
+    },
+    {
+      "pmid": "23209503",
+      "title": "trans-2-(2,5-Dimethoxy-4-iodophenyl)cyclopropylamine and trans-2-(2,5-dimethoxy-4-bromophenyl)cyclopropylamine as potent agonists for the 5-HT(2) receptor family.",
+      "authors": [
+        "Pigott A",
+        "Frescas S",
+        "McCorvy JD",
+        "Huang XP",
+        "Roth BL",
+        "Nichols DE"
+      ],
+      "primaryAuthor": "David E. Nichols",
+      "journal": "Beilstein journal of organic chemistry",
+      "year": 2012,
+      "doi": "10.3762/bjoc.8.194",
+      "citations": 16
+    },
+    {
+      "pmid": "19028082",
+      "title": "Comparison of the enantiomers of (+/-)-doxanthrine, a high efficacy full dopamine D(1) receptor agonist, and a reversal of enantioselectivity at D(1) versus alpha(2C) adrenergic receptors.",
+      "authors": [
+        "Przybyla JA",
+        "Cueva JP",
+        "Chemel BR",
+        "Hsu KJ",
+        "Riese DJ 2nd",
+        "McCorvy JD",
+        "Chester JA",
+        "Nichols DE",
+        "Watts VJ"
+      ],
+      "primaryAuthor": "David E. Nichols",
+      "journal": "European neuropsychopharmacology : the journal of the European College of Neuropsychopharmacology",
+      "year": 2009,
+      "doi": "10.1016/j.euroneuro.2008.10.002",
+      "citations": 16
+    },
+    {
+      "pmid": "1722753",
+      "title": "Reduction in brain serotonin markers by alpha-ethyltryptamine (Monase).",
+      "authors": [
+        "Huang XM",
+        "Johnson MP",
+        "Nichols DE"
+      ],
+      "primaryAuthor": "David E. Nichols",
+      "journal": "European journal of pharmacology",
+      "year": 1991,
+      "doi": "10.1016/0014-2999(91)90686-k",
+      "citations": 16
+    },
+    {
+      "pmid": "40108183",
+      "title": "The structural diversity of psychedelic drug actions revealed.",
+      "authors": [
+        "Gumpper RH",
+        "Jain MK",
+        "Kim K",
+        "Sun R",
+        "Sun N",
+        "Xu Z",
+        "DiBerto JF",
+        "Krumm BE",
+        "Kapolka NJ",
+        "Kaniskan HÜ",
+        "Nichols DE",
+        "Jin J",
+        "Fay JF",
+        "Roth BL"
+      ],
+      "primaryAuthor": "David E. Nichols",
+      "journal": "Nature communications",
+      "year": 2025,
+      "doi": "10.1038/s41467-025-57956-7",
+      "citations": 15
+    },
+    {
+      "pmid": "38072874",
+      "title": "5-MeO-DMT: An atypical psychedelic with unique pharmacology, phenomenology & risk?",
+      "authors": [
+        "Dourron HM",
+        "Nichols CD",
+        "Simonsson O",
+        "Bradley M",
+        "Carhart-Harris R",
+        "Hendricks PS"
+      ],
+      "primaryAuthor": "Charles D. Nichols",
+      "journal": "Psychopharmacology",
+      "year": 2025,
+      "doi": "10.1007/s00213-023-06517-1",
+      "citations": 15
+    },
+    {
+      "pmid": "26212274",
+      "title": "Analytical characterization of bioactive N-benzyl-substituted phenethylamines and 5-methoxytryptamines.",
+      "authors": [
+        "Brandt SD",
+        "Elliott SP",
+        "Kavanagh PV",
+        "Dempster NM",
+        "Meyer MR",
+        "Maurer HH",
+        "Nichols DE"
+      ],
+      "primaryAuthor": "David E. Nichols",
+      "journal": "Rapid communications in mass spectrometry : RCM",
+      "year": 2015,
+      "doi": "10.1002/rcm.7134",
+      "citations": 15
+    },
+    {
+      "pmid": "21714510",
+      "title": "Probing the steric space at the floor of the D1 dopamine receptor orthosteric binding domain: 7α-, 7β-, 8α-, and 8β-methyl substituted dihydrexidine analogues.",
+      "authors": [
+        "Cueva JP",
+        "Gallardo-Godoy A",
+        "Juncosa JI",
+        "Vidi PA",
+        "Lill MA",
+        "Watts VJ",
+        "Nichols DE"
+      ],
+      "primaryAuthor": "David E. Nichols",
+      "journal": "Journal of medicinal chemistry",
+      "year": 2011,
+      "doi": "10.1021/jm200334c",
+      "citations": 15
+    },
+    {
+      "pmid": "21538900",
+      "title": "Mapping the catechol binding site in dopamine D₁ receptors: synthesis and evaluation of two parallel series of bicyclic dopamine analogues.",
+      "authors": [
+        "Bonner LA",
+        "Laban U",
+        "Chemel BR",
+        "Juncosa JI",
+        "Lill MA",
+        "Watts VJ",
+        "Nichols DE"
+      ],
+      "primaryAuthor": "David E. Nichols",
+      "journal": "ChemMedChem",
+      "year": 2011,
+      "doi": "10.1002/cmdc.201100010",
+      "citations": 15
+    },
+    {
+      "pmid": "8208787",
+      "title": "Drug discrimination and receptor binding studies of N-isopropyl lysergamide derivatives.",
+      "authors": [
+        "Huang X",
+        "Marona-Lewicka D",
+        "Pfaff RC",
+        "Nichols DE"
+      ],
+      "primaryAuthor": "David E. Nichols",
+      "journal": "Pharmacology, biochemistry, and behavior",
+      "year": 1994,
+      "doi": "10.1016/0091-3057(94)90172-4",
+      "citations": 15
+    },
+    {
+      "pmid": "6123601",
+      "title": "A new, potent, conformationally restricted analogue of amphetamine: 2-amino-1,2-dihydronaphthalene.",
+      "authors": [
+        "Hathaway BA",
+        "Nichols DE",
+        "Nichols MB",
+        "Yim GK"
+      ],
+      "primaryAuthor": "David E. Nichols",
+      "journal": "Journal of medicinal chemistry",
+      "year": 1982,
+      "doi": "10.1021/jm00347a011",
+      "citations": 15
+    },
+    {
+      "pmid": "430485",
+      "title": "Resolution and absolute configuration of trans-2-(2,5-dimethoxy-4-methylphenyl)cyclopropylamine, a potent hallucinogen analogue.",
+      "authors": [
+        "Nichols DE",
+        "Woodard R",
+        "Hathaway BA",
+        "Lowy MT",
+        "Yom KW"
+      ],
+      "primaryAuthor": "David E. Nichols",
+      "journal": "Journal of medicinal chemistry",
+      "year": 1979,
+      "doi": "10.1021/jm00190a021",
+      "citations": 15
+    },
+    {
+      "pmid": "19479848",
+      "title": "4-aryl-substituted 2,5-dimethoxyphenethylamines: synthesis and serotonin 5-HT(2A) receptor affinities.",
+      "authors": [
+        "Trachsel D",
+        "Nichols DE",
+        "Kidd S",
+        "Hadorn M",
+        "Baumberger F"
+      ],
+      "primaryAuthor": "David E. Nichols",
+      "journal": "Chemistry & biodiversity",
+      "year": 2009,
+      "doi": "10.1002/cbdv.200800235",
+      "citations": 14
+    },
+    {
+      "pmid": "12628671",
+      "title": "Synthesis and pharmacological evaluation of substituted naphth[1,2,3-de]isoquinolines (dinapsoline analogues) as D1 and D2 dopamine receptor ligands.",
+      "authors": [
+        "Qandil AM",
+        "Lewis MM",
+        "Jassen A",
+        "Leonard SK",
+        "Mailman RB",
+        "Nichols DE"
+      ],
+      "primaryAuthor": "David E. Nichols",
+      "journal": "Bioorganic & medicinal chemistry",
+      "year": 2003,
+      "doi": "10.1016/s0968-0896(02)00561-8",
+      "citations": 14
+    },
+    {
+      "pmid": "9512076",
+      "title": "Indan analogs of fenfluramine and norfenfluramine have reduced neurotoxic potential.",
+      "authors": [
+        "Cozzi NV",
+        "Frescas S",
+        "Marona-Lewicka D",
+        "Huang X",
+        "Nichols DE"
+      ],
+      "primaryAuthor": "David E. Nichols",
+      "journal": "Pharmacology, biochemistry, and behavior",
+      "year": 1998,
+      "doi": "10.1016/s0091-3057(97)00557-1",
+      "citations": 14
+    },
+    {
+      "pmid": "7830274",
+      "title": "Evaluation of cis- and trans-9- and 11-hydroxy-5,6,6a,7,8,12b-hexahydrobenzo[a]phenanthridines as structurally rigid, selective D1 dopamine receptor ligands.",
+      "authors": [
+        "Brewster WK",
+        "Nichols DE",
+        "Watts VJ",
+        "Riggs RM",
+        "Mottola D",
+        "Mailman RB"
+      ],
+      "primaryAuthor": "David E. Nichols",
+      "journal": "Journal of medicinal chemistry",
+      "year": 1995,
+      "doi": "10.1021/jm00002a013",
+      "citations": 14
+    },
+    {
+      "pmid": "1676172",
+      "title": "Assessment of the role of alpha-methylepinine in the neurotoxicity of MDMA.",
+      "authors": [
+        "Steele TD",
+        "Brewster WK",
+        "Johnson MP",
+        "Nichols DE",
+        "Yim GK"
+      ],
+      "primaryAuthor": "David E. Nichols",
+      "journal": "Pharmacology, biochemistry, and behavior",
+      "year": 1991,
+      "doi": "10.1016/0091-3057(91)90289-e",
+      "citations": 14
+    },
+    {
+      "pmid": "2570151",
+      "title": "Synthesis and evaluation of N,N-di-n-propyltetrahydrobenz[f]indol-7-amine and related congeners as dopaminergic agonists.",
+      "authors": [
+        "Nichols DE",
+        "Cassady JM",
+        "Persons PE",
+        "Yeung MC",
+        "Clemens JA",
+        "Smalstig EB"
+      ],
+      "primaryAuthor": "David E. Nichols",
+      "journal": "Journal of medicinal chemistry",
+      "year": 1989,
+      "doi": "10.1021/jm00129a017",
+      "citations": 14
+    },
+    {
+      "pmid": "4719787",
+      "title": "Cardiovascular effects of 2, 5-dimethoxy-4-methylamphetamine (DOM, STP).",
+      "authors": [
+        "Cheng HC",
+        "Long JP",
+        "Barfknecht CF",
+        "Nichols DE"
+      ],
+      "primaryAuthor": "David E. Nichols",
+      "journal": "The Journal of pharmacology and experimental therapeutics",
+      "year": 1973,
+      "citations": 14
+    },
+    {
+      "pmid": "12150876",
+      "title": "Substituted hexahydrobenzodipyrans as 5-HT2A/2C receptor probes.",
+      "authors": [
+        "Whiteside MS",
+        "Kurrasch-Orbaugh D",
+        "Marona-Lewicka D",
+        "Nichols DE",
+        "Monte A"
+      ],
+      "primaryAuthor": "David E. Nichols",
+      "journal": "Bioorganic & medicinal chemistry",
+      "year": 2002,
+      "doi": "10.1016/s0968-0896(02)00209-2",
+      "citations": 13
+    },
+    {
+      "pmid": "2623014",
+      "title": "Studies of dioxole ring substituted 3,4-methylenedioxyamphetamine (MDA) analogues.",
+      "authors": [
+        "Nichols DE",
+        "Oberlender R",
+        "Burris K",
+        "Hoffman AJ",
+        "Johnson MP"
+      ],
+      "primaryAuthor": "David E. Nichols",
+      "journal": "Pharmacology, biochemistry, and behavior",
+      "year": 1989,
+      "doi": "10.1016/0091-3057(89)90560-1",
+      "citations": 13
+    },
+    {
+      "pmid": "574901",
+      "title": "Structure--activity relationships of n-substituted dopamine and 2-amino-6,7-dihydroxy-1,2,3,4-tetrahydronaphthalene analogues: behavioral effects in lesioned and reserpinized mice.",
+      "authors": [
+        "Ginos JZ",
+        "Stevens JM",
+        "Nichols DE"
+      ],
+      "primaryAuthor": "David E. Nichols",
+      "journal": "Journal of medicinal chemistry",
+      "year": 1979,
+      "doi": "10.1021/jm00197a009",
+      "citations": 13
+    },
+    {
+      "pmid": "650669",
+      "title": "2,3-Dihydroxy-9-amino-9,10-dihydrophenanthrene, a rigid congener of dopamine and isoapomorphine.",
+      "authors": [
+        "Nichols DE",
+        "Toth JE",
+        "Kohli JD",
+        "Kotake CK"
+      ],
+      "primaryAuthor": "David E. Nichols",
+      "journal": "Journal of medicinal chemistry",
+      "year": 1978,
+      "doi": "10.1021/jm00202a017",
+      "citations": 13
+    },
+    {
+      "pmid": "4455128",
+      "title": "Effects of para-methoxyamphetamine (PMA) on the cardiovascular system of the dog.",
+      "authors": [
+        "Cheng HC",
+        "Long JP",
+        "Nichols DE",
+        "Barfknecht CF"
+      ],
+      "primaryAuthor": "David E. Nichols",
+      "journal": "Archives internationales de pharmacodynamie et de therapie",
+      "year": 1974,
+      "citations": 13
+    },
+    {
+      "pmid": "30052548",
+      "title": "Changes in Utilization and Expenditures for Medicare Beneficiaries in Patient-centered Medical Homes: Findings From the Multi-Payer Advanced Primary Care Practice Demonstration.",
+      "authors": [
+        "Nichols DE",
+        "Haber SG",
+        "Romaire MA",
+        "Wensky SG",
+        "Multi-Payer Advanced Primary Care Practice Evaluation Team"
+      ],
+      "primaryAuthor": "David E. Nichols",
+      "journal": "Medical care",
+      "year": 2018,
+      "doi": "10.1097/MLR.0000000000000966",
+      "citations": 12
+    },
+    {
+      "pmid": "20304925",
+      "title": "Structural analysis of the extracellular entrance to the serotonin transporter permeation pathway.",
+      "authors": [
+        "Torres-Altoro MI",
+        "Kuntz CP",
+        "Nichols DE",
+        "Barker EL"
+      ],
+      "primaryAuthor": "David E. Nichols",
+      "journal": "The Journal of biological chemistry",
+      "year": 2010,
+      "doi": "10.1074/jbc.M109.088138",
+      "citations": 12
+    },
+    {
+      "pmid": "10514296",
+      "title": "Further studies on oxygenated tryptamines with LSD-like activity incorporating a chiral pyrrolidine moiety into the side chain.",
+      "authors": [
+        "Gerasimov M",
+        "Marona-Lewicka D",
+        "Kurrasch-Orbaugh DM",
+        "Qandil AM",
+        "Nichols DE"
+      ],
+      "primaryAuthor": "David E. Nichols",
+      "journal": "Journal of medicinal chemistry",
+      "year": 1999,
+      "doi": "10.1021/jm990325u",
+      "citations": 12
+    },
+    {
+      "pmid": "9834903",
+      "title": "Molecular modeling study of tubulosine and other related ipecac alkaloids.",
+      "authors": [
+        "Troconis M",
+        "Ma W",
+        "Nichols DE",
+        "McLaughlin J"
+      ],
+      "primaryAuthor": "David E. Nichols",
+      "journal": "Journal of computer-aided molecular design",
+      "year": 1998,
+      "doi": "10.1023/a:1008019720578",
+      "citations": 12
+    },
+    {
+      "pmid": "3309317",
+      "title": "Effect of beta-alkyl substitution on D-1 dopamine agonist activity: absolute configuration of beta-methyldopamine.",
+      "authors": [
+        "Riggs RM",
+        "McKenzie AT",
+        "Byrn SR",
+        "Nichols DE",
+        "Foreman MM",
+        "Truex LL"
+      ],
+      "primaryAuthor": "David E. Nichols",
+      "journal": "Journal of medicinal chemistry",
+      "year": 1987,
+      "doi": "10.1021/jm00393a039",
+      "citations": 12
+    },
+    {
+      "pmid": "6422174",
+      "title": "Stimulation of presynaptic dopamine autoreceptors by 4-(2-di-n-propylaminoethyl) indole (DPAI).",
+      "authors": [
+        "Clemens JA",
+        "Fuller RW",
+        "Phebus LA",
+        "Smalstig EB",
+        "Hynes MD",
+        "Cassady JM",
+        "Nichols DE",
+        "Kelly E",
+        "Persons P"
+      ],
+      "primaryAuthor": "David E. Nichols",
+      "journal": "Life sciences",
+      "year": 1984,
+      "doi": "10.1016/0024-3205(84)90014-6",
+      "citations": 12
+    },
+    {
+      "pmid": "34729786",
+      "title": "Lysergic acid diethylamide induces increased signalling entropy in rats' prefrontal cortex.",
+      "authors": [
+        "Savino A",
+        "Nichols CD"
+      ],
+      "primaryAuthor": "Charles D. Nichols",
+      "journal": "Journal of neurochemistry",
+      "year": 2022,
+      "doi": "10.1111/jnc.15534",
+      "citations": 11
+    },
+    {
+      "pmid": "10072690",
+      "title": "Synthesis and dopaminergic properties of benzo-fused analogues of quinpirole and quinelorane.",
+      "authors": [
+        "Doll MK",
+        "Nichols DE",
+        "Kilts JD",
+        "Prioleau C",
+        "Lawler CP",
+        "Lewis MM",
+        "Mailman RB"
+      ],
+      "primaryAuthor": "David E. Nichols",
+      "journal": "Journal of medicinal chemistry",
+      "year": 1999,
+      "doi": "10.1021/jm9804533",
+      "citations": 11
+    },
+    {
+      "pmid": "9703756",
+      "title": "Dopamine D1 receptor agonists as antiparkinson drugs.",
+      "authors": [
+        "Mailman RB",
+        "Nichols DE"
+      ],
+      "primaryAuthor": "David E. Nichols",
+      "journal": "Trends in pharmacological sciences",
+      "year": 1998,
+      "doi": "10.1016/s0165-6147(98)01219-x",
+      "citations": 11
+    },
+    {
+      "pmid": "1979214",
+      "title": "Structure-activity relationships of MDMA and related compounds: a new class of psychoactive drugs?",
+      "authors": [
+        "Nichols DE",
+        "Oberlender R"
+      ],
+      "primaryAuthor": "David E. Nichols",
+      "journal": "Annals of the New York Academy of Sciences",
+      "year": 1990,
+      "doi": "10.1007/978-1-4613-1485-1_7",
+      "citations": 11
+    },
+    {
+      "pmid": "6471065",
+      "title": "Synthesis and evaluation of substituted 2-phenylcyclobutylamines as analogues of hallucinogenic phenethylamines: lack of LSD-like biological activity.",
+      "authors": [
+        "Nichols DE",
+        "Jadhav KP",
+        "Oberlender RA",
+        "Zabik JE",
+        "Bossart JF",
+        "Hamada A",
+        "Miller DD"
+      ],
+      "primaryAuthor": "David E. Nichols",
+      "journal": "Journal of medicinal chemistry",
+      "year": 1984,
+      "doi": "10.1021/jm00375a004",
+      "citations": 11
+    },
+    {
+      "pmid": "101882",
+      "title": "Mescaline analogs: substitutions at the 4-position.",
+      "authors": [
+        "Braun U",
+        "Braun G",
+        "Jacob P 3rd",
+        "Nichols DE",
+        "Shulgin AT"
+      ],
+      "primaryAuthor": "David E. Nichols",
+      "journal": "NIDA research monograph",
+      "year": 1978,
+      "citations": 11
+    },
+    {
+      "pmid": "890502",
+      "title": "A new view of the structural relationship between LSD and mescaline.",
+      "authors": [
+        "Nichols DE",
+        "Pfister WR",
+        "Yim GK",
+        "Cosgrove RJ"
+      ],
+      "primaryAuthor": "David E. Nichols",
+      "journal": "Brain research bulletin",
+      "year": 1977,
+      "doi": "10.1016/0361-9230(77)90034-x",
+      "citations": 11
+    },
+    {
+      "pmid": "38357283",
+      "title": "Serotonin-2 Receptor Agonists Produce Anti-inflammatory Effects through Functionally Selective Mechanisms That Involve the Suppression of Disease-Induced Arginase 1 Expression.",
+      "authors": [
+        "Flanagan TW",
+        "Foster TP",
+        "Galbato TE",
+        "Lum PY",
+        "Louie B",
+        "Song G",
+        "Halberstadt AL",
+        "Billac GB",
+        "Nichols CD"
+      ],
+      "primaryAuthor": "Charles D. Nichols",
+      "journal": "ACS pharmacology & translational science",
+      "year": 2024,
+      "doi": "10.1021/acsptsci.3c00297",
+      "citations": 10
+    },
+    {
+      "pmid": "21814134",
+      "title": "Potential serotonin 5-HT(1A) and dopamine D(4) receptor modulation of the discriminative stimulus effects of amphetamine in rats.",
+      "authors": [
+        "Marona-Lewicka D",
+        "Nichols DE"
+      ],
+      "primaryAuthor": "David E. Nichols",
+      "journal": "Behavioural pharmacology",
+      "year": 2011,
+      "doi": "10.1097/FBP.0b013e328349fc31",
+      "citations": 10
+    },
+    {
+      "pmid": "11277522",
+      "title": "A novel fluorinated tryptamine with highly potent serotonin 5-HT1A receptor agonist properties.",
+      "authors": [
+        "Laban U",
+        "Kurrasch-Orbaugh D",
+        "Marona-Lewicka D",
+        "Nichols DE"
+      ],
+      "primaryAuthor": "David E. Nichols",
+      "journal": "Bioorganic & medicinal chemistry letters",
+      "year": 2001,
+      "doi": "10.1016/s0960-894x(01)00062-2",
+      "citations": 10
+    },
+    {
+      "pmid": "8100195",
+      "title": "Dihydrexidine: a new potent peripheral dopamine D1 receptor agonist.",
+      "authors": [
+        "Kohli JD",
+        "Horn PT",
+        "Glock D",
+        "Brewster WK",
+        "Nichols DE"
+      ],
+      "primaryAuthor": "David E. Nichols",
+      "journal": "European journal of pharmacology",
+      "year": 1993,
+      "doi": "10.1016/0014-2999(93)90816-z",
+      "citations": 10
+    },
+    {
+      "pmid": "7087506",
+      "title": "Cactus alkaloids. XLVII. N alpha-dimethylhistamine, a hypotensive component of Echinocereus triglochidiatus.",
+      "authors": [
+        "Ferrigni NR",
+        "Nichols DE",
+        "McLaughlin JL",
+        "Bye RA"
+      ],
+      "primaryAuthor": "David E. Nichols",
+      "journal": "Journal of ethnopharmacology",
+      "year": 1982,
+      "doi": "10.1016/0378-8741(82)90017-4",
+      "citations": 10
+    },
+    {
+      "pmid": "34611182",
+      "title": "Serotonin 5-HT(2A) receptor activity mediates adipocyte differentiation through control of adipogenic gene expression.",
+      "authors": [
+        "Yu B",
+        "Battaglia DM",
+        "Foster TP",
+        "Nichols CD"
+      ],
+      "primaryAuthor": "Charles D. Nichols",
+      "journal": "Scientific reports",
+      "year": 2021,
+      "doi": "10.1038/s41598-021-98970-1",
+      "citations": 9
+    },
+    {
+      "pmid": "23018094",
+      "title": "Identification of a 2-phenyl-substituted octahydrobenzo[f]quinoline as a dopamine D₃ receptor-selective full agonist ligand.",
+      "authors": [
+        "Clark AH",
+        "McCorvy JD",
+        "Conley JM",
+        "Williams WK",
+        "Bekkam M",
+        "Watts VJ",
+        "Nichols DE"
+      ],
+      "primaryAuthor": "David E. Nichols",
+      "journal": "Bioorganic & medicinal chemistry",
+      "year": 2012,
+      "doi": "10.1016/j.bmc.2012.08.058",
+      "citations": 9
+    },
+    {
+      "pmid": "22204903",
+      "title": "Analogues of doxanthrine reveal differences between the dopamine D1 receptor binding properties of chromanoisoquinolines and hexahydrobenzo[a]phenanthridines.",
+      "authors": [
+        "Cueva JP",
+        "Chemel BR",
+        "Juncosa JI Jr",
+        "Lill MA",
+        "Watts VJ",
+        "Nichols DE"
+      ],
+      "primaryAuthor": "David E. Nichols",
+      "journal": "European journal of medicinal chemistry",
+      "year": 2012,
+      "doi": "10.1016/j.ejmech.2011.11.039",
+      "citations": 9
+    },
+    {
+      "pmid": "14593087",
+      "title": "Distinct molecular recognition of psychostimulants by human and Drosophila serotonin transporters.",
+      "authors": [
+        "Roman DL",
+        "Saldaña SN",
+        "Nichols DE",
+        "Carroll FI",
+        "Barker EL"
+      ],
+      "primaryAuthor": "David E. Nichols",
+      "journal": "The Journal of pharmacology and experimental therapeutics",
+      "year": 2004,
+      "doi": "10.1124/jpet.103.057836",
+      "citations": 9
+    },
+    {
+      "pmid": "8788487",
+      "title": "Stereoselective pharmacological effects of lysergic acid amides possessing chirality in the amide substituent.",
+      "authors": [
+        "Nichols DE",
+        "Monte A",
+        "Huang X",
+        "Marona-Lewicka D"
+      ],
+      "primaryAuthor": "David E. Nichols",
+      "journal": "Behavioural brain research",
+      "year": 1996,
+      "doi": "10.1016/0166-4328(96)00080-0",
+      "citations": 9
+    },
+    {
+      "pmid": "513074",
+      "title": "Steric effects of substituents on phenethylamine hallucinogens. 3,4-(Methylenedioxy)amphetamine analogues alkylated on the dioxole ring.",
+      "authors": [
+        "Nichols DE",
+        "Kostuba LJ"
+      ],
+      "primaryAuthor": "David E. Nichols",
+      "journal": "Journal of medicinal chemistry",
+      "year": 1979,
+      "doi": "10.1021/jm00196a022",
+      "citations": 9
+    },
+    {
+      "pmid": "24149187",
+      "title": "New victims of current drug laws.",
+      "authors": [
+        "Nutt DJ",
+        "King LA",
+        "Nichols DE"
+      ],
+      "primaryAuthor": "David E. Nichols",
+      "journal": "Nature reviews. Neuroscience",
+      "year": 2013,
+      "doi": "10.1038/nrn3530-c2",
+      "citations": 8
+    },
+    {
+      "pmid": "21862338",
+      "title": "Assessment of dopamine D₁ receptor affinity and efficacy of three tetracyclic conformationally-restricted analogs of SKF38393.",
+      "authors": [
+        "Clark AH",
+        "McCorvy JD",
+        "Watts VJ",
+        "Nichols DE"
+      ],
+      "primaryAuthor": "David E. Nichols",
+      "journal": "Bioorganic & medicinal chemistry",
+      "year": 2011,
+      "doi": "10.1016/j.bmc.2011.07.057",
+      "citations": 8
+    },
+    {
+      "pmid": "21827831",
+      "title": "A 5-HT(2C) receptor antagonist potentiates a low dose amphetamine-induced conditioned place preference.",
+      "authors": [
+        "McCorvy JD",
+        "Harland AA",
+        "Maglathlin R",
+        "Nichols DE"
+      ],
+      "primaryAuthor": "David E. Nichols",
+      "journal": "Neuroscience letters",
+      "year": 2011,
+      "doi": "10.1016/j.neulet.2011.07.036",
+      "citations": 8
+    },
+    {
+      "pmid": "20709559",
+      "title": "Facile synthesis of octahydrobenzo[h]isoquinolines: novel and highly potent D1 dopamine agonists.",
+      "authors": [
+        "Bonner LA",
+        "Chemel BR",
+        "Watts VJ",
+        "Nichols DE"
+      ],
+      "primaryAuthor": "David E. Nichols",
+      "journal": "Bioorganic & medicinal chemistry",
+      "year": 2010,
+      "doi": "10.1016/j.bmc.2010.07.052",
+      "citations": 8
+    },
+    {
+      "pmid": "9470118",
+      "title": "Oat cell carcinoma metastasis to the foot.",
+      "authors": [
+        "Delgadillo LA",
+        "Nichols DE"
+      ],
+      "primaryAuthor": "David E. Nichols",
+      "journal": "The Journal of foot and ankle surgery : official publication of the American College of Foot and Ankle Surgeons",
+      "year": 1998,
+      "doi": "10.1016/s1067-2516(98)80012-4",
+      "citations": 8
+    },
+    {
+      "pmid": "9216832",
+      "title": "Further definition of the D1 dopamine receptor pharmacophore: synthesis of trans-6,6a,7,8,9,13b-hexahydro-5H-benzo[d]naphth[2,1-b]azepines as rigid analogues of beta-phenyldopamine.",
+      "authors": [
+        "Negash K",
+        "Nichols DE",
+        "Watts VJ",
+        "Mailman RB"
+      ],
+      "primaryAuthor": "David E. Nichols",
+      "journal": "Journal of medicinal chemistry",
+      "year": 1997,
+      "doi": "10.1021/jm970157a",
+      "citations": 8
+    },
+    {
+      "pmid": "8742794",
+      "title": "Lysergamides revisited.",
+      "authors": [
+        "Pfaff RC",
+        "Huang X",
+        "Marona-Lewicka D",
+        "Oberlender R",
+        "Nichols DE"
+      ],
+      "primaryAuthor": "David E. Nichols",
+      "journal": "NIDA research monograph",
+      "year": 1994,
+      "citations": 8
+    },
+    {
+      "pmid": "1682005",
+      "title": "Guanine nucleotide binding proteins and the regulation of cyclic AMP synthesis in NS20Y neuroblastoma cells: role of D1 dopamine and muscarinic receptors.",
+      "authors": [
+        "Lovenberg TW",
+        "Nichols DE",
+        "Nestler EJ",
+        "Roth RH",
+        "Mailman RB"
+      ],
+      "primaryAuthor": "David E. Nichols",
+      "journal": "Brain research",
+      "year": 1991,
+      "doi": "10.1016/0006-8993(91)90552-7",
+      "citations": 8
+    },
+    {
+      "pmid": "467513",
+      "title": "Dopamine vascular actions of N-substituted derivatives of 2-amino-6,7-dihydroxy-1,2,3,4-tetrahydronaphthalene (ADTN).",
+      "authors": [
+        "Kohli JD",
+        "Goldberg LI",
+        "Nichols DE"
+      ],
+      "primaryAuthor": "David E. Nichols",
+      "journal": "European journal of pharmacology",
+      "year": 1979,
+      "doi": "10.1016/0014-2999(79)90430-8",
+      "citations": 8
+    },
+    {
+      "pmid": "4851775",
+      "title": "Effects of rigid amphetamine analogs on vascular strips: studies of 2-aminotetrahydronaphthalene and 2-aminoindan derivatives.",
+      "authors": [
+        "Cheng HC",
+        "Long JP",
+        "Nichols DE",
+        "Barfknecht CF",
+        "Rusterholz DB"
+      ],
+      "primaryAuthor": "David E. Nichols",
+      "journal": "Archives internationales de pharmacodynamie et de therapie",
+      "year": 1974,
+      "citations": 8
+    },
+    {
+      "pmid": "3585593",
+      "title": "Discovery of novel psychoactive drugs: has it ended?",
+      "authors": [
+        "Nichols DE"
+      ],
+      "primaryAuthor": "David E. Nichols",
+      "journal": "Journal of psychoactive drugs",
+      "year": 1987,
+      "doi": "10.1080/02791072.1987.10472377",
+      "citations": 7
+    },
+    {
+      "pmid": "3784567",
+      "title": "A simple organ bath for electrical stimulation and superfusion of rat brain slices.",
+      "authors": [
+        "Hoffman AJ",
+        "Maxwell DM",
+        "Nichols DE"
+      ],
+      "primaryAuthor": "David E. Nichols",
+      "journal": "Journal of pharmacological methods",
+      "year": 1986,
+      "doi": "10.1016/0160-5402(86)90041-0",
+      "citations": 7
+    },
+    {
+      "pmid": "6827479",
+      "title": "Therapeutic and adjunctive applications of an imidazoline anti-inflammatory agent.",
+      "authors": [
+        "Holsapple MP",
+        "Trizzino J",
+        "Nichols DE",
+        "Yim GK"
+      ],
+      "primaryAuthor": "David E. Nichols",
+      "journal": "The Journal of pharmacology and experimental therapeutics",
+      "year": 1983,
+      "citations": 7
+    },
+    {
+      "pmid": "7086838",
+      "title": "Isomeric cyclopropyl ring-methylated homologues of trans-2-(2,5-dimethoxy-4-methylphenyl)cyclopropylamine, an hallucinogen analogue.",
+      "authors": [
+        "Jacob JN",
+        "Nichols DE"
+      ],
+      "primaryAuthor": "David E. Nichols",
+      "journal": "Journal of medicinal chemistry",
+      "year": 1982,
+      "doi": "10.1021/jm00347a009",
+      "citations": 7
+    },
+    {
+      "pmid": "7365752",
+      "title": "Conformational energy differences between side chain alkylated analogues of the hallucinogen 1-(2,5-dimethoxy-4-methylphenyl)-2-aminopropane.",
+      "authors": [
+        "Weintraub HJ",
+        "Nichols DE",
+        "Makriyannis A",
+        "Fesik SW"
+      ],
+      "primaryAuthor": "David E. Nichols",
+      "journal": "Journal of medicinal chemistry",
+      "year": 1980,
+      "doi": "10.1021/jm00177a030",
+      "citations": 7
+    },
+    {
+      "pmid": "2641261",
+      "title": "Waves earlier than P3 are more informative in putative subcortical dementias: a study with mapping and neuropsychological techniques.",
+      "authors": [
+        "Verma NP",
+        "Nichols CD",
+        "Greiffenstein MF",
+        "Singh RP",
+        "Hurst-Gordon D"
+      ],
+      "primaryAuthor": "Charles D. Nichols",
+      "journal": "Brain topography",
+      "year": 1989,
+      "doi": "10.1007/BF01129581",
+      "citations": 6
+    },
+    {
+      "pmid": "6482656",
+      "title": "Unreliability of the rat stomach fundus as a predictor of hallucinogenic activity in substituted phenethylamines.",
+      "authors": [
+        "Nichols DE",
+        "Schooler D",
+        "Yeung MC",
+        "Oberlender RA",
+        "Zabik JE"
+      ],
+      "primaryAuthor": "David E. Nichols",
+      "journal": "Life sciences",
+      "year": 1984,
+      "doi": "10.1016/0024-3205(84)90390-4",
+      "citations": 6
+    },
+    {
+      "pmid": "574070",
+      "title": "An economical screen for phenethylamine-type hallucinogens: mouse ear scratching.",
+      "authors": [
+        "Yim GK",
+        "Prah TE",
+        "Pfister WR",
+        "Nichols DE"
+      ],
+      "primaryAuthor": "David E. Nichols",
+      "journal": "Communications in psychopharmacology",
+      "year": 1979,
+      "citations": 6
+    },
+    {
+      "pmid": "5070643",
+      "title": "Pharmacologic evaluation of 3,4-dimethoxyphenylpropenes and 3,4-dimethoxyphenylpropanediols.",
+      "authors": [
+        "Engelbrecht JA",
+        "Long JP",
+        "Nichols DE",
+        "Barfknecht CF"
+      ],
+      "primaryAuthor": "David E. Nichols",
+      "journal": "Archives internationales de pharmacodynamie et de therapie",
+      "year": 1972,
+      "citations": 6
+    },
+    {
+      "pmid": "34185087",
+      "title": "Understanding the Pain Management Landscape Within the US Bleeding Disorder Community: A Multi-Center Survey.",
+      "authors": [
+        "Witkop M",
+        "Santaella M",
+        "Nichols CD",
+        "Lambing AY",
+        "Baumann K",
+        "Curtis RG",
+        "Humphrey C",
+        "Humphries TJ",
+        "Newman J",
+        "Durben N",
+        "Fritz R",
+        "Mauer K",
+        "Thibodeaux CB",
+        "Wheat E",
+        "Buckner T"
+      ],
+      "primaryAuthor": "Charles D. Nichols",
+      "journal": "Pain medicine (Malden, Mass.)",
+      "year": 2022,
+      "doi": "10.1093/pm/pnab196",
+      "citations": 5
+    },
+    {
+      "pmid": "7870948",
+      "title": "Suppression of behavioral activity by norfenfluramine and related drugs in rats is not mediated by serotonin release.",
+      "authors": [
+        "Callaway CW",
+        "Wing LL",
+        "Nichols DE",
+        "Geyer MA"
+      ],
+      "primaryAuthor": "David E. Nichols",
+      "journal": "Psychopharmacology",
+      "year": 1993,
+      "doi": "10.1007/BF02245519",
+      "citations": 5
+    },
+    {
+      "pmid": "2923430",
+      "title": "Wrist arthroscopy. An ambulatory surgery procedure.",
+      "authors": [
+        "Nichols CD"
+      ],
+      "primaryAuthor": "Charles D. Nichols",
+      "journal": "AORN journal",
+      "year": 1989,
+      "doi": "10.1016/s0001-2092(07)66704-0",
+      "citations": 5
+    },
+    {
+      "pmid": "2894441",
+      "title": "Tomoxetine and the stereoselectivity of drug action.",
+      "authors": [
+        "Oberlender R",
+        "Nichols DE",
+        "Ramachandran PV",
+        "Srebnik M"
+      ],
+      "primaryAuthor": "David E. Nichols",
+      "journal": "The Journal of pharmacy and pharmacology",
+      "year": 1987,
+      "doi": "10.1111/j.2042-7158.1987.tb03164.x",
+      "citations": 5
+    },
+    {
+      "pmid": "6502600",
+      "title": "C(2)-Methylation abolishes DA1 dopamine agonist activity of 2-amino-6,7-dihydroxy-1,2,3,4-tetrahydronaphthalene (6,7-ADTN): steric intolerance by the receptor.",
+      "authors": [
+        "Nichols DE",
+        "Jacob JN",
+        "Hoffman AJ",
+        "Kohli JD",
+        "Glock D"
+      ],
+      "primaryAuthor": "David E. Nichols",
+      "journal": "Journal of medicinal chemistry",
+      "year": 1984,
+      "doi": "10.1021/jm00378a029",
+      "citations": 5
+    },
+    {
+      "pmid": "39354889",
+      "title": "Chemistry/structural biology of psychedelic drugs and their receptor(s).",
+      "authors": [
+        "Gumpper RH",
+        "Nichols DE"
+      ],
+      "primaryAuthor": "David E. Nichols",
+      "journal": "British journal of pharmacology",
+      "year": 2024,
+      "doi": "10.1111/bph.17361",
+      "citations": 4
+    },
+    {
+      "pmid": "11440198",
+      "title": "The pharmacodynamic characterization of an antisense oligonucleotide against monoamine oxidase-B (MAO-B) in rat brain striatal tissue.",
+      "authors": [
+        "Sprague JE",
+        "Worst TJ",
+        "Haynes K",
+        "Mosler CR",
+        "Nichols DE",
+        "Kane MD"
+      ],
+      "primaryAuthor": "David E. Nichols",
+      "journal": "Cellular and molecular neurobiology",
+      "year": 2001,
+      "doi": "10.1023/a:1007121312399",
+      "citations": 4
+    },
+    {
+      "pmid": "8938655",
+      "title": "(+/-)-1-(2,5-Dimethoxy-4-ethylthiophenyl)-2-aminopropane (ALEPH-2), a novel putative anxiolytic agent lacking affinity for benzodiazepine sites and serotonin-1A receptors.",
+      "authors": [
+        "Reyes-Parada M",
+        "Scorza C",
+        "Romero V",
+        "Silveira R",
+        "Medina JH",
+        "Andrus D",
+        "Nichols DE",
+        "Cassels BK"
+      ],
+      "primaryAuthor": "David E. Nichols",
+      "journal": "Naunyn-Schmiedeberg's archives of pharmacology",
+      "year": 1996,
+      "doi": "10.1007/BF00170831",
+      "citations": 4
+    },
+    {
+      "pmid": "925910",
+      "title": "Cactus alkaloids XXXIII: beta-phenethylamines from the Guatemalan cactus Pilosocereus maxonii.",
+      "authors": [
+        "Pummangura S",
+        "Nichols DE",
+        "McLaughlin JL"
+      ],
+      "primaryAuthor": "David E. Nichols",
+      "journal": "Journal of pharmaceutical sciences",
+      "year": 1977,
+      "doi": "10.1002/jps.2600661037",
+      "citations": 4
+    },
+    {
+      "pmid": "5125790",
+      "title": "Chemistry and pharmacological evaluation of 1-phenyl-2-propanols and 1-phenyl-2-propanones.",
+      "authors": [
+        "Barfknecht CF",
+        "Smith RV",
+        "Nichols DE",
+        "Leseney JL",
+        "Long JP",
+        "Engelbrecht JA"
+      ],
+      "primaryAuthor": "David E. Nichols",
+      "journal": "Journal of pharmaceutical sciences",
+      "year": 1971,
+      "doi": "10.1002/jps.2600600533",
+      "citations": 4
+    },
+    {
+      "pmid": "40047012",
+      "title": "Past, Present, and Future of Psychedelics: A Psychedelic Medicine Roundtable Discussion.",
+      "authors": [
+        "Hendricks PS",
+        "Nichols CD",
+        "Cunningham KA",
+        "Geyer MA",
+        "Griffiths R",
+        "Nichols D"
+      ],
+      "primaryAuthor": "Charles D. Nichols",
+      "journal": "Psychedelic medicine (New Rochelle, N.Y.)",
+      "year": 2023,
+      "doi": "10.1089/psymed.2022.0003",
+      "citations": 3
+    },
+    {
+      "pmid": "36374715",
+      "title": "The Ca(2+)/CaM, Src kinase and/or PI3K-dependent EGFR transactivation via 5-HT(2A) and 5-HT(1B) receptor subtypes mediates 5-HT-induced vasoconstriction.",
+      "authors": [
+        "Guner S",
+        "Akhayeva T",
+        "Nichols CD",
+        "Gurdal H"
+      ],
+      "primaryAuthor": "Charles D. Nichols",
+      "journal": "Biochemical pharmacology",
+      "year": 2022,
+      "doi": "10.1016/j.bcp.2022.115317",
+      "citations": 3
+    },
+    {
+      "pmid": "35152533",
+      "title": "Physical therapy within US HTCs: A multicentre survey of utilization, practice patterns and pain management approaches.",
+      "authors": [
+        "Newman JR",
+        "Durben N",
+        "Baumann K",
+        "Lambing AY",
+        "Nichols CD",
+        "Witkop M",
+        "Santaella ME",
+        "Buckner TW"
+      ],
+      "primaryAuthor": "Charles D. Nichols",
+      "journal": "Haemophilia : the official journal of the World Federation of Hemophilia",
+      "year": 2022,
+      "doi": "10.1111/hae.14501",
+      "citations": 3
+    },
+    {
+      "pmid": "18628241",
+      "title": "Helix XI contributes to the entrance of the serotonin transporter permeation pathway.",
+      "authors": [
+        "Torres-Altoro MI",
+        "White KJ",
+        "Rodríguez GJ",
+        "Nichols DE",
+        "Barker EL"
+      ],
+      "primaryAuthor": "David E. Nichols",
+      "journal": "Protein science : a publication of the Protein Society",
+      "year": 2008,
+      "doi": "10.1110/ps.036749.108",
+      "citations": 3
+    },
+    {
+      "pmid": "7277398",
+      "title": "Synthesis and serotonin-like activity of 2-amino-5,8-dimethoxy-6-methyl-1,2-dihydronaphthalene.",
+      "authors": [
+        "Kothari PJ",
+        "Hathaway BA",
+        "Nichols DE",
+        "Yim GK"
+      ],
+      "primaryAuthor": "David E. Nichols",
+      "journal": "Journal of medicinal chemistry",
+      "year": 1981,
+      "doi": "10.1021/jm00139a022",
+      "citations": 3
+    },
+    {
+      "pmid": "156369",
+      "title": "Effect of alpha-methyltryptamine on spontaneous activity in mice.",
+      "authors": [
+        "Rusterholz DB",
+        "Long JP",
+        "Nichols DE"
+      ],
+      "primaryAuthor": "David E. Nichols",
+      "journal": "Pharmacology, biochemistry, and behavior",
+      "year": 1979,
+      "doi": "10.1016/0091-3057(79)90091-1",
+      "citations": 3
+    },
+    {
+      "pmid": "101889",
+      "title": "The use of rigid analogues to probe hallucinogen receptors.",
+      "authors": [
+        "Nichols DE",
+        "Weintraub HJ",
+        "Pfister WR",
+        "Yim GK"
+      ],
+      "primaryAuthor": "David E. Nichols",
+      "journal": "NIDA research monograph",
+      "year": 1978,
+      "citations": 3
+    },
+    {
+      "pmid": "240731",
+      "title": "Apomorphine-like effect of an aminotetralin on the linguomandibular reflex of the cat.",
+      "authors": [
+        "Ilhan M",
+        "Nichols DE",
+        "Long JP",
+        "Cannon JG"
+      ],
+      "primaryAuthor": "David E. Nichols",
+      "journal": "European journal of pharmacology",
+      "year": 1975,
+      "doi": "10.1016/0014-2999(75)90138-7",
+      "citations": 3
+    },
+    {
+      "pmid": "41224969",
+      "title": "Psychedelics produce enduring behavioral effects and functional plasticity through mechanisms independent of structural plasticity.",
+      "authors": [
+        "Kramer HM",
+        "Hibicke M",
+        "Middleton J",
+        "Jaster AM",
+        "Kristensen JL",
+        "Nichols CD"
+      ],
+      "primaryAuthor": "Charles D. Nichols",
+      "journal": "Neuropsychopharmacology : official publication of the American College of Neuropsychopharmacology",
+      "year": 2025,
+      "doi": "10.1038/s41386-025-02272-3",
+      "citations": 2
+    },
+    {
+      "pmid": "40534669",
+      "title": "The Selective Serotonin 5‑HT(2A) Receptor Agonist (S)‑3-(2,5-Dimethoxy-4-(trifluoromethyl)phenyl)piperidine (LPH-5) Induces Persistent and Robust Antidepressant-Like Effects in Rodents.",
+      "authors": [
+        "Jensen AA",
+        "Cecchi CR",
+        "Hibicke M",
+        "Bach AH",
+        "Kaadt E",
+        "Märcher-Rørsted E",
+        "Nichols CD",
+        "Elfving B",
+        "Kristensen JL"
+      ],
+      "primaryAuthor": "Charles D. Nichols",
+      "journal": "ACS pharmacology & translational science",
+      "year": 2025,
+      "doi": "10.1021/acsptsci.5c00208",
+      "citations": 2
+    },
+    {
+      "pmid": "40051761",
+      "title": "Preadministration of Lorazepam Reduces Efficacy and Longevity of Antidepressant-Like Effect from a Psychedelic.",
+      "authors": [
+        "Hibicke M",
+        "Billac G",
+        "Nichols CD"
+      ],
+      "primaryAuthor": "Charles D. Nichols",
+      "journal": "Psychedelic medicine (New Rochelle, N.Y.)",
+      "year": 2024,
+      "doi": "10.1089/psymed.2023.0037",
+      "citations": 2
+    },
+    {
+      "pmid": "8167960",
+      "title": "Severity of neuropsychological dysfunction rather than etiology determines the severity of interictal behavior disorder.",
+      "authors": [
+        "Verma NP",
+        "Nichols CD"
+      ],
+      "primaryAuthor": "Charles D. Nichols",
+      "journal": "Seizure",
+      "year": 1993,
+      "doi": "10.1016/s1059-1311(05)80112-8",
+      "citations": 2
+    },
+    {
+      "pmid": "5549244",
+      "title": "Native fluorescence and hallucinogenic potency of some amphetamines.",
+      "authors": [
+        "Antun F",
+        "Smythies JR",
+        "Benington F",
+        "Morin RD",
+        "Barfknecht CF",
+        "Nichols DE"
+      ],
+      "primaryAuthor": "David E. Nichols",
+      "journal": "Experientia",
+      "year": 1971,
+      "doi": "10.1007/BF02137743",
+      "citations": 2
+    },
+    {
+      "pmid": "40046858",
+      "title": "If Everything Is Psychedelic, Then Nothing Is: A Response to O'Donnell et al. and Lepow et al.",
+      "authors": [
+        "Nichols DE",
+        "Hendricks PS",
+        "Nichols CD"
+      ],
+      "primaryAuthor": "David E. Nichols",
+      "journal": "Psychedelic medicine (New Rochelle, N.Y.)",
+      "year": 2023,
+      "doi": "10.1089/psymed.2023.29003.cdn",
+      "citations": 1
+    },
+    {
+      "pmid": "37729529",
+      "title": "Varied use of step therapy among Medicare Advantage plans.",
+      "authors": [
+        "Jenkins NB",
+        "Nichols DE",
+        "Enright DE",
+        "Chambers JD"
+      ],
+      "primaryAuthor": "David E. Nichols",
+      "journal": "The American journal of managed care",
+      "year": 2023,
+      "doi": "10.37765/ajmc.2023.89426",
+      "citations": 1
+    },
+    {
+      "pmid": "37130596",
+      "title": "Remove barriers to clinical research for schedule 1 drugs with therapeutic potential.",
+      "authors": [
+        "King LA",
+        "Nutt DJ",
+        "Nichols DE"
+      ],
+      "primaryAuthor": "David E. Nichols",
+      "journal": "BMJ (Clinical research ed.)",
+      "year": 2023,
+      "doi": "10.1136/bmj.p981",
+      "citations": 1
+    },
+    {
+      "pmid": "35391733",
+      "title": "Herpes Simplex Virus-1 Induced Serotonin-Associated Metabolic Pathways Correlate With Severity of Virus- and Inflammation-Associated Ocular Disease.",
+      "authors": [
+        "Battaglia DM",
+        "Sanchez-Pino MD",
+        "Nichols CD",
+        "Foster TP"
+      ],
+      "primaryAuthor": "Charles D. Nichols",
+      "journal": "Frontiers in microbiology",
+      "year": 2022,
+      "doi": "10.3389/fmicb.2022.859866",
+      "citations": 1
+    },
+    {
+      "pmid": "29991342",
+      "title": "Author's reply.",
+      "authors": [
+        "Nichols DE"
+      ],
+      "primaryAuthor": "David E. Nichols",
+      "journal": "Journal of psychopharmacology (Oxford, England)",
+      "year": 2018,
+      "doi": "10.1177/0269881118767648a",
+      "citations": 1
+    },
+    {
+      "pmid": "6604211",
+      "title": "In vitro and in vivo evaluation of cis-methyl-phencyclidine (CIS-MPCP) as a potential antagonist of phencyclidine (PCP).",
+      "authors": [
+        "Si EC",
+        "Nichols DE",
+        "Holsapple MP",
+        "Yim GK"
+      ],
+      "primaryAuthor": "David E. Nichols",
+      "journal": "Life sciences",
+      "year": 1983,
+      "doi": "10.1016/0024-3205(83)90746-4",
+      "citations": 1
+    },
+    {
+      "pmid": "40549349",
+      "title": "Factors that increase utilization management risk: a proof of concept.",
+      "authors": [
+        "Shafrin J",
+        "Fajnor J",
+        "Zhang S",
+        "Nichols DE"
+      ],
+      "primaryAuthor": "David E. Nichols",
+      "journal": "The American journal of managed care",
+      "year": 2025,
+      "doi": "10.37765/ajmc.2025.89748",
+      "citations": 0
+    },
+    {
+      "pmid": "40541313",
+      "title": "History of psychedelic drug science and molecular pharmacology.",
+      "authors": [
+        "Nichols DE",
+        "Nichols CD"
+      ],
+      "primaryAuthor": "David E. Nichols",
+      "journal": "International review of neurobiology",
+      "year": 2025,
+      "doi": "10.1016/bs.irn.2025.02.001",
+      "citations": 0
+    },
+    {
+      "pmid": "40384932",
+      "title": "Characterization of Gα(s) and Gα(olf) activation by catechol and non-catechol dopamine D1 receptor agonists.",
+      "authors": [
+        "Nguyen AM",
+        "Semeano A",
+        "Quach V",
+        "Inoue A",
+        "Nichols DE",
+        "Yano H"
+      ],
+      "primaryAuthor": "David E. Nichols",
+      "journal": "iScience",
+      "year": 2025,
+      "doi": "10.1016/j.isci.2025.112345",
+      "citations": 0
+    },
+    {
+      "pmid": "41476288",
+      "title": "US drug policy does not align with experts' rankings of drug harms: a multi-criteria decision analysis.",
+      "authors": [
+        "Broman M",
+        "Davis AK",
+        "Armstrong S",
+        "Levin A",
+        "Ahmed K",
+        "Angarita GA",
+        "Arterberry BJ",
+        "Bergeria C",
+        "Earleywine M",
+        "Gex KS",
+        "Gregoire T",
+        "Lister JJ",
+        "Mathai DS",
+        "Mehtani NJ",
+        "Menke N",
+        "Nichols CD",
+        "Shaub H",
+        "Tackett AP",
+        "Weiss B",
+        "Yalin N",
+        "Phillips LD"
+      ],
+      "primaryAuthor": "Charles D. Nichols",
+      "journal": "Harm reduction journal",
+      "year": 2025,
+      "doi": "10.1186/s12954-025-01390-x",
+      "citations": 0
+    },
+    {
+      "pmid": "41444454",
+      "title": "Psychedelic research must be grounded in pharmacology.",
+      "authors": [
+        "Nichols CD"
+      ],
+      "primaryAuthor": "Charles D. Nichols",
+      "journal": "Nature neuroscience",
+      "year": 2025,
+      "doi": "10.1038/s41593-025-02186-9",
+      "citations": 0
+    },
+    {
+      "pmid": "40622304",
+      "title": "Using UAS-Gal4 designer receptors exclusively activated by designer drugs to elucidate nondopaminergic modulation of methamphetamine-induced locomotion in Drosophila.",
+      "authors": [
+        "Hibicke M",
+        "Nichols CD"
+      ],
+      "primaryAuthor": "Charles D. Nichols",
+      "journal": "Behavioural pharmacology",
+      "year": 2025,
+      "doi": "10.1097/FBP.0000000000000843",
+      "citations": 0
+    },
+    {
+      "pmid": "40541318",
+      "title": "Serotonin, immune function, and psychedelics as potent anti-inflammatories.",
+      "authors": [
+        "Nichols CD",
+        "Foster TP"
+      ],
+      "primaryAuthor": "Charles D. Nichols",
+      "journal": "International review of neurobiology",
+      "year": 2025,
+      "doi": "10.1016/bs.irn.2025.04.011",
+      "citations": 0
+    },
+    {
+      "pmid": "38099480",
+      "title": "Cross-cultural assessment of the influence of the COVID-19 pandemic on the perceived mental health and medical experiences of persons with inherited bleeding disorders and their parents/guardians.",
+      "authors": [
+        "von Mackensen S",
+        "Santaella ME",
+        "Nichols CD",
+        "Khair K",
+        "Lambing AY",
+        "Witkop ML"
+      ],
+      "primaryAuthor": "Charles D. Nichols",
+      "journal": "Expert review of hematology",
+      "year": 2023,
+      "doi": "10.1080/17474086.2023.2277323",
+      "citations": 0
+    },
+    {
+      "pmid": "40046568",
+      "title": "The Elephant in the Room: Personal Use of Psychedelics Among Psychedelic Researchers.",
+      "authors": [
+        "Hendricks PS",
+        "Nichols CD"
+      ],
+      "primaryAuthor": "Charles D. Nichols",
+      "journal": "Psychedelic medicine (New Rochelle, N.Y.)",
+      "year": 2023,
+      "doi": "10.1089/psymed.2023.29002.psh",
+      "citations": 0
+    },
+    {
+      "pmid": "40047008",
+      "title": "Editors' Introduction to Psychedelic Medicine.",
+      "authors": [
+        "Hendricks PS",
+        "Nichols CD"
+      ],
+      "primaryAuthor": "Charles D. Nichols",
+      "journal": "Psychedelic medicine (New Rochelle, N.Y.)",
+      "year": 2023,
+      "doi": "10.1089/psymed.2022.0007",
+      "citations": 0
+    },
+    {
+      "pmid": "35699130",
+      "title": "Preface to the special issue \"Psychedelics and Neurochemistry\".",
+      "authors": [
+        "Nichols CD",
+        "Nichols DE"
+      ],
+      "primaryAuthor": "David E. Nichols",
+      "journal": "Journal of neurochemistry",
+      "year": 2022,
+      "doi": "10.1111/jnc.15651",
+      "citations": 0
+    },
+    {
+      "pmid": "30443792",
+      "title": "Correction to: Pharmacological characterization of the LSD analog N-ethyl-N-cyclopropyl lysergamide (ECPLA).",
+      "authors": [
+        "Halberstadt AL",
+        "Klein LM",
+        "Chatha M",
+        "Valenzuela LB",
+        "Stratford A",
+        "Wallach J",
+        "Nichols DE",
+        "Brandt SD"
+      ],
+      "primaryAuthor": "David E. Nichols",
+      "journal": "Psychopharmacology",
+      "year": 2019,
+      "doi": "10.1007/s00213-018-5117-z",
+      "citations": 0
+    },
+    {
+      "pmid": "30298278",
+      "title": "Pharmacological characterization of the LSD analog N-ethyl-N-cyclopropyl lysergamide (ECPLA).",
+      "authors": [
+        "Halberstadt AL",
+        "Klein LM",
+        "Chatha M",
+        "Valenzuela LB",
+        "Stratford A",
+        "Wallach J",
+        "Nichols DE",
+        "Brandt SD"
+      ],
+      "primaryAuthor": "David E. Nichols",
+      "journal": "Psychopharmacology",
+      "year": 2019,
+      "doi": "10.1007/s00213-018-5055-9",
+      "citations": 0
+    },
+    {
+      "pmid": "24716691",
+      "title": "Surgery for severe ischemic mitral regurgitation.",
+      "authors": [
+        "Drake DH",
+        "Zimmerman KG",
+        "Nichols CD"
+      ],
+      "primaryAuthor": "Charles D. Nichols",
+      "journal": "The New England journal of medicine",
+      "year": 2014,
+      "doi": "10.1056/NEJMc1401885",
+      "citations": 0
+    },
+    {
+      "pmid": "22222862",
+      "title": "Comparison of the D₁ dopamine full agonists, dihydrexidine and doxanthrine, in the 6-OHDA rat model of Parkinson's disease.",
+      "authors": [
+        "McCorvy JD",
+        "Watts VJ",
+        "Nichols DE"
+      ],
+      "primaryAuthor": "David E. Nichols",
+      "journal": "Psychopharmacology",
+      "year": 2012,
+      "doi": "10.1007/s00213-011-2625-5",
+      "citations": 0
+    },
+    {
+      "pmid": "22222861",
+      "title": "Behavioral effects of α,α,β,β-tetradeutero-5-MeO-DMT in rats: comparison with 5-MeO-DMT administered in combination with a monoamine oxidase inhibitor.",
+      "authors": [
+        "Halberstadt AL",
+        "Nichols DE",
+        "Geyer MA"
+      ],
+      "primaryAuthor": "David E. Nichols",
+      "journal": "Psychopharmacology",
+      "year": 2012,
+      "doi": "10.1007/s00213-011-2616-6",
+      "citations": 0
+    },
+    {
+      "pmid": "14761703",
+      "title": "Hallucinogens.",
+      "authors": [
+        "Nichols DE"
+      ],
+      "primaryAuthor": "David E. Nichols",
+      "journal": "Pharmacology & therapeutics",
+      "year": 2004,
+      "doi": "10.1016/j.pharmthera.2003.11.002",
+      "citations": 0
+    },
+    {
+      "pmid": "7658446",
+      "title": "Effect of a chiral 4-alkyl substituent in hallucinogenic amphetamines.",
+      "authors": [
+        "Oberlender R",
+        "Ramachandran PV",
+        "Johnson MP",
+        "Huang X",
+        "Nichols DE"
+      ],
+      "primaryAuthor": "David E. Nichols",
+      "journal": "Journal of medicinal chemistry",
+      "year": 1995,
+      "doi": "10.1021/jm00018a019",
+      "citations": 0
+    },
+    {
+      "pmid": "9359789",
+      "title": "Psychedelics article was excellent; a clarification is necessary.",
+      "authors": [
+        "Nichols DE"
+      ],
+      "primaryAuthor": "David E. Nichols",
+      "journal": "Alternative therapies in health and medicine",
+      "year": 1995,
+      "citations": 0
+    },
+    {
+      "pmid": "1534585",
+      "title": "Benzofuran bioisosteres of hallucinogenic tryptamines.",
+      "authors": [
+        "Tomaszewski Z",
+        "Johnson MP",
+        "Huang X",
+        "Nichols DE"
+      ],
+      "primaryAuthor": "David E. Nichols",
+      "journal": "Journal of medicinal chemistry",
+      "year": 1992,
+      "doi": "10.1021/jm00089a017",
+      "citations": 0
+    },
+    {
+      "pmid": "6321967",
+      "title": "Behavioral techniques in neuroreceptor research.",
+      "authors": [
+        "Nichols DE",
+        "Oberlender R"
+      ],
+      "primaryAuthor": "David E. Nichols",
+      "journal": "Monographs in neural sciences",
+      "year": 1984,
+      "doi": "10.1159/000408385",
+      "citations": 0
+    },
+    {
+      "pmid": "17396775",
+      "title": "Brine shrimp: a convenient general bioassay for active plant constituents.",
+      "authors": [
+        "Meyer BN",
+        "Ferrigni NR",
+        "Putnam JE",
+        "Jacobsen LB",
+        "Nichols DE",
+        "McLaughlin JL"
+      ],
+      "primaryAuthor": "David E. Nichols",
+      "journal": "Planta medica",
+      "year": 1982,
+      "doi": "10.1055/s-2007-971236",
+      "citations": 0
+    },
+    {
+      "pmid": "7340463",
+      "title": "Reduction of aspirin-induced ulcers by a new imidazoline anti-inflammatory agent.",
+      "authors": [
+        "Holsapple MP",
+        "Chun A",
+        "Lagally RW",
+        "Nichols DE",
+        "Yim GK"
+      ],
+      "primaryAuthor": "David E. Nichols",
+      "journal": "Agents and actions",
+      "year": 1981,
+      "doi": "10.1007/BF01978795",
+      "citations": 0
+    },
+    {
+      "pmid": "729354",
+      "title": "Comparison of the behavioral effects of para-chloroamphetamine, chlordimeform, quipazine, and intraventricular serotonin in the rat.",
+      "authors": [
+        "Pfister WR",
+        "Noland V",
+        "Lowy MT",
+        "Nichols DE",
+        "Yim GK"
+      ],
+      "primaryAuthor": "David E. Nichols",
+      "journal": "Communications in psychopharmacology",
+      "year": 1978,
+      "citations": 0
+    },
+    {
+      "pmid": "927027",
+      "title": "Allylbenzene analogs of delta9-tetrahydrocannabinol as tumor growth inhibitors.",
+      "authors": [
+        "Nichols DE",
+        "Mason DL",
+        "Jacobsen LB"
+      ],
+      "primaryAuthor": "David E. Nichols",
+      "journal": "Life sciences",
+      "year": 1977,
+      "doi": "10.1016/0024-3205(77)90004-2",
+      "citations": 0
+    }
+  ]
+}

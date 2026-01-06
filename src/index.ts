@@ -1,49 +1,104 @@
 import { Hono } from 'hono';
+import publicationsData from './publications.json';
 
 const app = new Hono();
 
-// Sample publication data - David E. Nichols & Charles D. Nichols
-const publications = [
-  { id: 1, author: "David E. Nichols", year: 2016, title: "Psychedelics", journal: "Pharmacological Reviews", doi: "10.1124/pr.115.011478", topic: "review" },
-  { id: 2, author: "David E. Nichols", year: 2004, title: "Hallucinogens", journal: "Pharmacology & Therapeutics", doi: "10.1016/j.pharmthera.2003.11.002", topic: "hallucinogens" },
-  { id: 3, author: "David E. Nichols", year: 2018, title: "Chemistry and Structure-Activity Relationships of Psychedelics", journal: "Current Topics in Behavioral Neurosciences", doi: "10.1007/7854_2017_475", topic: "SAR" },
-  { id: 4, author: "David E. Nichols", year: 1986, title: "Differences between the mechanism of action of MDMA, MBDB, and the classic hallucinogens", journal: "Psychopharmacology", doi: "10.1007/BF00176848", topic: "MDMA" },
-  { id: 5, author: "David E. Nichols", year: 2020, title: "Psilocybin: from ancient magic to modern medicine", journal: "Journal of Antibiotics", doi: "10.1038/s41429-020-0311-8", topic: "psilocybin" },
-  { id: 6, author: "David E. Nichols", year: 2022, title: "DARK Classics in Chemical Neuroscience: Lysergic Acid Diethylamide (LSD)", journal: "ACS Chemical Neuroscience", doi: "10.1021/acschemneuro.2c00043", topic: "LSD" },
-  { id: 7, author: "Charles D. Nichols", year: 2020, title: "Psychedelics as Anti-Inflammatory Agents", journal: "International Review of Psychiatry", doi: "10.1080/09540261.2020.1751141", topic: "inflammation" },
-  { id: 8, author: "Charles D. Nichols", year: 2016, title: "Serotonin 5-HT2A receptor signaling and psychedelic drug action", journal: "Behavioral Brain Research", doi: "10.1016/j.bbr.2016.02.029", topic: "5-HT2A" },
-  { id: 9, author: "Charles D. Nichols", year: 2022, title: "Psychedelics and Neuroplasticity", journal: "Neuropsychopharmacology", doi: "10.1038/s41386-022-01389-z", topic: "neuroplasticity" },
-  { id: 10, author: "David E. Nichols", year: 2012, title: "Structure-activity relationships of serotonin 5-HT2A agonists", journal: "WIREs Membrane Transport and Signaling", doi: "10.1002/wmts.42", topic: "SAR" },
-  { id: 11, author: "David E. Nichols", year: 1991, title: "Role of serotonergic neurons in the mechanism of action of hallucinogens", journal: "Neuropsychopharmacology", topic: "serotonin" },
-  { id: 12, author: "Charles D. Nichols", year: 2019, title: "Anti-inflammatory effects of psychedelics", journal: "Journal of Neuroinflammation", topic: "inflammation" },
-  { id: 13, author: "David E. Nichols", year: 2014, title: "The Heffter Research Institute: Past and Hopeful Future", journal: "Journal of Psychoactive Drugs", topic: "Heffter" },
-  { id: 14, author: "David E. Nichols", year: 1997, title: "Medicinal chemistry and structure-activity relationships", journal: "Psychopharmacology", topic: "SAR" },
-  { id: 15, author: "Charles D. Nichols", year: 2021, title: "Psychedelic-induced modulation of inflammatory pathways", journal: "ACS Pharmacology & Translational Science", topic: "inflammation" },
-];
+interface Publication {
+  pmid: string;
+  title: string;
+  authors: string[];
+  primaryAuthor: string;
+  journal: string;
+  year: number;
+  doi?: string;
+  citations?: number;
+}
+
+const publications: Publication[] = publicationsData.publications;
+const totalCitations = publicationsData.totalCitations || 0;
 
 app.get('/api/search', (c) => {
   const query = c.req.query('q')?.toLowerCase() || '';
   const author = c.req.query('author')?.toLowerCase() || '';
+  const decade = c.req.query('decade') || '';
+  const limit = parseInt(c.req.query('limit') || '50');
+  const offset = parseInt(c.req.query('offset') || '0');
 
   let results = publications;
 
   if (query) {
     results = results.filter(p =>
       p.title.toLowerCase().includes(query) ||
-      p.topic.toLowerCase().includes(query) ||
-      p.journal.toLowerCase().includes(query)
+      p.journal.toLowerCase().includes(query) ||
+      p.authors.some(a => a.toLowerCase().includes(query))
     );
   }
 
   if (author) {
-    results = results.filter(p => p.author.toLowerCase().includes(author));
+    if (author === 'david') {
+      results = results.filter(p => p.primaryAuthor === 'David E. Nichols');
+    } else if (author === 'charles') {
+      results = results.filter(p => p.primaryAuthor === 'Charles D. Nichols');
+    }
   }
 
-  return c.json(results);
+  if (decade) {
+    const decadeStart = parseInt(decade);
+    results = results.filter(p => p.year >= decadeStart && p.year < decadeStart + 10);
+  }
+
+  const total = results.length;
+  const paged = results.slice(offset, offset + limit);
+
+  return c.json({
+    total,
+    offset,
+    limit,
+    results: paged,
+  });
 });
 
 app.get('/api/publications', (c) => {
-  return c.json(publications);
+  return c.json({
+    total: publications.length,
+    publications,
+  });
+});
+
+app.get('/api/stats', (c) => {
+  const davidCount = publications.filter(p => p.primaryAuthor === 'David E. Nichols').length;
+  const charlesCount = publications.filter(p => p.primaryAuthor === 'Charles D. Nichols').length;
+
+  const byDecade: Record<string, number> = {};
+  for (const pub of publications) {
+    const decade = Math.floor(pub.year / 10) * 10;
+    byDecade[decade] = (byDecade[decade] || 0) + 1;
+  }
+
+  const journals: Record<string, number> = {};
+  for (const pub of publications) {
+    journals[pub.journal] = (journals[pub.journal] || 0) + 1;
+  }
+
+  const topJournals = Object.entries(journals)
+    .sort((a, b) => b[1] - a[1])
+    .slice(0, 10)
+    .map(([name, count]) => ({ name, count }));
+
+  return c.json({
+    total: publications.length,
+    totalCitations,
+    byAuthor: {
+      "David E. Nichols": davidCount,
+      "Charles D. Nichols": charlesCount,
+    },
+    byDecade,
+    topJournals,
+    yearRange: {
+      earliest: Math.min(...publications.map(p => p.year)),
+      latest: Math.max(...publications.map(p => p.year)),
+    },
+  });
 });
 
 app.get('/', (c) => {
@@ -52,7 +107,7 @@ app.get('/', (c) => {
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Nichols Psychedelic Dynasty</title>
+  <title>Nichols Psychedelic Research Archive</title>
   <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=Quicksand:wght@400;600&display=swap" rel="stylesheet">
   <style>
     :root {
@@ -74,7 +129,6 @@ app.get('/', (c) => {
       color: #fff;
     }
 
-    /* Animated psychedelic background */
     .bg-animation {
       position: fixed;
       top: 0;
@@ -96,7 +150,6 @@ app.get('/', (c) => {
       50% { filter: hue-rotate(30deg); }
     }
 
-    /* Floating molecules */
     .molecule {
       position: fixed;
       font-size: 2rem;
@@ -127,7 +180,7 @@ app.get('/', (c) => {
 
     h1 {
       font-family: 'Orbitron', monospace;
-      font-size: 3rem;
+      font-size: 2.5rem;
       font-weight: 900;
       background: linear-gradient(135deg, var(--neon-pink), var(--neon-cyan), var(--neon-purple), var(--neon-green));
       background-size: 300% 300%;
@@ -136,7 +189,7 @@ app.get('/', (c) => {
       background-clip: text;
       animation: gradientShift 4s ease infinite;
       text-shadow: 0 0 40px rgba(255, 0, 255, 0.5);
-      letter-spacing: 0.1em;
+      letter-spacing: 0.05em;
     }
 
     @keyframes gradientShift {
@@ -146,18 +199,48 @@ app.get('/', (c) => {
     }
 
     .subtitle {
-      font-size: 1.2rem;
+      font-size: 1.1rem;
       color: var(--neon-cyan);
       margin-top: 1rem;
       text-shadow: 0 0 10px var(--neon-cyan);
-      letter-spacing: 0.3em;
+      letter-spacing: 0.2em;
       text-transform: uppercase;
+    }
+
+    .stats-bar {
+      display: flex;
+      justify-content: center;
+      gap: 2rem;
+      flex-wrap: wrap;
+      margin: 2rem 0;
+      padding: 1rem;
+      background: rgba(26, 10, 46, 0.6);
+      border-radius: 10px;
+      border: 1px solid rgba(191, 0, 255, 0.3);
+    }
+
+    .stat {
+      text-align: center;
+    }
+
+    .stat-value {
+      font-family: 'Orbitron', monospace;
+      font-size: 2rem;
+      color: var(--neon-green);
+      text-shadow: 0 0 10px var(--neon-green);
+    }
+
+    .stat-label {
+      font-size: 0.8rem;
+      color: rgba(255, 255, 255, 0.7);
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
     }
 
     .researchers {
       display: flex;
       justify-content: center;
-      gap: 3rem;
+      gap: 2rem;
       margin: 2rem 0;
       flex-wrap: wrap;
     }
@@ -170,6 +253,7 @@ app.get('/', (c) => {
       background: rgba(26, 10, 46, 0.8);
       backdrop-filter: blur(10px);
       transition: all 0.3s;
+      cursor: pointer;
     }
 
     .researcher:hover {
@@ -177,37 +261,49 @@ app.get('/', (c) => {
       box-shadow: 0 0 30px rgba(191, 0, 255, 0.5);
     }
 
+    .researcher.active {
+      border-image: linear-gradient(135deg, var(--neon-green), var(--neon-cyan)) 1;
+      box-shadow: 0 0 30px rgba(0, 255, 136, 0.5);
+    }
+
     .researcher h3 {
       font-family: 'Orbitron', monospace;
       color: var(--neon-pink);
       margin-bottom: 0.5rem;
+      font-size: 1rem;
     }
 
     .researcher p {
-      font-size: 0.9rem;
+      font-size: 0.8rem;
       color: rgba(255, 255, 255, 0.7);
+    }
+
+    .researcher .pub-count {
+      margin-top: 0.5rem;
+      font-family: 'Orbitron', monospace;
+      color: var(--neon-green);
     }
 
     .search-section {
       background: rgba(26, 10, 46, 0.6);
       backdrop-filter: blur(20px);
       border-radius: 20px;
-      padding: 2rem;
+      padding: 1.5rem;
       margin: 2rem 0;
       border: 1px solid rgba(191, 0, 255, 0.3);
-      box-shadow: 0 0 40px rgba(191, 0, 255, 0.1);
     }
 
     .search-box {
       display: flex;
       gap: 1rem;
       flex-wrap: wrap;
+      margin-bottom: 1rem;
     }
 
     input, select {
       flex: 1;
-      min-width: 200px;
-      padding: 1rem 1.5rem;
+      min-width: 150px;
+      padding: 0.8rem 1.2rem;
       font-size: 1rem;
       font-family: inherit;
       background: rgba(13, 2, 33, 0.8);
@@ -227,16 +323,14 @@ app.get('/', (c) => {
 
     select {
       cursor: pointer;
-      min-width: 180px;
+      min-width: 120px;
       flex: 0;
     }
 
-    select option {
-      background: var(--dark-bg);
-    }
+    select option { background: var(--dark-bg); }
 
     button {
-      padding: 1rem 2.5rem;
+      padding: 0.8rem 2rem;
       font-size: 1rem;
       font-family: 'Orbitron', monospace;
       font-weight: 700;
@@ -255,30 +349,55 @@ app.get('/', (c) => {
       box-shadow: 0 10px 30px rgba(255, 0, 255, 0.4);
     }
 
+    button:disabled {
+      opacity: 0.5;
+      cursor: not-allowed;
+      transform: none;
+    }
+
     .results {
-      margin-top: 2rem;
+      margin-top: 1rem;
+    }
+
+    .result-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 1rem;
+      margin-bottom: 1rem;
     }
 
     .result-count {
       color: var(--neon-green);
       font-family: 'Orbitron', monospace;
-      margin-bottom: 1rem;
       text-shadow: 0 0 10px var(--neon-green);
+    }
+
+    .pagination {
+      display: flex;
+      gap: 0.5rem;
+      align-items: center;
+    }
+
+    .pagination button {
+      padding: 0.5rem 1rem;
+      font-size: 0.8rem;
+    }
+
+    .page-info {
+      font-family: 'Orbitron', monospace;
+      font-size: 0.9rem;
+      color: var(--neon-cyan);
     }
 
     .publication {
       background: rgba(26, 10, 46, 0.6);
       border-left: 4px solid var(--neon-pink);
-      padding: 1.5rem;
-      margin-bottom: 1rem;
+      padding: 1rem 1.5rem;
+      margin-bottom: 0.8rem;
       border-radius: 0 10px 10px 0;
       transition: all 0.3s;
-      animation: slideIn 0.5s ease-out;
-    }
-
-    @keyframes slideIn {
-      from { opacity: 0; transform: translateX(-20px); }
-      to { opacity: 1; transform: translateX(0); }
     }
 
     .publication:hover {
@@ -289,7 +408,7 @@ app.get('/', (c) => {
 
     .publication h4 {
       color: var(--neon-cyan);
-      font-size: 1.1rem;
+      font-size: 1rem;
       margin-bottom: 0.5rem;
       line-height: 1.4;
     }
@@ -305,31 +424,11 @@ app.get('/', (c) => {
       text-shadow: 0 0 10px var(--neon-cyan);
     }
 
-    .view-btn {
-      display: inline-block;
-      margin-top: 0.8rem;
-      padding: 0.4rem 1rem;
-      font-size: 0.8rem;
-      font-family: 'Orbitron', monospace;
-      background: linear-gradient(135deg, var(--neon-cyan), var(--neon-purple));
-      border-radius: 20px;
-      color: #fff;
-      text-decoration: none;
-      text-transform: uppercase;
-      letter-spacing: 0.05em;
-      transition: all 0.3s;
-    }
-
-    .view-btn:hover {
-      transform: translateY(-2px);
-      box-shadow: 0 5px 20px rgba(0, 255, 255, 0.4);
-    }
-
     .publication .meta {
       display: flex;
       flex-wrap: wrap;
-      gap: 1rem;
-      font-size: 0.9rem;
+      gap: 0.8rem;
+      font-size: 0.85rem;
       color: rgba(255, 255, 255, 0.7);
     }
 
@@ -347,34 +446,49 @@ app.get('/', (c) => {
       font-style: italic;
     }
 
-    .publication .doi {
-      color: var(--neon-purple);
-    }
-
-    .publication .doi a {
-      color: inherit;
-      text-decoration: none;
-    }
-
-    .publication .doi a:hover {
-      text-decoration: underline;
-    }
-
-    .topic-tag {
+    .view-btn {
       display: inline-block;
-      padding: 0.2rem 0.8rem;
-      background: linear-gradient(135deg, var(--neon-purple), var(--neon-pink));
+      margin-left: 0.5rem;
+      padding: 0.2rem 0.6rem;
+      font-size: 0.7rem;
+      font-family: 'Orbitron', monospace;
+      background: linear-gradient(135deg, var(--neon-cyan), var(--neon-purple));
       border-radius: 20px;
-      font-size: 0.75rem;
+      color: #fff;
+      text-decoration: none;
       text-transform: uppercase;
-      letter-spacing: 0.1em;
+      transition: all 0.3s;
+    }
+
+    .view-btn:hover {
+      box-shadow: 0 5px 20px rgba(0, 255, 255, 0.4);
+    }
+
+    .citation-badge {
+      display: inline-block;
+      background: linear-gradient(135deg, var(--neon-green), #00aa55);
+      color: #000;
+      font-family: 'Orbitron', monospace;
+      font-size: 0.7rem;
+      font-weight: 700;
+      padding: 0.15rem 0.5rem;
+      border-radius: 10px;
+      margin-right: 0.5rem;
+      vertical-align: middle;
+    }
+
+    .loading {
+      text-align: center;
+      padding: 2rem;
+      color: var(--neon-cyan);
+      font-family: 'Orbitron', monospace;
     }
 
     footer {
       text-align: center;
-      padding: 3rem 0;
+      padding: 2rem 0;
       color: rgba(255, 255, 255, 0.5);
-      font-size: 0.9rem;
+      font-size: 0.85rem;
     }
 
     footer a {
@@ -383,18 +497,19 @@ app.get('/', (c) => {
     }
 
     @media (max-width: 600px) {
-      h1 { font-size: 1.8rem; }
-      .subtitle { font-size: 0.9rem; letter-spacing: 0.1em; }
+      h1 { font-size: 1.6rem; }
+      .subtitle { font-size: 0.8rem; }
       .researchers { gap: 1rem; }
+      .researcher { padding: 1rem; }
       .search-box { flex-direction: column; }
       input, select, button { width: 100%; }
+      .stat-value { font-size: 1.5rem; }
     }
   </style>
 </head>
 <body>
   <div class="bg-animation"></div>
 
-  <!-- Floating molecules -->
   <div class="molecule" style="top: 10%; left: 5%;">&#x2B21;</div>
   <div class="molecule" style="top: 30%; right: 10%; animation-delay: -5s;">&#x2B22;</div>
   <div class="molecule" style="top: 60%; left: 8%; animation-delay: -10s;">&#x2B21;</div>
@@ -402,21 +517,36 @@ app.get('/', (c) => {
 
   <div class="container">
     <header>
-      <h1>NICHOLS PSYCHEDELIC DYNASTY</h1>
+      <h1>NICHOLS PSYCHEDELIC RESEARCH</h1>
       <p class="subtitle">Scientific Literature Archive</p>
 
+      <div class="stats-bar">
+        <div class="stat">
+          <div class="stat-value" id="totalCount">-</div>
+          <div class="stat-label">Publications</div>
+        </div>
+        <div class="stat">
+          <div class="stat-value" id="totalCitations">-</div>
+          <div class="stat-label">Total Citations</div>
+        </div>
+        <div class="stat">
+          <div class="stat-value" id="yearRange">-</div>
+          <div class="stat-label">Years of Research</div>
+        </div>
+      </div>
+
       <div class="researchers">
-        <div class="researcher" onclick="filterAuthor('david')">
+        <div class="researcher" id="davidCard" onclick="filterAuthor('david')">
           <h3>David E. Nichols, PhD</h3>
           <p>Medicinal Chemistry Pioneer</p>
           <p>Purdue University</p>
-          <p>Founder, Heffter Research Institute</p>
+          <p class="pub-count" id="davidCount">- pubs</p>
         </div>
-        <div class="researcher" onclick="filterAuthor('charles')">
+        <div class="researcher" id="charlesCard" onclick="filterAuthor('charles')">
           <h3>Charles D. Nichols, PhD</h3>
           <p>Pharmacology & Neuroscience</p>
           <p>LSU Health Sciences Center</p>
-          <p>Psychedelic Anti-Inflammatory Research</p>
+          <p class="pub-count" id="charlesCount">- pubs</p>
         </div>
       </div>
     </header>
@@ -424,69 +554,149 @@ app.get('/', (c) => {
     <section class="search-section">
       <div class="search-box">
         <input type="text" id="searchInput" placeholder="Search publications..." onkeyup="if(event.key==='Enter')search()">
-        <select id="authorFilter" onchange="search()">
-          <option value="">All Authors</option>
-          <option value="david">David E. Nichols</option>
-          <option value="charles">Charles D. Nichols</option>
+        <select id="decadeFilter" onchange="search()">
+          <option value="">All Decades</option>
+          <option value="2020">2020s</option>
+          <option value="2010">2010s</option>
+          <option value="2000">2000s</option>
+          <option value="1990">1990s</option>
+          <option value="1980">1980s</option>
+          <option value="1970">1970s</option>
         </select>
         <button onclick="search()">Search</button>
       </div>
 
       <div class="results">
-        <div class="result-count" id="resultCount"></div>
-        <div id="publicationList"></div>
+        <div class="result-header">
+          <div class="result-count" id="resultCount">Loading...</div>
+          <div class="pagination">
+            <button id="prevBtn" onclick="prevPage()" disabled>&lt; Prev</button>
+            <span class="page-info" id="pageInfo">1/1</span>
+            <button id="nextBtn" onclick="nextPage()" disabled>Next &gt;</button>
+          </div>
+        </div>
+        <div id="publicationList"><div class="loading">Loading publications...</div></div>
       </div>
     </section>
 
     <footer>
       <p>Exploring consciousness through chemistry</p>
-      <p style="margin-top: 0.5rem;">Search <a href="https://pubmed.ncbi.nlm.nih.gov/?term=nichols+de+psychedelic" target="_blank">PubMed</a> | <a href="https://scholar.google.com/scholar?q=david+nichols+psychedelic" target="_blank">Google Scholar</a></p>
+      <p style="margin-top: 0.5rem;">
+        Data from <a href="https://pubmed.ncbi.nlm.nih.gov" target="_blank">PubMed</a> |
+        <a href="https://scholar.google.com/scholar?q=david+nichols+psychedelic" target="_blank">Google Scholar</a>
+      </p>
     </footer>
   </div>
 
   <script>
+    let currentOffset = 0;
+    let currentTotal = 0;
+    let currentAuthor = '';
+    const LIMIT = 25;
+
+    async function loadStats() {
+      const response = await fetch('/api/stats');
+      const stats = await response.json();
+
+      document.getElementById('totalCount').textContent = stats.total;
+      document.getElementById('totalCitations').textContent = stats.totalCitations.toLocaleString();
+      document.getElementById('yearRange').textContent =
+        (stats.yearRange.latest - stats.yearRange.earliest + 1) + '+';
+      document.getElementById('davidCount').textContent = stats.byAuthor['David E. Nichols'] + ' pubs';
+      document.getElementById('charlesCount').textContent = stats.byAuthor['Charles D. Nichols'] + ' pubs';
+    }
+
     async function search() {
+      currentOffset = 0;
+      await loadResults();
+    }
+
+    async function loadResults() {
       const query = document.getElementById('searchInput').value;
-      const author = document.getElementById('authorFilter').value;
+      const decade = document.getElementById('decadeFilter').value;
 
       const params = new URLSearchParams();
       if (query) params.set('q', query);
-      if (author) params.set('author', author);
+      if (currentAuthor) params.set('author', currentAuthor);
+      if (decade) params.set('decade', decade);
+      params.set('limit', LIMIT);
+      params.set('offset', currentOffset);
+
+      document.getElementById('publicationList').innerHTML = '<div class="loading">Searching...</div>';
 
       const response = await fetch('/api/search?' + params.toString());
-      const publications = await response.json();
+      const data = await response.json();
 
-      displayResults(publications);
+      currentTotal = data.total;
+      displayResults(data.results, data.total);
+      updatePagination();
     }
 
     function filterAuthor(author) {
-      document.getElementById('authorFilter').value = author;
+      if (currentAuthor === author) {
+        currentAuthor = '';
+        document.getElementById('davidCard').classList.remove('active');
+        document.getElementById('charlesCard').classList.remove('active');
+      } else {
+        currentAuthor = author;
+        document.getElementById('davidCard').classList.toggle('active', author === 'david');
+        document.getElementById('charlesCard').classList.toggle('active', author === 'charles');
+      }
       search();
     }
 
-    function displayResults(publications) {
+    function displayResults(publications, total) {
       const container = document.getElementById('publicationList');
       const countEl = document.getElementById('resultCount');
 
-      countEl.textContent = publications.length + ' publication' + (publications.length !== 1 ? 's' : '') + ' found';
+      countEl.textContent = total + ' publication' + (total !== 1 ? 's' : '') + ' found';
 
-      container.innerHTML = publications.map((pub, i) => \`
-        <div class="publication" style="animation-delay: \${i * 0.1}s">
-          <h4>\${pub.doi ? \`<a href="https://doi.org/\${pub.doi}" target="_blank">\${pub.title}</a>\` : pub.title}</h4>
+      if (publications.length === 0) {
+        container.innerHTML = '<div class="loading">No publications found</div>';
+        return;
+      }
+
+      container.innerHTML = publications.map(pub => \`
+        <div class="publication">
+          <h4>
+            \${pub.citations ? \`<span class="citation-badge">\${pub.citations}</span>\` : ''}
+            \${pub.doi ? \`<a href="https://doi.org/\${pub.doi}" target="_blank">\${pub.title}</a>\` : pub.title}
+            \${pub.pmid ? \`<a href="https://pubmed.ncbi.nlm.nih.gov/\${pub.pmid}" target="_blank" class="view-btn">PubMed</a>\` : ''}
+          </h4>
           <div class="meta">
-            <span class="author">\${pub.author}</span>
+            <span class="author">\${pub.primaryAuthor}</span>
             <span class="year">\${pub.year}</span>
             <span class="journal">\${pub.journal}</span>
-          </div>
-          <div style="margin-top: 0.5rem;">
-            <span class="topic-tag">\${pub.topic}</span>
-            \${pub.doi ? \`<a href="https://doi.org/\${pub.doi}" target="_blank" class="view-btn">View Article</a>\` : ''}
           </div>
         </div>
       \`).join('');
     }
 
-    // Load all on start
+    function updatePagination() {
+      const totalPages = Math.ceil(currentTotal / LIMIT);
+      const currentPage = Math.floor(currentOffset / LIMIT) + 1;
+
+      document.getElementById('pageInfo').textContent = currentPage + '/' + totalPages;
+      document.getElementById('prevBtn').disabled = currentOffset === 0;
+      document.getElementById('nextBtn').disabled = currentOffset + LIMIT >= currentTotal;
+    }
+
+    function prevPage() {
+      if (currentOffset > 0) {
+        currentOffset -= LIMIT;
+        loadResults();
+      }
+    }
+
+    function nextPage() {
+      if (currentOffset + LIMIT < currentTotal) {
+        currentOffset += LIMIT;
+        loadResults();
+      }
+    }
+
+    // Initialize
+    loadStats();
     search();
   </script>
 </body>
